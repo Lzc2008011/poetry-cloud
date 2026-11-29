@@ -1,0 +1,35 @@
+{
+  "targets": {
+    "atomic_knowledge": {
+      "data_source_id": "7392e4be-a6bb-4a45-a828-3246274c98a4",
+      "title": "Name",
+      "stable_id": "Notes",
+      "fields": {
+        "canonical_statement": {
+          "property": "Canonical Statement",
+          "type": "rich_text"
+        },
+        "trigger_terms": {
+          "property": "Trigger Terms",
+          "type": "rich_text"
+        }
+      },
+      "relations": {
+        "skills": {
+          "property": "Skills",
+          "target": "skills_directory"
+        }
+      }
+    }
+  },
+  "references": {
+    "skills_directory": {
+      "data_source_id": "27806c51-a676-463c-8e45-572bbbb4bb0a",
+      "pages": {
+        "SKL-30": {
+          "page_id": "4232910a-146c-81b0-88d8-e55ded4511ca"
+        }
+      }
+    }
+  }
+}

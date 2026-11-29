@@ -1,0 +1,26 @@
+# 文心工程接续入口
+
+任何能读取此目录的客户端，从这个文件接手。入口可随整个 wenxin 目录移动；下列路径均以本文件所在目录为起点。
+
+## 创作与检索
+
+- [项目级创作技能](.agents/skills/compose-wenxin/SKILL.md) 包含离线检索和形式工具。支持项目技能发现的客户端应打开 wenxin 作为项目根；其他客户端直接读取该文件并照工具说明调用。
+- [同一技能的 Notion 手册](https://app.notion.com/p/4252910a146c81619a9fff5fcbdb2149)和[文心知识库](https://app.notion.com/p/4252910a146c8173a989f63143b4e6f7)可独立用于只有聊天和 Notion 的环境。
+- [两份选本](research/README.md)共646条；按原文件逐字查，不同底本保留。查询结果须连同上下文判断。每条来源记录都有可追踪位置。
+- [十组细读](poetics/comparative.md)、[六书案例](poetics/six-books.jsonl)、[主题实验](topics/README.md)及[匿名评阅](experiments/blind-review.md)记录文学判断和反例。
+- 形式校验以 [所收体式](form/README.md) 为限。个人作品的旧稿与新稿请回到作者原档，不用实验稿替换。
+
+## 恢复工程
+
+先读 manifests 下的各批 Notion 回执。以 Notes、定位信息或内容哈希查存在性，再考虑写入。遇到写操作超时先读回。文心没有使用 DevSpace，也没有部署定时工作。
+先检查 corpus 目录的使用说明、分片清单、实际 DB 及其报告。上游版本固定为 b8594f81a89752241442f2ce267d6f66f96704ee，目标分片335个。总规模须用数据库计数，本说明中的分片总数不代表某一批次实际已下载。
+从项目根执行：
+
+```powershell
+python -X utf8 integrations/build_skill.py --check
+python -X utf8 poetics/check_comparative.py
+python -X utf8 -m unittest discover -s form
+python -X utf8 -m unittest discover -s integrations
+```
+
+重点核对正文、声韵和题面约束。已完成的四题盲评在基线与技能之间各有两项获优；新规则需另题检验。若更换客户端，打开同一项目目录并先读本文、实际回执和工作树，再选取待办。

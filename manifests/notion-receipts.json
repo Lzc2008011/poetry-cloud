@@ -1,0 +1,548 @@
+{
+  "skills": [
+    {
+      "id": "4252910a-146c-8161-9a9f-ff5fcbdb2149",
+      "url": "https://app.notion.com/p/4252910a146c81619a9fff5fcbdb2149?pvs=204",
+      "properties": {
+        "title": "文心｜创作执行手册 0.1（SKL-30 扩展）"
+      }
+    }
+  ],
+  "techniques": [
+    {
+      "id": "wx-tech-sense-to-verb",
+      "url": "https://app.notion.com/p/4252910a146c81d19426c0fd2079b442?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-verb-relations",
+      "url": "https://app.notion.com/p/4252910a146c812cbb5ef1f0c5817456?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-shift-viewpoint",
+      "url": "https://app.notion.com/p/4252910a146c8122abf7e4d33e235fba?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-pivot-in-tune",
+      "url": "https://app.notion.com/p/4252910a146c816496b0cca22f995a44?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-song-line-shapes",
+      "url": "https://app.notion.com/p/4252910a146c817283acf602ac87a2d9?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-short-lyric-dialogue",
+      "url": "https://app.notion.com/p/4252910a146c81a4882bd94e3f05dbdb?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-long-lyric-layering",
+      "url": "https://app.notion.com/p/4252910a146c815faef3db0fbf5db003?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-allusion-reversal",
+      "url": "https://app.notion.com/p/4252910a146c81468c65cbd0ca5ab291?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-separate-preface-body",
+      "url": "https://app.notion.com/p/4252910a146c81d4afdff3cdea769f75?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-open-ending",
+      "url": "https://app.notion.com/p/4252910a146c8190bec4e6af2f351121?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-shared-moon",
+      "url": "https://app.notion.com/p/4252910a146c81a9ab7dd941113a816b?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-variant-as-evidence",
+      "url": "https://app.notion.com/p/4252910a146c81d688e9d66f228ee109?pvs=204",
+      "verified": true
+    },
+    {
+      "id": "wx-tech-punctuation",
+      "url": "https://app.notion.com/p/4252910a146c81e79c59c8d7f9bdd0fc?pvs=204",
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "4252910a-146c-816d-a830-f53de372dfb2",
+      "url": "https://app.notion.com/p/4252910a146c816da830f53de372dfb2?pvs=204",
+      "properties": {
+        "名称": "《唐诗三百首》｜chinese-poetry 选本数据",
+        "版本": "c9522d59b11bf3cd600fffba694fd3d3b4714982",
+        "原始链接": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96.json",
+        "许可信息": "古籍正文用于原句检索，保留提供者及版本。仓库 MIT；现代校注、整理成果另核。",
+        "关联技能": [
+          "https://app.notion.com/p/4232910a146c81b088d8e55ded4511ca"
+        ]
+      }
+    },
+    {
+      "id": "4252910a-146c-817b-8261-f93705f22e03",
+      "url": "https://app.notion.com/p/4252910a146c817b8261f93705f22e03?pvs=204",
+      "properties": {
+        "名称": "《宋词三百首》｜chinese-poetry 选本数据",
+        "版本": "7f5bfd0efbb601655b3475468c01ebe91d45c344",
+        "原始链接": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/%E5%AE%8B%E8%AF%8D%E4%B8%89%E7%99%BE%E9%A6%96.json",
+        "许可信息": "古籍正文用于原句检索，保留提供者及版本。仓库 MIT；现代校注、整理成果另核。",
+        "关联技能": [
+          "https://app.notion.com/p/4232910a146c81b088d8e55ded4511ca"
+        ]
+      }
+    }
+  ],
+  "units": [
+    {
+      "id": "WX-tang-v01",
+      "title": "唐诗三百首｜001—012",
+      "url": "https://app.notion.com/p/4252910a146c81b9a986c8b502f4b29b?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v02",
+      "title": "唐诗三百首｜013—024",
+      "url": "https://app.notion.com/p/4252910a146c814a9c44d67cd0b21bad?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v03",
+      "title": "唐诗三百首｜025—036",
+      "url": "https://app.notion.com/p/4252910a146c81039809e4cdb31aa65c?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v04",
+      "title": "唐诗三百首｜037—048",
+      "url": "https://app.notion.com/p/4252910a146c812f9521d628175be4ea?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v05",
+      "title": "唐诗三百首｜049—060",
+      "url": "https://app.notion.com/p/4252910a146c81caae49fee0914bd182?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v06",
+      "title": "唐诗三百首｜061—072",
+      "url": "https://app.notion.com/p/4252910a146c81ae80fddccd95cc226b?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v07",
+      "title": "唐诗三百首｜073—084",
+      "url": "https://app.notion.com/p/4252910a146c81bd8db0cb78a86b3a6d?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v08",
+      "title": "唐诗三百首｜085—096",
+      "url": "https://app.notion.com/p/4252910a146c8160973cc84838f0e4db?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v09",
+      "title": "唐诗三百首｜097—108",
+      "url": "https://app.notion.com/p/4252910a146c81e29012dc0f755662d6?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v10",
+      "title": "唐诗三百首｜109—120",
+      "url": "https://app.notion.com/p/4252910a146c813ca1bfdf82c2736cc2?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v11",
+      "title": "唐诗三百首｜121—132",
+      "url": "https://app.notion.com/p/4252910a146c81cbb519c5b8277d4296?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v12",
+      "title": "唐诗三百首｜133—144",
+      "url": "https://app.notion.com/p/4252910a146c8182a02adadf9fb82a09?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v13",
+      "title": "唐诗三百首｜145—156",
+      "url": "https://app.notion.com/p/4252910a146c8119b88df80565059e89?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v14",
+      "title": "唐诗三百首｜157—168",
+      "url": "https://app.notion.com/p/4252910a146c813cb664d9c63546fd49?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v15",
+      "title": "唐诗三百首｜169—180",
+      "url": "https://app.notion.com/p/4252910a146c8102bf77ed3576537fd4?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v16",
+      "title": "唐诗三百首｜181—192",
+      "url": "https://app.notion.com/p/4252910a146c81179fb6e8738693502d?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v17",
+      "title": "唐诗三百首｜193—204",
+      "url": "https://app.notion.com/p/4252910a146c8137b4d7f286a0c52b5f?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v18",
+      "title": "唐诗三百首｜205—216",
+      "url": "https://app.notion.com/p/4252910a146c8193b839df5b69c3d7b9?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v19",
+      "title": "唐诗三百首｜217—228",
+      "url": "https://app.notion.com/p/4252910a146c814e93fdf833cbc3c65f?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v20",
+      "title": "唐诗三百首｜229—240",
+      "url": "https://app.notion.com/p/4252910a146c8191aef2c4c908ca679f?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v21",
+      "title": "唐诗三百首｜241—252",
+      "url": "https://app.notion.com/p/4252910a146c8190a364d9c8e00795db?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v22",
+      "title": "唐诗三百首｜253—264",
+      "url": "https://app.notion.com/p/4252910a146c81efa16eca42156fafa4?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v23",
+      "title": "唐诗三百首｜265—276",
+      "url": "https://app.notion.com/p/4252910a146c8109add8e35f86f7cf86?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v24",
+      "title": "唐诗三百首｜277—288",
+      "url": "https://app.notion.com/p/4252910a146c814091cac468257872fb?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v25",
+      "title": "唐诗三百首｜289—300",
+      "url": "https://app.notion.com/p/4252910a146c81cc8d97f030fd5046cb?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v26",
+      "title": "唐诗三百首｜301—312",
+      "url": "https://app.notion.com/p/4252910a146c8126b232ef031d2c722c?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v27",
+      "title": "唐诗三百首｜313—324",
+      "url": "https://app.notion.com/p/4252910a146c81c19403dbbaa2e2a378?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v28",
+      "title": "唐诗三百首｜325—336",
+      "url": "https://app.notion.com/p/4252910a146c8154842bd86fcb9e328f?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v29",
+      "title": "唐诗三百首｜337—348",
+      "url": "https://app.notion.com/p/4252910a146c81ccb06bf74d488f388b?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v30",
+      "title": "唐诗三百首｜349—360",
+      "url": "https://app.notion.com/p/4252910a146c815c807edeb5df924c38?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-tang-v31",
+      "title": "唐诗三百首｜361—366",
+      "url": "https://app.notion.com/p/4252910a146c81409b49fb243830fa68?pvs=204",
+      "verified": true,
+      "count": 6,
+      "full": true
+    },
+    {
+      "id": "WX-song-v01",
+      "title": "宋词三百首｜001—012",
+      "url": "https://app.notion.com/p/4252910a146c81eca65afe3dfffad06a?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v02",
+      "title": "宋词三百首｜013—024",
+      "url": "https://app.notion.com/p/4252910a146c816a83bbe51ecea4facf?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v03",
+      "title": "宋词三百首｜025—036",
+      "url": "https://app.notion.com/p/4252910a146c81eab33dfc0384a82f4c?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v04",
+      "title": "宋词三百首｜037—048",
+      "url": "https://app.notion.com/p/4252910a146c81eb894ffdfa3a6a1394?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v05",
+      "title": "宋词三百首｜049—060",
+      "url": "https://app.notion.com/p/4252910a146c8192be66e1f9f59385b5?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v06",
+      "title": "宋词三百首｜061—072",
+      "url": "https://app.notion.com/p/4252910a146c81969292c0b268a47a49?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v07",
+      "title": "宋词三百首｜073—084",
+      "url": "https://app.notion.com/p/4252910a146c81b3b969ce2b3fe4b410?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v08",
+      "title": "宋词三百首｜085—096",
+      "url": "https://app.notion.com/p/4252910a146c817b970bd5e683f4c753?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v09",
+      "title": "宋词三百首｜097—108",
+      "url": "https://app.notion.com/p/4252910a146c81778511d8ee94d5e1e4?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v10",
+      "title": "宋词三百首｜109—120",
+      "url": "https://app.notion.com/p/4252910a146c81788224ceeb9d97eaf4?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v11",
+      "title": "宋词三百首｜121—132",
+      "url": "https://app.notion.com/p/4252910a146c8148ac05f2c0f11594ba?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v12",
+      "title": "宋词三百首｜133—144",
+      "url": "https://app.notion.com/p/4252910a146c8134a142e60254898370?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v13",
+      "title": "宋词三百首｜145—156",
+      "url": "https://app.notion.com/p/4252910a146c814d9f5ccff13258a47d?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v14",
+      "title": "宋词三百首｜157—168",
+      "url": "https://app.notion.com/p/4252910a146c81528510c0bdf06c1e6c?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v15",
+      "title": "宋词三百首｜169—180",
+      "url": "https://app.notion.com/p/4252910a146c817ea471fcced36ca4cf?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v16",
+      "title": "宋词三百首｜181—192",
+      "url": "https://app.notion.com/p/4252910a146c81edbae9fe2cfe46a99a?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v17",
+      "title": "宋词三百首｜193—204",
+      "url": "https://app.notion.com/p/4252910a146c81a7a623f25f895a6562?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v18",
+      "title": "宋词三百首｜205—216",
+      "url": "https://app.notion.com/p/4252910a146c818eacd3f2c4e1e9371d?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v19",
+      "title": "宋词三百首｜217—228",
+      "url": "https://app.notion.com/p/4252910a146c819bb6eccadd19c2d4c9?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v20",
+      "title": "宋词三百首｜229—240",
+      "url": "https://app.notion.com/p/4252910a146c81d0a125eebe6793592b?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v21",
+      "title": "宋词三百首｜241—252",
+      "url": "https://app.notion.com/p/4252910a146c81859dcbe1e82b6ee418?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v22",
+      "title": "宋词三百首｜253—264",
+      "url": "https://app.notion.com/p/4252910a146c8191bfc1ee6701688d07?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v23",
+      "title": "宋词三百首｜265—276",
+      "url": "https://app.notion.com/p/4252910a146c81f4a563eb37cc34252d?pvs=204",
+      "verified": true,
+      "count": 12,
+      "full": true
+    },
+    {
+      "id": "WX-song-v24",
+      "title": "宋词三百首｜277—280",
+      "url": "https://app.notion.com/p/4252910a146c8134aa9fd2d94ce1f191?pvs=204",
+      "verified": true,
+      "count": 4,
+      "full": true
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "target": "collection://7392e4be-a6bb-4a45-a828-3246274c98a4",
+  "stable_property": "Notes",
+  "local": "poetics/comparative.jsonl",
+  "records": [
+    {
+      "id": "wx-compare-01",
+      "number": "KNW-739",
+      "url": "https://app.notion.com/p/4262910a146c81d38762f98a1ab26075",
+      "work_ids": [
+        "WX-tang-043",
+        "WX-tang-121",
+        "WX-tang-292"
+      ],
+      "volumes": [
+        "https://app.notion.com/p/4252910a146c812f9521d628175be4ea",
+        "https://app.notion.com/p/4252910a146c81cbb519c5b8277d4296",
+        "https://app.notion.com/p/4252910a146c81cc8d97f030fd5046cb"
+      ],
+      "skl30": true,
+      "verified": true,
+      "existing": true
+    },
+    {
+      "id": "wx-compare-02",
+      "number": "KNW-740",
+      "url": "https://app.notion.com/p/4262910a146c811d8ea0ce5ca790727c",
+      "work_ids": [
+        "WX-tang-207",
+        "WX-tang-233",
+        "WX-song-039"
+      ],
+      "volumes": [
+        "https://app.notion.com/p/4252910a146c8193b839df5b69c3d7b9",
+        "https://app.notion.com/p/4252910a146c8191aef2c4c908ca679f",
+        "https://app.notion.com/p/4252910a146c81eb894ffdfa3a6a1394"
+      ],
+      "skl30": true,
+      "verified": true,
+      "existing": true
+    },
+    {
+      "id": "wx-compare-03",
+      "number": "KNW-741",
+      "url": "https://app.notion.com/p/4262910a146c81119c91eca09209e6d6",
+      "work_ids": [
+        "WX-tang-182",
+        "WX-tang-221",
+        "WX-song-146"
+      ],
+      "volumes": [
+        "https://app.notion.com/p/4252910a146c81179fb6e8738693502d",
+        "https://app.notion.com/p/4252910a146c814e93fdf833cbc3c65f",
+        "https://app.notion.com/p/4252910a146c814d9f5ccff13258a47d"
+      ],
+      "skl30": true,
+      "verified": true,
+      "existing": true
+    },
+    {
+      "id": "wx-compare-04",
+      "number": "KNW-742",
+      "url": "https://app.notion.com/p/4262910a146c8113be97e611040d8c9c",
+      "work_ids": [
+        "WX-tang-013",
+        "WX-song-041",
+        "WX-song-205"
+      ],
+      "volumes": [
+        "https://app.notion.com/p/4252910a146c814a9c44d67cd0b21bad",
+        "https://app.notion.com/p/4252910a146c81eb894ffdfa3a6a1394",
+        "https://app.notion.com/p/4252910a146c818eacd3f2c4e1e9371d"
+      ],
+      "skl30": true,
+      "verified": true,
+      "existing": true
+    },
+    {
+      "id": "wx-compare-05",
+      "number": "KNW-743",
+      "url": "https://app.notion.com/p/4262910a146c8182bc18c5056ce2b6c2",
+      "work_ids": [
+        "WX-tang-037",
+        "WX-tang-230",
+        "WX-song-133"
+      ],
+      "volumes": [
+        "https://app.notion.com/p/4252910a146c812f9521d628175be4ea",
+        "https://app.notion.com/p/4252910a146c8191aef2c4c908ca679f",
+        "https://app.notion.com/p/4252910a146c8134a142e60254898370"
+      ],
+      "skl30": true,
+      "verified": true,
+      "existing": true
+    },
+    {
+      "id": "wx-compare-06",
+      "number": "KNW-744",
+      "url": "https://app.notion.com/p/4262910a146c816aa354c97b9541357f",
+      "work_ids": [
+        "WX-tang-146",
+        "WX-tang-183",
+        "WX-tang-154"
+      ],
+      "volumes": [
+        "https://app.notion.com/p/4252910a146c8119b88df80565059e89",
+        "https://app.notion.com/p/4252910a146c81179fb6e8738693502d"
+      ],
+      "skl30": true,
+      "verified": true,
+      "existing": false
+    },
+    {
+      "id": "wx-compare-07",
+      "number": "KNW-745",
+      "url": "https://app.notion.com/p/4262910a146c816e9bd2c00e444536d6",
+      "work_ids": [
+        "WX-tang-083",
+        "WX-song-023",
+        "WX-song-045"
+      ],
+      "volumes": [
+        "https://app.notion.com/p/4252910a146c81bd8db0cb78a86b3a6d",
+        "https://app.notion.com/p/4252910a146c816a83bbe51ecea4facf",
+        "https://app.notion.com/p/4252910a146c81eb894ffdfa3a6a1394"
+      ],
+      "skl30": true,
+      "verified": true,
+      "existing": false
+    },
+    {
+      "id": "wx-compare-08",
+      "number": "KNW-746",
+      "url": "https://app.notion.com/p/4262910a146c8114b1cdd6d60d4504b3",
+      "work_ids": [
+        "WX-tang-089",
+        "WX-tang-110",
+        "WX-song-068"
+      ],
+      "volumes": [
+        "https://app.notion.com/p/4252910a146c8160973cc84838f0e4db",
+        "https://app.notion.com/p/4252910a146c813ca1bfdf82c2736cc2",
+        "https://app.notion.com/p/4252910a146c81969292c0b268a47a49"
+      ],
+      "skl30": true,
+      "verified": true,
+      "existing": false
+    },
+    {
+      "id": "wx-compare-09",
+      "number": "KNW-747",
+      "url": "https://app.notion.com/p/4262910a146c81f1bda1d264e8e8895f",
+      "work_ids": [
+        "WX-tang-145",
+        "WX-song-201",
+        "WX-song-204"
+      ],
+      "volumes": [
+        "https://app.notion.com/p/4252910a146c8119b88df80565059e89",
+        "https://app.notion.com/p/4252910a146c81a7a623f25f895a6562"
+      ],
+      "skl30": true,
+      "verified": true,
+      "existing": false
+    },
+    {
+      "id": "wx-compare-10",
+      "number": "KNW-748",
+      "url": "https://app.notion.com/p/4262910a146c81b9ae65cacf41968b9a",
+      "work_ids": [
+        "WX-tang-184",
+        "WX-song-049",
+        "WX-song-152"
+      ],
+      "volumes": [
+        "https://app.notion.com/p/4252910a146c81179fb6e8738693502d",
+        "https://app.notion.com/p/4252910a146c8192be66e1f9f59385b5",
+        "https://app.notion.com/p/4252910a146c814d9f5ccff13258a47d"
+      ],
+      "skl30": true,
+      "verified": true,
+      "existing": false
+    }
+  ]
+}

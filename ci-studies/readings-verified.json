@@ -1,0 +1,505 @@
+[
+  {
+    "id": "WX-ci-3000-753",
+    "author": "秦观",
+    "rhythmic": "鹊桥仙",
+    "incipit": "纤云弄巧",
+    "breaks": "2",
+    "reading": "上片先写暗度银汉，再以“一相逢”对照“人间无数”；下片把水、梦和回路接在一起，由相会难久转为追问何谓长久。",
+    "source": {
+      "path": "宋词/ci.song.3000.json",
+      "blob": "81294df318b4ac5dc0e9c43a8c28e1b956ab9aee",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.3000.json",
+      "index": 753
+    },
+    "paragraphs_in_source": 4,
+    "numeric_markers_in_range": [
+      2
+    ]
+  },
+  {
+    "id": "WX-ci-3000-745",
+    "author": "秦观",
+    "rhythmic": "满庭芳",
+    "incipit": "山抹微云",
+    "breaks": "4",
+    "reading": "上片临行前由画角、停舟推到远村；下片以独立的“销魂”转入解囊分带，末尾的城灯把离别重新落在可见的距离上。",
+    "source": {
+      "path": "宋词/ci.song.3000.json",
+      "blob": "81294df318b4ac5dc0e9c43a8c28e1b956ab9aee",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.3000.json",
+      "index": 745
+    },
+    "paragraphs_in_source": 9,
+    "numeric_markers_in_range": [
+      4
+    ]
+  },
+  {
+    "id": "WX-ci-3000-759",
+    "author": "秦观",
+    "rhythmic": "踏莎行",
+    "incipit": "雾失楼台",
+    "breaks": "3",
+    "reading": "先用雾、月遮断归路，写到孤馆日暮；过片收到梅花与尺素，书信反而累积离恨，篇末把人的不平问向仍在流动的郴江。",
+    "source": {
+      "path": "宋词/ci.song.3000.json",
+      "blob": "81294df318b4ac5dc0e9c43a8c28e1b956ab9aee",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.3000.json",
+      "index": 759
+    },
+    "paragraphs_in_source": 6,
+    "numeric_markers_in_range": [
+      3
+    ]
+  },
+  {
+    "id": "WX-ci-3000-767",
+    "author": "秦观",
+    "rhythmic": "浣溪沙",
+    "incipit": "漠漠轻寒",
+    "breaks": "3",
+    "reading": "前三句从楼外晓阴收至画屏；下片以飞花、丝雨把梦与愁写出轻细的触感，末句只见半挂的帘钩，把感受留在人不出场的室内。",
+    "source": {
+      "path": "宋词/ci.song.3000.json",
+      "blob": "81294df318b4ac5dc0e9c43a8c28e1b956ab9aee",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.3000.json",
+      "index": 767
+    },
+    "paragraphs_in_source": 5,
+    "numeric_markers_in_range": [
+      3
+    ]
+  },
+  {
+    "id": "WX-ci-12000-702",
+    "author": "姜夔",
+    "rhythmic": "扬州慢",
+    "incipit": "淮左名都",
+    "breaks": "4",
+    "reading": "从“春风十里”走入荠麦与空城，在清角声里收束上片；下片召回杜郎这位想象的旧见证者，再把问话交给年年开放的桥边红药。",
+    "source": {
+      "path": "宋词/ci.song.12000.json",
+      "blob": "370a3d6f7a5b764d6ad3e08645d23c2c2bb8375d",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.12000.json",
+      "index": 702
+    },
+    "paragraphs_in_source": 8,
+    "numeric_markers_in_range": [
+      4
+    ]
+  },
+  {
+    "id": "WX-ci-12000-668",
+    "author": "姜夔",
+    "rhythmic": "鹧鸪天",
+    "incipit": "肥水东流",
+    "breaks": "3",
+    "reading": "上片让水流与相思同时延长，再被山鸟啼声惊断；过片“春未绿，鬓先丝”以季节和身体的不同速度显出久别。",
+    "source": {
+      "path": "宋词/ci.song.12000.json",
+      "blob": "370a3d6f7a5b764d6ad3e08645d23c2c2bb8375d",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.12000.json",
+      "index": 668
+    },
+    "paragraphs_in_source": 6,
+    "numeric_markers_in_range": [
+      3
+    ]
+  },
+  {
+    "id": "WX-ci-12000-706",
+    "author": "姜夔",
+    "rhythmic": "暗香",
+    "incipit": "旧时月色",
+    "breaks": "5",
+    "reading": "上片的笛与梅把旧日带到席前；下片以“江国”与“正寂寂”顿开空间，路远、雪积、花落使旧游成为难以抵达的地方。",
+    "source": {
+      "path": "宋词/ci.song.12000.json",
+      "blob": "370a3d6f7a5b764d6ad3e08645d23c2c2bb8375d",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.12000.json",
+      "index": 706
+    },
+    "paragraphs_in_source": 12,
+    "numeric_markers_in_range": [
+      5
+    ]
+  },
+  {
+    "id": "WX-ci-12000-707",
+    "author": "姜夔",
+    "rhythmic": "疏影",
+    "incipit": "苔枝缀玉",
+    "breaks": "5",
+    "reading": "上片由篱边梅枝转到昭君月下归来；下片以宫中梅花接续记忆，再由催折、随波写到小窗画幅，花从眼前物转成只能凭图追觅的东西。",
+    "source": {
+      "path": "宋词/ci.song.12000.json",
+      "blob": "370a3d6f7a5b764d6ad3e08645d23c2c2bb8375d",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.12000.json",
+      "index": 707
+    },
+    "paragraphs_in_source": 9,
+    "numeric_markers_in_range": [
+      5
+    ]
+  },
+  {
+    "id": "WX-ci-1000-118",
+    "author": "晏几道",
+    "rhythmic": "临江仙",
+    "incipit": "梦后楼台",
+    "breaks": "3",
+    "reading": "上片以梦醒和酒醒打开空楼情境，独立人与双飞燕构成不对称；下片记小苹所穿与所弹，最后让同一轮月成为相逢时的见证。",
+    "source": {
+      "path": "宋词/ci.song.1000.json",
+      "blob": "c9723ff21a3ea7b2049733d2c5c674a852a9ca5c",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.1000.json",
+      "index": 118
+    },
+    "paragraphs_in_source": 6,
+    "numeric_markers_in_range": [
+      3
+    ]
+  },
+  {
+    "id": "WX-ci-1000-135",
+    "author": "晏几道",
+    "rhythmic": "鹧鸪天",
+    "incipit": "彩袖殷勤",
+    "breaks": "3",
+    "reading": "宴席在长句中由月低、风尽显示时间；过片换成短促的“从别后，忆相逢”，最终以银釭照见眼前人，仍疑此刻是梦。",
+    "source": {
+      "path": "宋词/ci.song.1000.json",
+      "blob": "c9723ff21a3ea7b2049733d2c5c674a852a9ca5c",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.1000.json",
+      "index": 135
+    },
+    "paragraphs_in_source": 6,
+    "numeric_markers_in_range": [
+      3
+    ]
+  },
+  {
+    "id": "WX-ci-1000-126",
+    "author": "晏几道",
+    "rhythmic": "蝶恋花",
+    "incipit": "醉别西楼",
+    "breaks": "4",
+    "reading": "上片月照半窗，醒后停在屏上远山；下片把酒痕、诗字列为可见的旧事痕迹，末以烛泪把无计之情移给室中器物。",
+    "source": {
+      "path": "宋词/ci.song.1000.json",
+      "blob": "c9723ff21a3ea7b2049733d2c5c674a852a9ca5c",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.1000.json",
+      "index": 126
+    },
+    "paragraphs_in_source": 8,
+    "numeric_markers_in_range": [
+      4
+    ]
+  },
+  {
+    "id": "WX-ci-1000-112",
+    "author": "晏几道",
+    "rhythmic": "临江仙",
+    "incipit": "斗草阶前",
+    "breaks": "3",
+    "reading": "上片用斗草、穿针两个场合追记初见与再遇；下片将二人交会拆散为流水、行云，醒后锦屏空，梦里又回到飞雨落花的寻路。",
+    "source": {
+      "path": "宋词/ci.song.1000.json",
+      "blob": "c9723ff21a3ea7b2049733d2c5c674a852a9ca5c",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.1000.json",
+      "index": 112
+    },
+    "paragraphs_in_source": 6,
+    "numeric_markers_in_range": [
+      3
+    ]
+  },
+  {
+    "id": "WX-ci-11000-195",
+    "author": "辛弃疾",
+    "rhythmic": "青玉案",
+    "incipit": "东风夜放",
+    "breaks": "4",
+    "reading": "上片以灯、乐与车马铺出整夜公共场景；下片先跟随笑语香气经过人群，再由寻觅与回首把视点推到亮度较低的所在。",
+    "source": {
+      "path": "宋词/ci.song.11000.json",
+      "blob": "af91c5dc4b90d698bf489f98f9e918748d581359",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.11000.json",
+      "index": 195
+    },
+    "paragraphs_in_source": 8,
+    "numeric_markers_in_range": [
+      4
+    ]
+  },
+  {
+    "id": "WX-ci-11000-174",
+    "author": "辛弃疾",
+    "rhythmic": "菩萨蛮",
+    "incipit": "郁孤台下",
+    "breaks": "4",
+    "reading": "上片循江水远望长安，群山挡住视线；下片让水穿过视线无法穿过的山，最终从可见的山水转到深山鹧鸪声。",
+    "source": {
+      "path": "宋词/ci.song.11000.json",
+      "blob": "af91c5dc4b90d698bf489f98f9e918748d581359",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.11000.json",
+      "index": 174
+    },
+    "paragraphs_in_source": 8,
+    "numeric_markers_in_range": [
+      4
+    ]
+  },
+  {
+    "id": "WX-ci-11000-507",
+    "author": "辛弃疾",
+    "rhythmic": "破阵子",
+    "incipit": "醉里挑灯",
+    "breaks": "3",
+    "reading": "上片从挑灯看剑切进吹角、分炙、点兵；下片把速度推到马快弦惊与功名设想，最后的白发一句骤然改写全篇时态。",
+    "source": {
+      "path": "宋词/ci.song.11000.json",
+      "blob": "af91c5dc4b90d698bf489f98f9e918748d581359",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.11000.json",
+      "index": 507
+    },
+    "paragraphs_in_source": 6,
+    "numeric_markers_in_range": [
+      3
+    ]
+  },
+  {
+    "id": "WX-ci-3000-321",
+    "author": "辛弃疾",
+    "rhythmic": "南乡子",
+    "incipit": "何处望神州",
+    "breaks": "4",
+    "reading": "前片把登楼所见推成长江与兴亡之问；后片再问英雄敌手，以急短的“曹刘”应答，最后借孙仲谋把议论落在人身上。",
+    "source": {
+      "path": "宋词/ci.song.3000.json",
+      "blob": "81294df318b4ac5dc0e9c43a8c28e1b956ab9aee",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.3000.json",
+      "index": 321
+    },
+    "paragraphs_in_source": 9,
+    "numeric_markers_in_range": [
+      4
+    ]
+  },
+  {
+    "id": "WX-ci-1000-459",
+    "author": "苏轼",
+    "rhythmic": "水调歌头",
+    "incipit": "明月几时有",
+    "breaks": "4",
+    "reading": "上片由举杯问天到高寒与人间的选择；过片月光落到阁、户与无眠者，随后从月圆人离的张力推开到两地共见。",
+    "source": {
+      "path": "宋词/ci.song.1000.json",
+      "blob": "c9723ff21a3ea7b2049733d2c5c674a852a9ca5c",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.1000.json",
+      "index": 459
+    },
+    "paragraphs_in_source": 8,
+    "numeric_markers_in_range": [
+      4
+    ]
+  },
+  {
+    "id": "WX-ci-1000-467",
+    "author": "苏轼",
+    "rhythmic": "念奴娇",
+    "incipit": "大江东去",
+    "breaks": "4",
+    "reading": "上片江水、故垒与惊涛给历史设置地理尺度；下片收近到公瑾的风姿，再折回词人华发与眼前江月。此录作“强虏”“人间”。",
+    "source": {
+      "path": "宋词/ci.song.1000.json",
+      "blob": "c9723ff21a3ea7b2049733d2c5c674a852a9ca5c",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.1000.json",
+      "index": 467
+    },
+    "paragraphs_in_source": 8,
+    "numeric_markers_in_range": [
+      4
+    ]
+  },
+  {
+    "id": "WX-ci-1000-578",
+    "author": "苏轼",
+    "rhythmic": "江神子・江城子",
+    "incipit": "十年生死",
+    "breaks": "5",
+    "reading": "上片假设相逢也未必能认出，过片则让梦将人带回具体的小轩窗；见面以后都无言，篇末由梦中一刻投向年年断肠的明月夜。",
+    "source": {
+      "path": "宋词/ci.song.1000.json",
+      "blob": "c9723ff21a3ea7b2049733d2c5c674a852a9ca5c",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.1000.json",
+      "index": 578
+    },
+    "paragraphs_in_source": 10,
+    "numeric_markers_in_range": [
+      5
+    ]
+  },
+  {
+    "id": "WX-ci-1000-509",
+    "author": "苏轼",
+    "rhythmic": "定风波",
+    "incipit": "莫听穿林",
+    "breaks": "5",
+    "reading": "雨打叶与吟啸徐行写出逆着雨势的步伐；过片以风冷、酒醒与斜照连续改变身体感受，最后才回看风雨与晴的分别。",
+    "source": {
+      "path": "宋词/ci.song.1000.json",
+      "blob": "c9723ff21a3ea7b2049733d2c5c674a852a9ca5c",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.1000.json",
+      "index": 509
+    },
+    "paragraphs_in_source": 11,
+    "numeric_markers_in_range": [
+      5
+    ]
+  },
+  {
+    "id": "WX-ci-6000-716",
+    "author": "李清照",
+    "rhythmic": "声声慢",
+    "incipit": "寻寻觅觅",
+    "breaks": "4",
+    "reading": "上片叠字定下声气，淡酒敌不过风，过雁却带来旧识；下片低向满地黄花，再等到暮雨滴响，处境通过一天中的时间逐段压紧。",
+    "source": {
+      "path": "宋词/ci.song.6000.json",
+      "blob": "b62ee03b0f4eed639f1b47c50255f1d5e277a6c4",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.6000.json",
+      "index": 716
+    },
+    "paragraphs_in_source": 9,
+    "numeric_markers_in_range": [
+      4
+    ]
+  },
+  {
+    "id": "WX-ci-6000-693",
+    "author": "李清照",
+    "rhythmic": "一剪梅・一翦梅",
+    "incipit": "红藕香残",
+    "breaks": "3",
+    "reading": "上片由荷残的触感走到舟、水面与雁书的设想，本录作“雪中谁寄”；下片花水向外流，愁思却从眉头移到心头，一外一内彼此相反。",
+    "source": {
+      "path": "宋词/ci.song.6000.json",
+      "blob": "b62ee03b0f4eed639f1b47c50255f1d5e277a6c4",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.6000.json",
+      "index": 693
+    },
+    "paragraphs_in_source": 6,
+    "numeric_markers_in_range": [
+      3
+    ]
+  },
+  {
+    "id": "WX-ci-6000-685",
+    "author": "李清照",
+    "rhythmic": "如梦令",
+    "incipit": "昨夜雨疏",
+    "breaks": "单调",
+    "reading": "由风雨与余酒交代醒后场景，卷帘人的“依旧”引出“知否”叠问，再以花叶消长完成反转。此篇单调，叠语是同一词段里的推进。",
+    "source": {
+      "path": "宋词/ci.song.6000.json",
+      "blob": "b62ee03b0f4eed639f1b47c50255f1d5e277a6c4",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.6000.json",
+      "index": 685
+    },
+    "paragraphs_in_source": 6,
+    "numeric_markers_in_range": []
+  },
+  {
+    "id": "WX-ci-6000-700",
+    "author": "李清照",
+    "rhythmic": "醉花阴",
+    "incipit": "薄雾浓云",
+    "breaks": "3",
+    "reading": "上片用永昼、炉香和夜凉累积等待；过片回到重阳黄昏的菊香，末句让卷帘之风把人和黄花放到一起。源录“把洒”存原，可与“把酒”录文对看。",
+    "source": {
+      "path": "宋词/ci.song.6000.json",
+      "blob": "b62ee03b0f4eed639f1b47c50255f1d5e277a6c4",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.6000.json",
+      "index": 700
+    },
+    "paragraphs_in_source": 5,
+    "numeric_markers_in_range": [
+      3
+    ]
+  },
+  {
+    "id": "WX-ci-4000-396",
+    "author": "周邦彦",
+    "rhythmic": "苏幕遮",
+    "incipit": "燎沈香",
+    "breaks": "3",
+    "reading": "上片从室内香气推至天明雨后荷叶；下片由“故乡遥”点明此景所触发的乡思，把眼前风荷延长为梦里的轻舟与芙蓉浦。",
+    "source": {
+      "path": "宋词/ci.song.4000.json",
+      "blob": "232e7aa1a1c5e5de3d43d8fa3cd6c6a14720508b",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.4000.json",
+      "index": 396
+    },
+    "paragraphs_in_source": 7,
+    "numeric_markers_in_range": [
+      3
+    ]
+  },
+  {
+    "id": "WX-ci-4000-420",
+    "author": "周邦彦",
+    "rhythmic": "夜游宫",
+    "incipit": "叶下斜阳",
+    "breaks": "4",
+    "reading": "上片桥上冷风与灯市写久立，过片回屋，以听见井桐坠落换取听觉距离，以书一纸收住远望的原因。",
+    "source": {
+      "path": "宋词/ci.song.4000.json",
+      "blob": "232e7aa1a1c5e5de3d43d8fa3cd6c6a14720508b",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.4000.json",
+      "index": 420
+    },
+    "paragraphs_in_source": 8,
+    "numeric_markers_in_range": [
+      4
+    ]
+  },
+  {
+    "id": "WX-ci-4000-415",
+    "author": "周邦彦",
+    "rhythmic": "少年游",
+    "incipit": "并刀如水",
+    "breaks": "2",
+    "reading": "前片先以并刀、吴盐与新橙设色，再给足温帐与炉烟；过片从动作换成低声问答，提出天冷路滑，把挽留藏在可以说出口的理由里。",
+    "source": {
+      "path": "宋词/ci.song.4000.json",
+      "blob": "232e7aa1a1c5e5de3d43d8fa3cd6c6a14720508b",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.4000.json",
+      "index": 415
+    },
+    "paragraphs_in_source": 4,
+    "numeric_markers_in_range": [
+      2
+    ]
+  },
+  {
+    "id": "WX-ci-4000-438",
+    "author": "周邦彦",
+    "rhythmic": "兰陵王",
+    "incipit": "柳阴直",
+    "breaks": "7,12",
+    "reading": "第一段从柳色与折柳丈量客路；第二叠回放离席，船越快就越难回望；第三叠由渡口夕照转向月榭、露桥的往事。三段起于“柳阴直”“闲寻旧踪迹”“凄恻”。",
+    "source": {
+      "path": "宋词/ci.song.4000.json",
+      "blob": "232e7aa1a1c5e5de3d43d8fa3cd6c6a14720508b",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.4000.json",
+      "index": 438
+    },
+    "paragraphs_in_source": 18,
+    "numeric_markers_in_range": [
+      7,
+      12
+    ]
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "anthology_records": 646,
+  "files": [
+    {
+      "source": "form/README.md",
+      "file": "form-guide.md",
+      "sha256": "be6ea5ef3daceed5453bff6ac83b6f81f0cfbc48b8fdc750a8a6799ad05048af"
+    },
+    {
+      "source": "form/UPSTREAM-MIT.txt",
+      "file": "form/UPSTREAM-MIT.txt",
+      "sha256": "e1464036d0f0ca738de9ebcb697b8faaf6dc2eafd193dc98555f23b409e87599"
+    },
+    {
+      "source": "form/check.py",
+      "file": "form/check.py",
+      "sha256": "6be171c405544a498939b6532a7913fe3babf5f0a99390e919586a3dd17acdae"
+    },
+    {
+      "source": "form/patterns.json",
+      "file": "form/patterns.json",
+      "sha256": "507911531697b65e71c7c092741187d76312dc9da3df2a907cc00961bc19b87c"
+    },
+    {
+      "source": "form/rhyme.tsv",
+      "file": "form/rhyme.tsv",
+      "sha256": "1fc86edce3bcc40ac5303007eed1e36c839667a9de4c6281f4d06d234f416cdf"
+    },
+    {
+      "source": "poetics/classics.jsonl",
+      "file": "selected-texts.jsonl",
+      "sha256": "12d66b06a437b92781b5dce64e7520dfafe4640f79f6b7de604c433eb53f22f9"
+    },
+    {
+      "source": "poetics/comparative.jsonl",
+      "file": "comparative.jsonl",
+      "sha256": "3b0effa7bf7e2c9053a2d8ec1304d69ffc4768ded2905ecb0e258338072e8056"
+    },
+    {
+      "source": "poetics/comparative.md",
+      "file": "comparative.md",
+      "sha256": "4da69ff62a0dc2a69076a7b7896ca4397fde2fe34c064b5e55650f0f2e050d56"
+    },
+    {
+      "source": "poetics/six-books.jsonl",
+      "file": "six-books.jsonl",
+      "sha256": "d651c0cb07338d6322126f54c8c18b4623ee4e87b731855f48ff02e06e72d718"
+    },
+    {
+      "source": "poetics/technique-cards.jsonl",
+      "file": "technique-cards.jsonl",
+      "sha256": "0c969230c4d90fc5a6c5f4377ffc98feabfcc5449843493ffbb391ddf69fca9c"
+    },
+    {
+      "source": "poetics/theory.jsonl",
+      "file": "theory.jsonl",
+      "sha256": "86c26fc1a26aa78e326d73c9547613270805b5b3f185b776a0449a0a8d774043"
+    },
+    {
+      "source": "poetics/topics.md",
+      "file": "topics.md",
+      "sha256": "5d5089dc8323ff70abe08289b91e2cd95f14e626ddc3cd1078535cd82353545a"
+    },
+    {
+      "source": "research/README.md",
+      "file": "research.md",
+      "sha256": "8778a9ef951100270fc587d4632e87a1e670e63bf88c67f0a1e220b86f36a5a4"
+    },
+    {
+      "source": "research/anthologies.sqlite3",
+      "file": "anthologies.sqlite3",
+      "sha256": "3579051692e1781ffbc3eac1c8cac9197953003098c64e2bfc73af6f2b2c8a3d"
+    },
+    {
+      "source": "research/results/characters.tsv",
+      "file": "characters.tsv",
+      "sha256": "363d5c43ab72669af5e09a65f79639677d160d18940c382e569184b05585adc6"
+    },
+    {
+      "source": "research/results/cooccurrence.tsv",
+      "file": "cooccurrence.tsv",
+      "sha256": "6caaacdea00e61bd4ceb161260f540f46a8a399f0f595ff50dde61f4a7f7d632"
+    },
+    {
+      "source": "research/results/denominators.tsv",
+      "file": "denominators.tsv",
+      "sha256": "20be087a247abd707ea0be8204e5b7c1096ecedc1a20ce49800b361dafb83bdd"
+    },
+    {
+      "source": "research/results/dictionary_frequency.tsv",
+      "file": "dictionary-frequency.tsv",
+      "sha256": "5749c87871f0d491bc86d8322c678582f069f73200991876f6957ff2268d55f3"
+    },
+    {
+      "source": "research/results/manifest.json",
+      "file": "research-manifest.json",
+      "sha256": "46c627bbb94bbbd2c9da56b077fa56e6c551f25db8cba19315030fd98f72bc55"
+    },
+    {
+      "source": "research/results/positions.tsv",
+      "file": "positions.tsv",
+      "sha256": "729f9f629e9ee3f54e31d565404836d89d8bf6b01bf688f8d342bf2f08036d42"
+    },
+    {
+      "source": "research/results/query_comparison.json",
+      "file": "questions.json",
+      "sha256": "46e1e418d73943782fdb3aae78e3c70f3cb70abdbc34c3a7cf616a420242edc5"
+    },
+    {
+      "source": [
+        "ci-studies/readings-verified.json",
+        "ci-studies/records.jsonl"
+      ],
+      "file": "ci-readings.jsonl",
+      "sha256": "5965b6cbd14a6b2a5e0f69d921fad5ed62930480ec9df8c6ec4e8dd778846eab"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "repository": "chinese-poetry/chinese-poetry",
+  "commit": "b8594f81a89752241442f2ce267d6f66f96704ee",
+  "sources": [
+    {
+      "path": "诗经/shijing.json",
+      "local_file": "shijing.json",
+      "blob_sha": "78d1eb2638411b2ed0821db21348bd4a727ba8fa",
+      "collection": "诗经",
+      "period": "先秦",
+      "text_field": "content",
+      "records": 305
+    },
+    {
+      "path": "楚辞/chuci.json",
+      "local_file": "chuci.json",
+      "blob_sha": "3a8d89caa7c5349977345c8e1635f3adda37e1af",
+      "collection": "楚辞",
+      "period": "先秦至汉",
+      "text_field": "content",
+      "records": 65
+    },
+    {
+      "path": "五代诗词/nantang/poetrys.json",
+      "local_file": "nantang.json",
+      "blob_sha": "537fe132e196847e9124b088c404030722ce7848",
+      "collection": "南唐二主词",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 45
+    },
+    {
+      "path": "纳兰性德/纳兰性德诗集.json",
+      "local_file": "nalan.json",
+      "blob_sha": "d82c2b20ec9250ebac566010bced81f67b67de58",
+      "collection": "纳兰性德词",
+      "period": "清",
+      "text_field": "para",
+      "records": 258
+    },
+    {
+      "path": "LICENSE",
+      "local_file": "LICENSE",
+      "blob_sha": "cd6a57cd38bd26ccde0a6708b43ffe1935fff03d"
+    },
+    {
+      "path": "五代诗词/huajianji/huajianji-0-preface.json",
+      "local_file": "huajianji-0-preface.json",
+      "blob_sha": "f55e3597d6f31405b4a3d313163163eb2cfb615d",
+      "collection": "花间集序",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 1
+    },
+    {
+      "path": "五代诗词/huajianji/huajianji-1-juan.json",
+      "local_file": "huajianji-1-juan.json",
+      "blob_sha": "d83d902a14805b1ada67bc6b7436740787cfcf04",
+      "collection": "花间集",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 50
+    },
+    {
+      "path": "五代诗词/huajianji/huajianji-2-juan.json",
+      "local_file": "huajianji-2-juan.json",
+      "blob_sha": "2aed568994b64f954a42ca9d3c0248330cba3294",
+      "collection": "花间集",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 50
+    },
+    {
+      "path": "五代诗词/huajianji/huajianji-3-juan.json",
+      "local_file": "huajianji-3-juan.json",
+      "blob_sha": "5a996d15062656eea46cbf2b45cd5b19b9b85086",
+      "collection": "花间集",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 50
+    },
+    {
+      "path": "五代诗词/huajianji/huajianji-4-juan.json",
+      "local_file": "huajianji-4-juan.json",
+      "blob_sha": "a85d4b1d6fa982eb0287aa5357001c7a7448337f",
+      "collection": "花间集",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 50
+    },
+    {
+      "path": "五代诗词/huajianji/huajianji-5-juan.json",
+      "local_file": "huajianji-5-juan.json",
+      "blob_sha": "a930a4f0ce74b6b0abe0466c90a05976e4a13bd4",
+      "collection": "花间集",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 48
+    },
+    {
+      "path": "五代诗词/huajianji/huajianji-6-juan.json",
+      "local_file": "huajianji-6-juan.json",
+      "blob_sha": "ee077347bc08abb1bbe650adb3ef2828c861e57a",
+      "collection": "花间集",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 50
+    },
+    {
+      "path": "五代诗词/huajianji/huajianji-7-juan.json",
+      "local_file": "huajianji-7-juan.json",
+      "blob_sha": "ab39c5e93e65e299175b8dfa3de01aed560e9e4d",
+      "collection": "花间集",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 50
+    },
+    {
+      "path": "五代诗词/huajianji/huajianji-8-juan.json",
+      "local_file": "huajianji-8-juan.json",
+      "blob_sha": "be5e22a1dc3b5c596e60a63c22cc0034e4c5c235",
+      "collection": "花间集",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 50
+    },
+    {
+      "path": "五代诗词/huajianji/huajianji-9-juan.json",
+      "local_file": "huajianji-9-juan.json",
+      "blob_sha": "e41fae35792641c399a9a8183205563224c897bf",
+      "collection": "花间集",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 49
+    },
+    {
+      "path": "五代诗词/huajianji/huajianji-x-juan.json",
+      "local_file": "huajianji-x-juan.json",
+      "blob_sha": "65743d83d9f024c57cbc8085bea9a7a06809ec5d",
+      "collection": "花间集",
+      "period": "五代",
+      "text_field": "paragraphs",
+      "records": 50
+    }
+  ]
+}

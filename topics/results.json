@@ -1,0 +1,1769 @@
+{
+  "source": "anthologies.sqlite3",
+  "sha256": "3579051692e1781ffbc3eac1c8cac9197953003098c64e2bfc73af6f2b2c8a3d",
+  "input": 646,
+  "retained": 624,
+  "dedup": [
+    {
+      "removed": 47,
+      "kept": 9,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 125,
+      "kept": 70,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 169,
+      "kept": 5,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 190,
+      "kept": 70,
+      "reason": "近似版本",
+      "jaccard": 0.8537
+    },
+    {
+      "removed": 255,
+      "kept": 83,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 258,
+      "kept": 174,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 259,
+      "kept": 175,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 301,
+      "kept": 183,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 307,
+      "kept": 7,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 309,
+      "kept": 174,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 341,
+      "kept": 313,
+      "reason": "近似版本",
+      "jaccard": 0.8065
+    },
+    {
+      "removed": 343,
+      "kept": 315,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 344,
+      "kept": 316,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 346,
+      "kept": 272,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 347,
+      "kept": 244,
+      "reason": "近似版本",
+      "jaccard": 0.8144
+    },
+    {
+      "removed": 348,
+      "kept": 306,
+      "reason": "近似版本",
+      "jaccard": 0.8462
+    },
+    {
+      "removed": 351,
+      "kept": 304,
+      "reason": "近似版本",
+      "jaccard": 0.8879
+    },
+    {
+      "removed": 352,
+      "kept": 305,
+      "reason": "近似版本",
+      "jaccard": 0.8833
+    },
+    {
+      "removed": 357,
+      "kept": 200,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 361,
+      "kept": 239,
+      "reason": "正文相同",
+      "jaccard": 1.0
+    },
+    {
+      "removed": 385,
+      "kept": 383,
+      "reason": "近似版本",
+      "jaccard": 0.913
+    },
+    {
+      "removed": 633,
+      "kept": 629,
+      "reason": "近似版本",
+      "jaccard": 0.9024
+    }
+  ],
+  "split_seed": 20261127,
+  "train": 433,
+  "test": 191,
+  "train_authors": [
+    "不詳",
+    "丘爲",
+    "严仁",
+    "仲殊",
+    "俞国宝",
+    "元結",
+    "刘一止",
+    "刘克庄",
+    "刘辰翁",
+    "刘过",
+    "劉方平",
+    "劉眘虛",
+    "劉禹錫",
+    "史达祖",
+    "叶梦得",
+    "司空曙",
+    "吴文英",
+    "周密",
+    "周紫芝",
+    "周邦彦",
+    "嚴維",
+    "孔夷",
+    "孟浩然",
+    "孟郊",
+    "宋之問",
+    "宋祁",
+    "岳飞",
+    "崔塗",
+    "崔曙",
+    "崔顥",
+    "常建",
+    "廖世美",
+    "张",
+    "张元干",
+    "张先",
+    "张孝祥",
+    "张抡",
+    "張喬",
+    "張祜",
+    "張籍",
+    "張繼",
+    "戴叔倫",
+    "时彦",
+    "明皇帝",
+    "晁冲之",
+    "晁端礼",
+    "晁补之",
+    "晏几道",
+    "晏殊",
+    "朱嗣发",
+    "朱慶餘",
+    "朱斌",
+    "朱服",
+    "李之仪",
+    "李商隱",
+    "李清照",
+    "李玉",
+    "李甲",
+    "李白",
+    "李端",
+    "李邴",
+    "李重元",
+    "李頎",
+    "李頻",
+    "杜審言",
+    "柳中庸",
+    "柳宗元",
+    "柳永",
+    "楊敬述進",
+    "權德輿",
+    "欧阳修",
+    "毛滂",
+    "溫庭筠",
+    "潘希白",
+    "潘汾",
+    "無名氏",
+    "王勃",
+    "王安石",
+    "王建",
+    "王昌齡",
+    "王涯",
+    "王灣",
+    "王翰",
+    "王观",
+    "田为",
+    "白居易",
+    "皇甫冉",
+    "盧綸",
+    "秦观",
+    "秦韜玉",
+    "程垓",
+    "章良能",
+    "綦毋潛",
+    "舒亶",
+    "苏过",
+    "范仲淹",
+    "范成大",
+    "蔡伸",
+    "蔡襄",
+    "裴迪",
+    "西鄙人",
+    "賈島",
+    "贺铸",
+    "赵令",
+    "辛弃疾",
+    "鄭畋",
+    "釋明辯",
+    "金昌緒",
+    "钱惟演",
+    "陆叡",
+    "陆淞",
+    "陈与义",
+    "陈亮",
+    "陈克",
+    "陳子昂",
+    "陳陶",
+    "韋應物",
+    "韋莊",
+    "韓偓",
+    "韓愈",
+    "韓翃",
+    "韩缜",
+    "顧況",
+    "駱賓王",
+    "黄孝迈",
+    "黄拱"
+  ],
+  "test_authors": [
+    "万俟咏",
+    "元稹",
+    "劉長卿",
+    "卢祖皋",
+    "吕渭老",
+    "姚云文",
+    "姜夔",
+    "岑參",
+    "张炎",
+    "張九齡",
+    "張旭",
+    "張泌",
+    "彭元逊",
+    "无名氏",
+    "曹组",
+    "李元膺",
+    "李益",
+    "杜牧",
+    "杜甫",
+    "杜荀鶴",
+    "沈佺期",
+    "王之渙",
+    "王沂孙",
+    "王維",
+    "皎然",
+    "祖詠",
+    "苏轼",
+    "蒋捷",
+    "薛逢",
+    "袁去华",
+    "許渾",
+    "赵佶",
+    "錢起",
+    "陆游",
+    "韩",
+    "韩元吉",
+    "馬戴",
+    "高適"
+  ],
+  "configs": [
+    {
+      "k": 6,
+      "sizes": [
+        1
+      ],
+      "vocabulary": 1651,
+      "heldout_zero_vector": 0,
+      "models": [
+        {
+          "seed": 17,
+          "iterations": 6,
+          "converged": true,
+          "train_mean_cosine": 0.3138,
+          "test_mean_cosine": 0.2768
+        },
+        {
+          "seed": 53,
+          "iterations": 9,
+          "converged": true,
+          "train_mean_cosine": 0.3083,
+          "test_mean_cosine": 0.2766
+        },
+        {
+          "seed": 97,
+          "iterations": 6,
+          "converged": true,
+          "train_mean_cosine": 0.3099,
+          "test_mean_cosine": 0.2762
+        }
+      ],
+      "heldout_seed_ari": [
+        {
+          "seeds": [
+            17,
+            53
+          ],
+          "ari": 0.3655
+        },
+        {
+          "seeds": [
+            17,
+            97
+          ],
+          "ari": 0.2539
+        },
+        {
+          "seeds": [
+            53,
+            97
+          ],
+          "ari": 0.5297
+        }
+      ],
+      "heldout_topics_seed17": [
+        {
+          "topic": 1,
+          "keywords": [
+            "花",
+            "春",
+            "风",
+            "无",
+            "时",
+            "红",
+            "人",
+            "不",
+            "归",
+            "香",
+            "来",
+            "云"
+          ],
+          "size": 51,
+          "dynasties": {
+            "宋": 51
+          },
+          "max_author_share": 0.2941,
+          "representatives": [
+            {
+              "id": 425,
+              "author": "韩元吉",
+              "title": "六州歌头",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 58,
+              "opening": "东风著意。",
+              "cosine": 0.4289,
+              "margin": 0.0781,
+              "second_topic": 3
+            },
+            {
+              "id": 618,
+              "author": "王沂孙",
+              "title": "高阳台",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 251,
+              "opening": "残雪庭阴，轻寒帘影，霏霏玉管春葭。",
+              "cosine": 0.4118,
+              "margin": 0.0223,
+              "second_topic": 3
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 565,
+              "author": "赵佶",
+              "title": "燕山亭",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 198,
+              "opening": "裁翦冰绡，打叠数重，冷淡燕脂匀注。",
+              "cosine": 0.3259,
+              "margin": 0.0017,
+              "second_topic": 3
+            }
+          ]
+        },
+        {
+          "topic": 2,
+          "keywords": [
+            "風",
+            "盡",
+            "長",
+            "山",
+            "遠",
+            "門",
+            "時",
+            "雲",
+            "來",
+            "邊",
+            "歸",
+            "萬"
+          ],
+          "size": 29,
+          "dynasties": {
+            "唐": 29
+          },
+          "max_author_share": 0.3103,
+          "representatives": [
+            {
+              "id": 244,
+              "author": "杜甫",
+              "title": "麗人行",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 243,
+              "opening": "三月三日天氣新，長安水邊多麗人。",
+              "cosine": 0.3509,
+              "margin": 0.0142,
+              "second_topic": 5
+            },
+            {
+              "id": 97,
+              "author": "劉長卿",
+              "title": "新年作",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 96,
+              "opening": "鄉心新歲切，天畔獨潸然。",
+              "cosine": 0.3069,
+              "margin": 0.0495,
+              "second_topic": 4
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 96,
+              "author": "劉長卿",
+              "title": "送靈澈上人",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 95,
+              "opening": "蒼蒼竹林寺，杳杳鐘聲晚。",
+              "cosine": 0.1479,
+              "margin": 0.0003,
+              "second_topic": 5
+            }
+          ]
+        },
+        {
+          "topic": 3,
+          "keywords": [
+            "无",
+            "风",
+            "人",
+            "楼",
+            "天",
+            "愁",
+            "云",
+            "更",
+            "烟",
+            "秋",
+            "残",
+            "断"
+          ],
+          "size": 10,
+          "dynasties": {
+            "宋": 10
+          },
+          "max_author_share": 0.3,
+          "representatives": [
+            {
+              "id": 628,
+              "author": "张炎",
+              "title": "月下笛",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 261,
+              "opening": "万里孤云，清游渐远，故人何处。",
+              "cosine": 0.3816,
+              "margin": 0.0066,
+              "second_topic": 1
+            },
+            {
+              "id": 412,
+              "author": "苏轼",
+              "title": "永遇乐",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 45,
+              "opening": "明月如霜，好风如水，清景无限。",
+              "cosine": 0.3797,
+              "margin": 0.032,
+              "second_topic": 1
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 488,
+              "author": "姜夔",
+              "title": "点绛唇",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 121,
+              "opening": "燕雁无心，太湖西畔随云去。",
+              "cosine": 0.2075,
+              "margin": 0.0007,
+              "second_topic": 1
+            }
+          ]
+        },
+        {
+          "topic": 4,
+          "keywords": [
+            "風",
+            "無",
+            "宮",
+            "山",
+            "來",
+            "雲",
+            "雨",
+            "夜",
+            "問",
+            "人",
+            "漢",
+            "見"
+          ],
+          "size": 34,
+          "dynasties": {
+            "唐": 34
+          },
+          "max_author_share": 0.3235,
+          "representatives": [
+            {
+              "id": 60,
+              "author": "王維",
+              "title": "桃源行",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 59,
+              "opening": "漁舟逐水愛山春，兩岸桃花夾去津。",
+              "cosine": 0.4275,
+              "margin": 0.0062,
+              "second_topic": 5
+            },
+            {
+              "id": 102,
+              "author": "劉長卿",
+              "title": "長沙過賈誼宅",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 101,
+              "opening": "三年謫宦此棲遲，萬古惟留楚客悲。",
+              "cosine": 0.3248,
+              "margin": 0.0386,
+              "second_topic": 5
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 95,
+              "author": "劉長卿",
+              "title": "送方外上人",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 94,
+              "opening": "孤雲將野鶴，豈向人間住。",
+              "cosine": 0.192,
+              "margin": 0.0005,
+              "second_topic": 2
+            }
+          ]
+        },
+        {
+          "topic": 5,
+          "keywords": [
+            "不",
+            "月",
+            "風",
+            "無",
+            "長",
+            "人",
+            "來",
+            "萬",
+            "時",
+            "飛",
+            "夜",
+            "明"
+          ],
+          "size": 65,
+          "dynasties": {
+            "唐": 65
+          },
+          "max_author_share": 0.3846,
+          "representatives": [
+            {
+              "id": 250,
+              "author": "杜甫",
+              "title": "韋諷錄事宅觀曹將軍畫馬圖",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 249,
+              "opening": "國初已來畫鞍馬，神妙獨數江都王。",
+              "cosine": 0.4449,
+              "margin": 0.0414,
+              "second_topic": 4
+            },
+            {
+              "id": 242,
+              "author": "杜甫",
+              "title": "兵車行",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 241,
+              "opening": "車轔轔，馬蕭蕭，行人弓箭各在腰。",
+              "cosine": 0.4145,
+              "margin": 0.0318,
+              "second_topic": 4
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 295,
+              "author": "岑參",
+              "title": "白雪歌送武判官歸京",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 294,
+              "opening": "北風捲地白草折，胡天八月即飛雪。",
+              "cosine": 0.3802,
+              "margin": 0.0004,
+              "second_topic": 4
+            }
+          ]
+        },
+        {
+          "topic": 6,
+          "keywords": [
+            "妾",
+            "問",
+            "停",
+            "借",
+            "起",
+            "誓",
+            "不",
+            "兒",
+            "鴛",
+            "鴦",
+            "橫",
+            "是"
+          ],
+          "size": 2,
+          "dynasties": {
+            "唐": 2
+          },
+          "max_author_share": 1.0,
+          "representatives": [
+            {
+              "id": 88,
+              "author": "李益",
+              "title": "江南詞",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 87,
+              "opening": "嫁得瞿塘賈，朝朝悞妾期。",
+              "cosine": 0.1493,
+              "margin": 0.06,
+              "second_topic": 2
+            },
+            {
+              "id": 335,
+              "author": "李益",
+              "title": "相和歌辭 江南曲",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 334,
+              "opening": "嫁得瞿塘賈，朝朝誤妾期。",
+              "cosine": 0.1493,
+              "margin": 0.06,
+              "second_topic": 2
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 88,
+              "author": "李益",
+              "title": "江南詞",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 87,
+              "opening": "嫁得瞿塘賈，朝朝悞妾期。",
+              "cosine": 0.1493,
+              "margin": 0.06,
+              "second_topic": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "k": 9,
+      "sizes": [
+        1
+      ],
+      "vocabulary": 1651,
+      "heldout_zero_vector": 0,
+      "models": [
+        {
+          "seed": 17,
+          "iterations": 6,
+          "converged": true,
+          "train_mean_cosine": 0.3247,
+          "test_mean_cosine": 0.275
+        },
+        {
+          "seed": 53,
+          "iterations": 5,
+          "converged": true,
+          "train_mean_cosine": 0.3199,
+          "test_mean_cosine": 0.2728
+        },
+        {
+          "seed": 97,
+          "iterations": 13,
+          "converged": true,
+          "train_mean_cosine": 0.3247,
+          "test_mean_cosine": 0.2743
+        }
+      ],
+      "heldout_seed_ari": [
+        {
+          "seeds": [
+            17,
+            53
+          ],
+          "ari": 0.2344
+        },
+        {
+          "seeds": [
+            17,
+            97
+          ],
+          "ari": 0.2226
+        },
+        {
+          "seeds": [
+            53,
+            97
+          ],
+          "ari": 0.2705
+        }
+      ],
+      "heldout_topics_seed17": [
+        {
+          "topic": 1,
+          "keywords": [
+            "春",
+            "花",
+            "风",
+            "香",
+            "归",
+            "红",
+            "人",
+            "无",
+            "梦",
+            "云",
+            "不",
+            "尽"
+          ],
+          "size": 42,
+          "dynasties": {
+            "宋": 42
+          },
+          "max_author_share": 0.3095,
+          "representatives": [
+            {
+              "id": 425,
+              "author": "韩元吉",
+              "title": "六州歌头",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 58,
+              "opening": "东风著意。",
+              "cosine": 0.4204,
+              "margin": 0.0307,
+              "second_topic": 9
+            },
+            {
+              "id": 618,
+              "author": "王沂孙",
+              "title": "高阳台",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 251,
+              "opening": "残雪庭阴，轻寒帘影，霏霏玉管春葭。",
+              "cosine": 0.4,
+              "margin": 0.009,
+              "second_topic": 3
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 621,
+              "author": "姚云文",
+              "title": "紫萸香慢",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 254,
+              "opening": "近重阳、偏多风雨，绝怜此日暄明。",
+              "cosine": 0.3507,
+              "margin": 0.0,
+              "second_topic": 9
+            }
+          ]
+        },
+        {
+          "topic": 2,
+          "keywords": [
+            "遠",
+            "盡",
+            "山",
+            "風",
+            "長",
+            "門",
+            "萬",
+            "白",
+            "邊",
+            "來",
+            "路",
+            "日"
+          ],
+          "size": 22,
+          "dynasties": {
+            "唐": 22
+          },
+          "max_author_share": 0.2727,
+          "representatives": [
+            {
+              "id": 97,
+              "author": "劉長卿",
+              "title": "新年作",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 96,
+              "opening": "鄉心新歲切，天畔獨潸然。",
+              "cosine": 0.3026,
+              "margin": 0.0242,
+              "second_topic": 7
+            },
+            {
+              "id": 362,
+              "author": "王之渙",
+              "title": "涼州詞二首 一",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 361,
+              "opening": "黃河遠上白雲間，一片孤城萬仞山。",
+              "cosine": 0.2983,
+              "margin": 0.0571,
+              "second_topic": 4
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 44,
+              "author": "元稹",
+              "title": "遣悲懷三首 一",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 43,
+              "opening": "謝公最小偏憐女，嫁與黔婁百事乖。",
+              "cosine": 0.1968,
+              "margin": 0.0002,
+              "second_topic": 5
+            }
+          ]
+        },
+        {
+          "topic": 3,
+          "keywords": [
+            "人",
+            "风",
+            "更",
+            "无",
+            "相",
+            "云",
+            "月",
+            "夜",
+            "天",
+            "影",
+            "金",
+            "泪"
+          ],
+          "size": 5,
+          "dynasties": {
+            "唐": 1,
+            "宋": 4
+          },
+          "max_author_share": 0.4,
+          "representatives": [
+            {
+              "id": 412,
+              "author": "苏轼",
+              "title": "永遇乐",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 45,
+              "opening": "明月如霜，好风如水，清景无限。",
+              "cosine": 0.3557,
+              "margin": 0.0128,
+              "second_topic": 8
+            },
+            {
+              "id": 617,
+              "author": "王沂孙",
+              "title": "齐天乐",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 250,
+              "opening": "一襟馀恨宫魂断，年年翠阴庭树。",
+              "cosine": 0.3155,
+              "margin": 0.0095,
+              "second_topic": 1
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 411,
+              "author": "苏轼",
+              "title": "江神子・江城子",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 44,
+              "opening": "十年生死两茫茫。",
+              "cosine": 0.2841,
+              "margin": 0.0094,
+              "second_topic": 1
+            }
+          ]
+        },
+        {
+          "topic": 4,
+          "keywords": [
+            "山",
+            "宮",
+            "雲",
+            "風",
+            "漢",
+            "落",
+            "見",
+            "雨",
+            "別",
+            "人",
+            "草",
+            "故"
+          ],
+          "size": 28,
+          "dynasties": {
+            "唐": 28
+          },
+          "max_author_share": 0.2857,
+          "representatives": [
+            {
+              "id": 60,
+              "author": "王維",
+              "title": "桃源行",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 59,
+              "opening": "漁舟逐水愛山春，兩岸桃花夾去津。",
+              "cosine": 0.4174,
+              "margin": 0.0016,
+              "second_topic": 7
+            },
+            {
+              "id": 295,
+              "author": "岑參",
+              "title": "白雪歌送武判官歸京",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 294,
+              "opening": "北風捲地白草折，胡天八月即飛雪。",
+              "cosine": 0.3763,
+              "margin": 0.0056,
+              "second_topic": 5
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 75,
+              "author": "杜牧",
+              "title": "贈別二首 一",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 74,
+              "opening": "娉娉褭褭十三餘，豆蔻梢頭二月初。",
+              "cosine": 0.1739,
+              "margin": 0.0005,
+              "second_topic": 2
+            }
+          ]
+        },
+        {
+          "topic": 5,
+          "keywords": [
+            "不",
+            "無",
+            "月",
+            "長",
+            "來",
+            "人",
+            "風",
+            "天",
+            "一",
+            "生",
+            "夜",
+            "見"
+          ],
+          "size": 52,
+          "dynasties": {
+            "唐": 52
+          },
+          "max_author_share": 0.4038,
+          "representatives": [
+            {
+              "id": 250,
+              "author": "杜甫",
+              "title": "韋諷錄事宅觀曹將軍畫馬圖",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 249,
+              "opening": "國初已來畫鞍馬，神妙獨數江都王。",
+              "cosine": 0.4365,
+              "margin": 0.0334,
+              "second_topic": 7
+            },
+            {
+              "id": 242,
+              "author": "杜甫",
+              "title": "兵車行",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 241,
+              "opening": "車轔轔，馬蕭蕭，行人弓箭各在腰。",
+              "cosine": 0.4033,
+              "margin": 0.0273,
+              "second_topic": 4
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 217,
+              "author": "杜甫",
+              "title": "聞官軍收河南河北",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 216,
+              "opening": "劒外忽傳收薊北，初聞涕淚滿衣裳。",
+              "cosine": 0.201,
+              "margin": 0.0001,
+              "second_topic": 2
+            }
+          ]
+        },
+        {
+          "topic": 6,
+          "keywords": [
+            "妾",
+            "借",
+            "起",
+            "誓",
+            "不",
+            "兒",
+            "鴛",
+            "鴦",
+            "橫",
+            "是",
+            "何",
+            "遼"
+          ],
+          "size": 2,
+          "dynasties": {
+            "唐": 2
+          },
+          "max_author_share": 1.0,
+          "representatives": [
+            {
+              "id": 88,
+              "author": "李益",
+              "title": "江南詞",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 87,
+              "opening": "嫁得瞿塘賈，朝朝悞妾期。",
+              "cosine": 0.1609,
+              "margin": 0.0645,
+              "second_topic": 2
+            },
+            {
+              "id": 335,
+              "author": "李益",
+              "title": "相和歌辭 江南曲",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 334,
+              "opening": "嫁得瞿塘賈，朝朝誤妾期。",
+              "cosine": 0.1609,
+              "margin": 0.0645,
+              "second_topic": 2
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 88,
+              "author": "李益",
+              "title": "江南詞",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 87,
+              "opening": "嫁得瞿塘賈，朝朝悞妾期。",
+              "cosine": 0.1609,
+              "margin": 0.0645,
+              "second_topic": 2
+            }
+          ]
+        },
+        {
+          "topic": 7,
+          "keywords": [
+            "風",
+            "山",
+            "雲",
+            "客",
+            "時",
+            "聲",
+            "飛",
+            "來",
+            "頭",
+            "夜",
+            "歸",
+            "姑"
+          ],
+          "size": 25,
+          "dynasties": {
+            "唐": 25
+          },
+          "max_author_share": 0.36,
+          "representatives": [
+            {
+              "id": 254,
+              "author": "杜甫",
+              "title": "觀公孫大娘弟子舞劒器行",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 253,
+              "opening": "昔有佳人公孫氏，一舞劒氣動四方。",
+              "cosine": 0.3341,
+              "margin": 0.0109,
+              "second_topic": 5
+            },
+            {
+              "id": 247,
+              "author": "杜甫",
+              "title": "佳人",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 246,
+              "opening": "絕代有佳人，幽居在空谷。",
+              "cosine": 0.2791,
+              "margin": 0.0055,
+              "second_topic": 5
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 145,
+              "author": "王維",
+              "title": "送別",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 144,
+              "opening": "山中相送罷，日暮掩柴扉。",
+              "cosine": 0.1914,
+              "margin": 0.001,
+              "second_topic": 5
+            }
+          ]
+        },
+        {
+          "topic": 8,
+          "keywords": [
+            "无",
+            "人",
+            "楼",
+            "愁",
+            "画",
+            "南",
+            "风",
+            "客",
+            "春",
+            "离",
+            "情",
+            "天"
+          ],
+          "size": 0,
+          "dynasties": {},
+          "max_author_share": 0.0,
+          "representatives": [],
+          "boundaries": []
+        },
+        {
+          "topic": 9,
+          "keywords": [
+            "年",
+            "无",
+            "时",
+            "花",
+            "风",
+            "不",
+            "长",
+            "事",
+            "愁",
+            "人",
+            "酒",
+            "江"
+          ],
+          "size": 15,
+          "dynasties": {
+            "宋": 15
+          },
+          "max_author_share": 0.2,
+          "representatives": [
+            {
+              "id": 467,
+              "author": "彭元逊",
+              "title": "六丑",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 100,
+              "opening": "似东风老大，那复有、当时风气。",
+              "cosine": 0.3696,
+              "margin": 0.0032,
+              "second_topic": 1
+            },
+            {
+              "id": 405,
+              "author": "苏轼",
+              "title": "水调歌头",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 38,
+              "opening": "明月几时有，把酒问青天。",
+              "cosine": 0.3602,
+              "margin": 0.0297,
+              "second_topic": 3
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 467,
+              "author": "彭元逊",
+              "title": "六丑",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 100,
+              "opening": "似东风老大，那复有、当时风气。",
+              "cosine": 0.3696,
+              "margin": 0.0032,
+              "second_topic": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "sizes": [
+        1,
+        2
+      ],
+      "vocabulary": 2659,
+      "heldout_zero_vector": 0,
+      "models": [
+        {
+          "seed": 17,
+          "iterations": 6,
+          "converged": true,
+          "train_mean_cosine": 0.2849,
+          "test_mean_cosine": 0.2561
+        },
+        {
+          "seed": 53,
+          "iterations": 6,
+          "converged": true,
+          "train_mean_cosine": 0.2796,
+          "test_mean_cosine": 0.2541
+        },
+        {
+          "seed": 97,
+          "iterations": 6,
+          "converged": true,
+          "train_mean_cosine": 0.2837,
+          "test_mean_cosine": 0.255
+        }
+      ],
+      "heldout_seed_ari": [
+        {
+          "seeds": [
+            17,
+            53
+          ],
+          "ari": 0.3548
+        },
+        {
+          "seeds": [
+            17,
+            97
+          ],
+          "ari": 0.2864
+        },
+        {
+          "seeds": [
+            53,
+            97
+          ],
+          "ari": 0.4029
+        }
+      ],
+      "heldout_topics_seed17": [
+        {
+          "topic": 1,
+          "keywords": [
+            "花",
+            "春",
+            "风",
+            "无",
+            "人",
+            "时",
+            "红",
+            "香",
+            "不",
+            "归",
+            "云",
+            "处"
+          ],
+          "size": 51,
+          "dynasties": {
+            "宋": 51
+          },
+          "max_author_share": 0.3137,
+          "representatives": [
+            {
+              "id": 425,
+              "author": "韩元吉",
+              "title": "六州歌头",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 58,
+              "opening": "东风著意。",
+              "cosine": 0.3972,
+              "margin": 0.0768,
+              "second_topic": 3
+            },
+            {
+              "id": 635,
+              "author": "万俟咏",
+              "title": "三台",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 268,
+              "opening": "见梨花初带夜月，海棠半含朝雨。",
+              "cosine": 0.3703,
+              "margin": 0.0686,
+              "second_topic": 3
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 617,
+              "author": "王沂孙",
+              "title": "齐天乐",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 250,
+              "opening": "一襟馀恨宫魂断，年年翠阴庭树。",
+              "cosine": 0.2917,
+              "margin": 0.0001,
+              "second_topic": 3
+            }
+          ]
+        },
+        {
+          "topic": 2,
+          "keywords": [
+            "風",
+            "雲",
+            "門",
+            "山",
+            "長",
+            "盡",
+            "白",
+            "時",
+            "遠",
+            "入",
+            "日",
+            "人"
+          ],
+          "size": 31,
+          "dynasties": {
+            "唐": 31
+          },
+          "max_author_share": 0.2258,
+          "representatives": [
+            {
+              "id": 100,
+              "author": "劉長卿",
+              "title": "餞別王十一南遊",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 99,
+              "opening": "望君煙水闊，揮手淚霑巾。",
+              "cosine": 0.2809,
+              "margin": 0.0422,
+              "second_topic": 5
+            },
+            {
+              "id": 97,
+              "author": "劉長卿",
+              "title": "新年作",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 96,
+              "opening": "鄉心新歲切，天畔獨潸然。",
+              "cosine": 0.2715,
+              "margin": 0.0249,
+              "second_topic": 5
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 81,
+              "author": "許渾",
+              "title": "早秋三首 一",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 80,
+              "opening": "遙夜泛清瑟，西風生翠蘿。",
+              "cosine": 0.2101,
+              "margin": 0.0001,
+              "second_topic": 5
+            }
+          ]
+        },
+        {
+          "topic": 3,
+          "keywords": [
+            "无",
+            "风",
+            "人",
+            "天",
+            "楼",
+            "一",
+            "残",
+            "云",
+            "梦",
+            "去",
+            "阳",
+            "断"
+          ],
+          "size": 11,
+          "dynasties": {
+            "唐": 1,
+            "宋": 10
+          },
+          "max_author_share": 0.5455,
+          "representatives": [
+            {
+              "id": 628,
+              "author": "张炎",
+              "title": "月下笛",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 261,
+              "opening": "万里孤云，清游渐远，故人何处。",
+              "cosine": 0.3344,
+              "margin": 0.0028,
+              "second_topic": 1
+            },
+            {
+              "id": 412,
+              "author": "苏轼",
+              "title": "永遇乐",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 45,
+              "opening": "明月如霜，好风如水，清景无限。",
+              "cosine": 0.3249,
+              "margin": 0.0288,
+              "second_topic": 1
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 628,
+              "author": "张炎",
+              "title": "月下笛",
+              "dynasty": "宋",
+              "source_path": "宋词/宋词三百首.json",
+              "source_index": 261,
+              "opening": "万里孤云，清游渐远，故人何处。",
+              "cosine": 0.3344,
+              "margin": 0.0028,
+              "second_topic": 1
+            }
+          ]
+        },
+        {
+          "topic": 4,
+          "keywords": [
+            "風",
+            "宮",
+            "山",
+            "無",
+            "雲",
+            "歸",
+            "雨",
+            "夜",
+            "漢",
+            "樹",
+            "三",
+            "落"
+          ],
+          "size": 28,
+          "dynasties": {
+            "唐": 28
+          },
+          "max_author_share": 0.2857,
+          "representatives": [
+            {
+              "id": 60,
+              "author": "王維",
+              "title": "桃源行",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 59,
+              "opening": "漁舟逐水愛山春，兩岸桃花夾去津。",
+              "cosine": 0.4042,
+              "margin": 0.01,
+              "second_topic": 2
+            },
+            {
+              "id": 139,
+              "author": "王維",
+              "title": "奉和聖製從蓬萊向興慶閣道中留春雨中春望之作應制",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 138,
+              "opening": "渭水自縈秦塞曲，黃山舊遶漢宮斜。",
+              "cosine": 0.2954,
+              "margin": 0.0433,
+              "second_topic": 2
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 74,
+              "author": "杜牧",
+              "title": "泊秦淮",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 73,
+              "opening": "煙籠寒水月籠沙，夜泊秦淮近酒家。",
+              "cosine": 0.147,
+              "margin": 0.0003,
+              "second_topic": 5
+            }
+          ]
+        },
+        {
+          "topic": 5,
+          "keywords": [
+            "不",
+            "來",
+            "月",
+            "人",
+            "萬",
+            "風",
+            "日",
+            "夜",
+            "明",
+            "見",
+            "歸",
+            "無"
+          ],
+          "size": 68,
+          "dynasties": {
+            "唐": 68
+          },
+          "max_author_share": 0.3971,
+          "representatives": [
+            {
+              "id": 250,
+              "author": "杜甫",
+              "title": "韋諷錄事宅觀曹將軍畫馬圖",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 249,
+              "opening": "國初已來畫鞍馬，神妙獨數江都王。",
+              "cosine": 0.4235,
+              "margin": 0.0411,
+              "second_topic": 4
+            },
+            {
+              "id": 242,
+              "author": "杜甫",
+              "title": "兵車行",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 241,
+              "opening": "車轔轔，馬蕭蕭，行人弓箭各在腰。",
+              "cosine": 0.3878,
+              "margin": 0.0365,
+              "second_topic": 4
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 264,
+              "author": "張九齡",
+              "title": "感遇十二首 二",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 263,
+              "opening": "幽林歸獨臥，滯慮洗孤清。",
+              "cosine": 0.2062,
+              "margin": 0.0013,
+              "second_topic": 2
+            }
+          ]
+        },
+        {
+          "topic": 6,
+          "keywords": [
+            "妾",
+            "起",
+            "借",
+            "停",
+            "不",
+            "借問",
+            "問",
+            "夢",
+            "枝上",
+            "相",
+            "打",
+            "何處"
+          ],
+          "size": 2,
+          "dynasties": {
+            "唐": 2
+          },
+          "max_author_share": 1.0,
+          "representatives": [
+            {
+              "id": 88,
+              "author": "李益",
+              "title": "江南詞",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 87,
+              "opening": "嫁得瞿塘賈，朝朝悞妾期。",
+              "cosine": 0.1217,
+              "margin": 0.0336,
+              "second_topic": 4
+            },
+            {
+              "id": 335,
+              "author": "李益",
+              "title": "相和歌辭 江南曲",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 334,
+              "opening": "嫁得瞿塘賈，朝朝誤妾期。",
+              "cosine": 0.1217,
+              "margin": 0.0336,
+              "second_topic": 4
+            }
+          ],
+          "boundaries": [
+            {
+              "id": 88,
+              "author": "李益",
+              "title": "江南詞",
+              "dynasty": "唐",
+              "source_path": "全唐诗/唐诗三百首.json",
+              "source_index": 87,
+              "opening": "嫁得瞿塘賈，朝朝悞妾期。",
+              "cosine": 0.1217,
+              "margin": 0.0336,
+              "second_topic": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_config_ari_seed17": [
+    {
+      "configs": [
+        1,
+        2
+      ],
+      "ari": 0.4995
+    },
+    {
+      "configs": [
+        1,
+        3
+      ],
+      "ari": 0.6247
+    },
+    {
+      "configs": [
+        2,
+        3
+      ],
+      "ari": 0.4537
+    }
+  ]
+}

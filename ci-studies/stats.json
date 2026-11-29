@@ -1,0 +1,1123 @@
+{
+  "source_files_verified": 22,
+  "source_rows": 21050,
+  "selected_rows": 1666,
+  "readings_verified": 28,
+  "authors": {
+    "秦观": {
+      "records": 90,
+      "unique_exact_tune_and_paragraphs": 90,
+      "unique_han_only_texts": 90,
+      "distinct_source_tune_labels": 49,
+      "han_characters_total": 5516,
+      "han_characters_per_record": {
+        "min": 7,
+        "median": 52.0,
+        "max": 115
+      },
+      "top_tune_labels": [
+        [
+          "调笑令",
+          10
+        ],
+        [
+          "满庭芳",
+          6
+        ],
+        [
+          "浣溪沙",
+          5
+        ],
+        [
+          "如梦令",
+          5
+        ],
+        [
+          "望海潮",
+          4
+        ],
+        [
+          "阮郎归",
+          4
+        ],
+        [
+          "江城子",
+          3
+        ],
+        [
+          "虞美人",
+          3
+        ],
+        [
+          "南歌子",
+          3
+        ],
+        [
+          "失调名",
+          3
+        ]
+      ],
+      "top_han_characters": [
+        [
+          "人",
+          77
+        ],
+        [
+          "花",
+          56
+        ],
+        [
+          "无",
+          55
+        ],
+        [
+          "风",
+          54
+        ],
+        [
+          "不",
+          46
+        ],
+        [
+          "春",
+          42
+        ],
+        [
+          "一",
+          40
+        ],
+        [
+          "水",
+          36
+        ],
+        [
+          "有",
+          35
+        ],
+        [
+          "红",
+          34
+        ],
+        [
+          "处",
+          34
+        ],
+        [
+          "相",
+          33
+        ],
+        [
+          "飞",
+          31
+        ],
+        [
+          "时",
+          31
+        ],
+        [
+          "云",
+          30
+        ],
+        [
+          "香",
+          29
+        ],
+        [
+          "天",
+          29
+        ],
+        [
+          "玉",
+          29
+        ],
+        [
+          "楼",
+          28
+        ],
+        [
+          "月",
+          28
+        ]
+      ],
+      "readings": 4
+    },
+    "姜夔": {
+      "records": 87,
+      "unique_exact_tune_and_paragraphs": 87,
+      "unique_han_only_texts": 87,
+      "distinct_source_tune_labels": 58,
+      "han_characters_total": 6384,
+      "han_characters_per_record": {
+        "min": 30,
+        "median": 77,
+        "max": 116
+      },
+      "top_tune_labels": [
+        [
+          "卜算子",
+          8
+        ],
+        [
+          "鹧鸪天",
+          7
+        ],
+        [
+          "浣溪沙",
+          6
+        ],
+        [
+          "点绛唇",
+          3
+        ],
+        [
+          "虞美人",
+          3
+        ],
+        [
+          "念奴娇",
+          3
+        ],
+        [
+          "小重山令・小重山",
+          2
+        ],
+        [
+          "蓦山溪",
+          2
+        ],
+        [
+          "阮郎归",
+          2
+        ],
+        [
+          "永遇乐",
+          2
+        ]
+      ],
+      "top_han_characters": [
+        [
+          "人",
+          80
+        ],
+        [
+          "一",
+          58
+        ],
+        [
+          "春",
+          55
+        ],
+        [
+          "花",
+          53
+        ],
+        [
+          "风",
+          52
+        ],
+        [
+          "时",
+          50
+        ],
+        [
+          "来",
+          40
+        ],
+        [
+          "归",
+          39
+        ],
+        [
+          "无",
+          38
+        ],
+        [
+          "有",
+          36
+        ],
+        [
+          "去",
+          35
+        ],
+        [
+          "云",
+          35
+        ],
+        [
+          "不",
+          35
+        ],
+        [
+          "月",
+          33
+        ],
+        [
+          "夜",
+          33
+        ],
+        [
+          "西",
+          33
+        ],
+        [
+          "今",
+          31
+        ],
+        [
+          "与",
+          30
+        ],
+        [
+          "未",
+          29
+        ],
+        [
+          "红",
+          29
+        ]
+      ],
+      "readings": 4
+    },
+    "晏几道": {
+      "records": 260,
+      "unique_exact_tune_and_paragraphs": 260,
+      "unique_han_only_texts": 260,
+      "distinct_source_tune_labels": 55,
+      "han_characters_total": 13393,
+      "han_characters_per_record": {
+        "min": 36,
+        "median": 48.0,
+        "max": 105
+      },
+      "top_tune_labels": [
+        [
+          "采桑子",
+          25
+        ],
+        [
+          "浣溪沙",
+          21
+        ],
+        [
+          "鹧鸪天",
+          19
+        ],
+        [
+          "清平乐",
+          18
+        ],
+        [
+          "蝶恋花",
+          15
+        ],
+        [
+          "生查子",
+          13
+        ],
+        [
+          "玉楼春",
+          13
+        ],
+        [
+          "菩萨蛮",
+          9
+        ],
+        [
+          "虞美人",
+          9
+        ],
+        [
+          "临江仙",
+          8
+        ]
+      ],
+      "top_han_characters": [
+        [
+          "花",
+          173
+        ],
+        [
+          "春",
+          158
+        ],
+        [
+          "人",
+          135
+        ],
+        [
+          "红",
+          121
+        ],
+        [
+          "风",
+          118
+        ],
+        [
+          "月",
+          117
+        ],
+        [
+          "时",
+          116
+        ],
+        [
+          "来",
+          99
+        ],
+        [
+          "相",
+          97
+        ],
+        [
+          "长",
+          95
+        ],
+        [
+          "楼",
+          92
+        ],
+        [
+          "香",
+          90
+        ],
+        [
+          "年",
+          89
+        ],
+        [
+          "不",
+          85
+        ],
+        [
+          "无",
+          84
+        ],
+        [
+          "夜",
+          83
+        ],
+        [
+          "恨",
+          82
+        ],
+        [
+          "情",
+          82
+        ],
+        [
+          "云",
+          81
+        ],
+        [
+          "一",
+          81
+        ]
+      ],
+      "readings": 4
+    },
+    "辛弃疾": {
+      "records": 629,
+      "unique_exact_tune_and_paragraphs": 629,
+      "unique_han_only_texts": 629,
+      "distinct_source_tune_labels": 105,
+      "han_characters_total": 44297,
+      "han_characters_per_record": {
+        "min": 31,
+        "median": 60,
+        "max": 203
+      },
+      "top_tune_labels": [
+        [
+          "鹧鸪天",
+          63
+        ],
+        [
+          "水调歌头",
+          38
+        ],
+        [
+          "满江红",
+          34
+        ],
+        [
+          "贺新郎",
+          24
+        ],
+        [
+          "临江仙",
+          24
+        ],
+        [
+          "念奴娇",
+          22
+        ],
+        [
+          "菩萨蛮",
+          22
+        ],
+        [
+          "浣溪沙",
+          20
+        ],
+        [
+          "西江月",
+          17
+        ],
+        [
+          "玉楼春",
+          17
+        ]
+      ],
+      "top_han_characters": [
+        [
+          "人",
+          550
+        ],
+        [
+          "风",
+          449
+        ],
+        [
+          "一",
+          412
+        ],
+        [
+          "不",
+          361
+        ],
+        [
+          "来",
+          360
+        ],
+        [
+          "山",
+          340
+        ],
+        [
+          "花",
+          279
+        ],
+        [
+          "有",
+          275
+        ],
+        [
+          "无",
+          257
+        ],
+        [
+          "春",
+          241
+        ],
+        [
+          "如",
+          231
+        ],
+        [
+          "千",
+          229
+        ],
+        [
+          "年",
+          222
+        ],
+        [
+          "君",
+          221
+        ],
+        [
+          "何",
+          220
+        ],
+        [
+          "云",
+          219
+        ],
+        [
+          "时",
+          216
+        ],
+        [
+          "去",
+          216
+        ],
+        [
+          "上",
+          215
+        ],
+        [
+          "是",
+          215
+        ]
+      ],
+      "readings": 4
+    },
+    "苏轼": {
+      "records": 362,
+      "unique_exact_tune_and_paragraphs": 362,
+      "unique_han_only_texts": 362,
+      "distinct_source_tune_labels": 81,
+      "han_characters_total": 20292,
+      "han_characters_per_record": {
+        "min": 7,
+        "median": 52.0,
+        "max": 214
+      },
+      "top_tune_labels": [
+        [
+          "浣溪沙",
+          46
+        ],
+        [
+          "减字木兰花",
+          28
+        ],
+        [
+          "菩萨蛮",
+          22
+        ],
+        [
+          "南乡子",
+          18
+        ],
+        [
+          "南歌子",
+          18
+        ],
+        [
+          "西江月",
+          15
+        ],
+        [
+          "蝶恋花",
+          15
+        ],
+        [
+          "临江仙",
+          14
+        ],
+        [
+          "定风波",
+          11
+        ],
+        [
+          "江神子・江城子",
+          9
+        ]
+      ],
+      "top_han_characters": [
+        [
+          "人",
+          246
+        ],
+        [
+          "风",
+          181
+        ],
+        [
+          "一",
+          181
+        ],
+        [
+          "不",
+          178
+        ],
+        [
+          "花",
+          158
+        ],
+        [
+          "来",
+          149
+        ],
+        [
+          "无",
+          147
+        ],
+        [
+          "何",
+          127
+        ],
+        [
+          "春",
+          125
+        ],
+        [
+          "云",
+          123
+        ],
+        [
+          "月",
+          121
+        ],
+        [
+          "山",
+          111
+        ],
+        [
+          "君",
+          111
+        ],
+        [
+          "归",
+          105
+        ],
+        [
+          "有",
+          104
+        ],
+        [
+          "处",
+          103
+        ],
+        [
+          "清",
+          102
+        ],
+        [
+          "年",
+          99
+        ],
+        [
+          "去",
+          94
+        ],
+        [
+          "时",
+          92
+        ]
+      ],
+      "readings": 4
+    },
+    "李清照": {
+      "records": 52,
+      "unique_exact_tune_and_paragraphs": 52,
+      "unique_han_only_texts": 52,
+      "distinct_source_tune_labels": 36,
+      "han_characters_total": 3022,
+      "han_characters_per_record": {
+        "min": 5,
+        "median": 53.5,
+        "max": 139
+      },
+      "top_tune_labels": [
+        [
+          "浣溪沙",
+          5
+        ],
+        [
+          "失调名",
+          4
+        ],
+        [
+          "蝶恋花",
+          3
+        ],
+        [
+          "渔家傲",
+          2
+        ],
+        [
+          "如梦令",
+          2
+        ],
+        [
+          "菩萨蛮",
+          2
+        ],
+        [
+          "鹧鸪天",
+          2
+        ],
+        [
+          "怨王孙・忆王孙",
+          2
+        ],
+        [
+          "临江仙",
+          2
+        ],
+        [
+          "摊破浣溪沙・山花子",
+          2
+        ]
+      ],
+      "top_han_characters": [
+        [
+          "风",
+          38
+        ],
+        [
+          "人",
+          38
+        ],
+        [
+          "花",
+          35
+        ],
+        [
+          "不",
+          33
+        ],
+        [
+          "春",
+          30
+        ],
+        [
+          "香",
+          26
+        ],
+        [
+          "来",
+          24
+        ],
+        [
+          "日",
+          22
+        ],
+        [
+          "情",
+          20
+        ],
+        [
+          "无",
+          19
+        ],
+        [
+          "上",
+          19
+        ],
+        [
+          "天",
+          17
+        ],
+        [
+          "深",
+          17
+        ],
+        [
+          "更",
+          17
+        ],
+        [
+          "愁",
+          17
+        ],
+        [
+          "月",
+          17
+        ],
+        [
+          "玉",
+          16
+        ],
+        [
+          "雨",
+          16
+        ],
+        [
+          "寒",
+          15
+        ],
+        [
+          "梅",
+          15
+        ]
+      ],
+      "readings": 4
+    },
+    "周邦彦": {
+      "records": 186,
+      "unique_exact_tune_and_paragraphs": 186,
+      "unique_han_only_texts": 186,
+      "distinct_source_tune_labels": 117,
+      "han_characters_total": 13557,
+      "han_characters_per_record": {
+        "min": 14,
+        "median": 60.0,
+        "max": 140
+      },
+      "top_tune_labels": [
+        [
+          "蝶恋花",
+          10
+        ],
+        [
+          "浣溪沙",
+          7
+        ],
+        [
+          "虞美人",
+          6
+        ],
+        [
+          "南乡子",
+          5
+        ],
+        [
+          "玉楼春",
+          5
+        ],
+        [
+          "长相思",
+          5
+        ],
+        [
+          "少年游",
+          4
+        ],
+        [
+          "点绛唇",
+          4
+        ],
+        [
+          "满庭芳",
+          4
+        ],
+        [
+          "蓦山溪",
+          3
+        ]
+      ],
+      "top_han_characters": [
+        [
+          "人",
+          140
+        ],
+        [
+          "风",
+          132
+        ],
+        [
+          "时",
+          90
+        ],
+        [
+          "花",
+          89
+        ],
+        [
+          "无",
+          88
+        ],
+        [
+          "一",
+          79
+        ],
+        [
+          "不",
+          74
+        ],
+        [
+          "春",
+          73
+        ],
+        [
+          "来",
+          72
+        ],
+        [
+          "愁",
+          66
+        ],
+        [
+          "酒",
+          66
+        ],
+        [
+          "雨",
+          65
+        ],
+        [
+          "相",
+          65
+        ],
+        [
+          "夜",
+          64
+        ],
+        [
+          "日",
+          64
+        ],
+        [
+          "香",
+          63
+        ],
+        [
+          "云",
+          63
+        ],
+        [
+          "见",
+          59
+        ],
+        [
+          "处",
+          59
+        ],
+        [
+          "寒",
+          58
+        ]
+      ],
+      "readings": 4
+    }
+  },
+  "sources": [
+    {
+      "path": "宋词/ci.song.0.json",
+      "blob": "9d5e71dbc818385ac90fc4e5a73bb1947aeab839",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.0.json",
+      "rows": 1000,
+      "transport_final_lf_removed": false
+    },
+    {
+      "path": "宋词/ci.song.1000.json",
+      "blob": "c9723ff21a3ea7b2049733d2c5c674a852a9ca5c",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.1000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": false
+    },
+    {
+      "path": "宋词/ci.song.2000.json",
+      "blob": "ebc2ef35a9d1d9ddb0e4e25acb64831ef9695704",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.2000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.3000.json",
+      "blob": "81294df318b4ac5dc0e9c43a8c28e1b956ab9aee",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.3000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.4000.json",
+      "blob": "232e7aa1a1c5e5de3d43d8fa3cd6c6a14720508b",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.4000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.5000.json",
+      "blob": "57a4c25205301dc7bc0cded24d75e7c3799f2bda",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.5000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.6000.json",
+      "blob": "b62ee03b0f4eed639f1b47c50255f1d5e277a6c4",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.6000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.7000.json",
+      "blob": "0cc3566bfc912124a43bf25b68ba33d9397ca96d",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.7000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.8000.json",
+      "blob": "6a3bd767d1c922bdfefd5b68a35046dcdb26d5e5",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.8000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.9000.json",
+      "blob": "b149fd79cad8d67620a5fbccd1265e06616de438",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.9000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.10000.json",
+      "blob": "c9499fe09d986b1973aa6704c1636383960a6143",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.10000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.11000.json",
+      "blob": "af91c5dc4b90d698bf489f98f9e918748d581359",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.11000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.12000.json",
+      "blob": "370a3d6f7a5b764d6ad3e08645d23c2c2bb8375d",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.12000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.13000.json",
+      "blob": "22c81567b756a827485b99903e9d317a3c14a957",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.13000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.14000.json",
+      "blob": "39eb7488f2371d8804bd7841cc862129035a67e3",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.14000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.15000.json",
+      "blob": "ea7f9c29a0d6555cb61f2713f8dce51069e0fc54",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.15000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.16000.json",
+      "blob": "2f6cd18f0a0c931594c7d54d49809525526d3d48",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.16000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.17000.json",
+      "blob": "d5a986bce25ad77b6899b4f7ca84e6ce47e65d15",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.17000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.18000.json",
+      "blob": "bde09664afbbf0de97777c2f0b43212b472803ce",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.18000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.19000.json",
+      "blob": "665612fdda604d77e16499ae106238e7c6c74ebe",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.19000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.20000.json",
+      "blob": "91930556c81a5bca977f50daf3333a7456075263",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.20000.json",
+      "rows": 1000,
+      "transport_final_lf_removed": true
+    },
+    {
+      "path": "宋词/ci.song.21000.json",
+      "blob": "1b5acde750de6dc2801263944009f8dc1811cb55",
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.21000.json",
+      "rows": 50,
+      "transport_final_lf_removed": true
+    }
+  ]
+}

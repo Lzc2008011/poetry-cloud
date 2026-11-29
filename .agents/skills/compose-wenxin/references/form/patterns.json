@@ -1,0 +1,39 @@
+{
+  "如梦令/后唐庄宗体": {
+    "source": "https://sou-yun.cn/QueryCiTune.aspx?id=57",
+    "patterns": ["中仄中平中仄", "中仄中平中仄", "中仄仄平平", "中仄中平中仄", "中仄", "中仄", "中仄中平中仄"],
+    "rhymes": [[1, 2, 4, 5, 7]],
+    "repeats": [[5, 6]]
+  },
+  "如梦令/梅苑六韵体": {
+    "source": "https://sou-yun.cn/QueryCiTune.aspx?id=57",
+    "patterns": ["仄仄仄平平仄", "仄仄平平仄仄", "仄仄仄平平", "仄仄平平平仄", "平仄", "仄仄", "平仄仄平平仄"],
+    "rhymes": [[1, 2, 4, 5, 6, 7]],
+    "repeats": []
+  },
+  "忆江南/白居易体": {
+    "source": "https://sou-yun.cn/QueryCiTune.aspx?id=23",
+    "patterns": ["平中仄", "中仄仄平平", "中仄中平平仄仄", "中平平仄仄平平", "平仄仄平平"],
+    "rhymes": [[2, 4, 5]],
+    "repeats": []
+  },
+  "渔歌子/张志和体": {
+    "source": "https://sou-yun.cn/QueryCiTune.aspx?id=22",
+    "patterns": ["中中中中仄中平", "中中平中仄中平", "中中仄", "仄平平", "中中中中仄中平"],
+    "rhymes": [[1, 2, 4, 5]],
+    "repeats": []
+  },
+  "浣溪沙/韩偓体": {
+    "source": "https://sou-yun.cn/querycitune.aspx?id=96",
+    "patterns": ["中仄中平中仄平", "中平中仄仄平平", "中平中仄仄平平", "中仄中平平仄仄", "中平中仄仄平平", "中平中仄仄平平"],
+    "rhymes": [[1, 2, 3, 5, 6]],
+    "repeats": []
+  },
+  "菩萨蛮/李白体": {
+    "source": "https://sou-yun.cn/QueryCiTune.aspx?id=105",
+    "patterns": ["中平中仄平平仄", "中平中仄平平仄", "中仄仄平平", "中平中仄平", "中平平仄仄", "中仄中平仄", "中仄仄平平", "中平中仄平"],
+    "rhymes": [[1, 2], [3, 4], [5, 6], [7, 8]],
+    "repeats": [],
+    "changes": [[1, 3], [2, 4]]
+  }
+}
