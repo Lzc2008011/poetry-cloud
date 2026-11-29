@@ -71,7 +71,9 @@ def coverage(db, manifest_path):
 
 
 def han(char):
-    return "IDEOGRAPH" in unicodedata.name(char, "") or char == "〇"
+    return char == "〇" or unicodedata.name(char, "").startswith(
+        ("CJK UNIFIED IDEOGRAPH-", "CJK COMPATIBILITY IDEOGRAPH-")
+    )
 
 
 def clauses(paragraph):

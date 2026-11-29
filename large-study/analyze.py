@@ -26,7 +26,9 @@ SOUND_ACTION = {
     "discount": [],
 }
 ANCHORS = {
-    ("王維", "鹿柴"), ("王維", "鳥鳴澗"), ("崔護", "題都城南莊"),
+    ("王維", "鹿柴"), ("王維", "輞川集 鹿柴"),
+    ("王維", "鳥鳴澗"), ("王維", "皇甫嶽雲溪雜題五首 鳥鳴澗"),
+    ("崔護", "題都城南莊"),
     ("杜甫", "月夜"), ("錢起", "省試湘靈鼓瑟"),
     ("張繼", "楓橋夜泊"), ("杜甫", "春望"),
 }
@@ -41,12 +43,12 @@ def snapshot_hash(rows):
 
 
 def dump_json(path, item):
-    path.write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def dump_tsv(path, header, rows):
     with path.open("w", encoding="utf-8-sig", newline="") as target:
-        writer = csv.writer(target, delimiter="\t")
+        writer = csv.writer(target, delimiter="\t", lineterminator="\n")
         writer.writerow(header)
         writer.writerows(rows)
 

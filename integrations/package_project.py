@@ -7,14 +7,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-def make_package(destination, shard_dirs):
+def make_package(destination, shard_dirs, source_package=None):
     destination = destination.resolve()
     destination.parent.mkdir(parents=True, exist_ok=True)
     included = {}
-    with zipfile.ZipFile(destination, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=7) as bundle:
+    staging = destination.with_name(destination.name + ".tmp")
+    with zipfile.ZipFile(staging, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=7) as bundle:
         for path in sorted(ROOT.rglob("*")):
             relative = path.relative_to(ROOT)
             if not path.is_file() or path == destination or any(p in {".git", "__pycache__", ".pytest_cache"} for p in relative.parts):
+                continue
+            if any(part.startswith(".build-") for part in relative.parts):
+                continue
+            if relative.parts[:2] == ("large-study", "current"):
                 continue
             if (relative.parts[0] in {"corpus", "concordance"} and (path.suffix in {".sqlite3", ".sqlite", ".db"} or "cache" in relative.parts)) or path.name.endswith(("-wal", "-journal", "-shm", ".pyc", ".tmp", ".zip")):
                 continue
@@ -22,7 +27,16 @@ def make_package(destination, shard_dirs):
             payload = path.read_bytes()
             bundle.writestr(name, payload)
             included[name] = hashlib.sha256(payload).hexdigest()
-        if shard_dirs:
+        archive_name = "wenxin/verified-corpus.tar.xz"
+        if source_package:
+            with zipfile.ZipFile(source_package) as frozen:
+                payload = frozen.read(archive_name)
+                hashes = json.loads(frozen.read("wenxin/FILE-SHA256.json"))
+                if hashlib.sha256(payload).hexdigest() != hashes[archive_name]:
+                    raise ValueError("Source archive checksum mismatch")
+            bundle.writestr(archive_name, payload, compress_type=zipfile.ZIP_STORED)
+            included[archive_name] = hashes[archive_name]
+        elif shard_dirs:
             import io
             import lzma
             import tarfile
@@ -43,21 +57,23 @@ def make_package(destination, shard_dirs):
                     info=tarfile.TarInfo("corpus/cache/"+filename)
                     info.size=len(raw)
                     tar.addfile(info,io.BytesIO(raw))
-            archive_name="wenxin/verified-corpus.tar.xz"
             payload=packed.getvalue()
             bundle.writestr(archive_name,payload,compress_type=zipfile.ZIP_STORED)
             included[archive_name]=hashlib.sha256(payload).hexdigest()
         bundle.writestr("wenxin/FILE-SHA256.json", json.dumps(included, ensure_ascii=False, indent=2))
-    with zipfile.ZipFile(destination) as archive:
+    with zipfile.ZipFile(staging) as archive:
         assert archive.testzip() is None
         assert all(hashlib.sha256(archive.read(name)).hexdigest() == digest for name,digest in included.items())
         assert "wenxin/.agents/skills/compose-wenxin/SKILL.md" in included
+    staging.replace(destination)
     return len(included)
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("destination", type=Path)
-    parser.add_argument("--shards", type=Path, nargs="+", default=[])
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--shards", type=Path, nargs="+", default=[])
+    source.add_argument("--source-package", type=Path)
     args=parser.parse_args()
-    print(make_package(args.destination, args.shards), "files")
+    print(make_package(args.destination, args.shards, args.source_package), "files")
 

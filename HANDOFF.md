@@ -1,5 +1,22 @@
 # 文心工程接续入口
 
+把本目录作为 Magpie 或其他本地客户端的工作目录。可直接给新会话这段话：
+
+> 继续「文心」工程。先读当前目录的 HANDOFF.md、README.md、corpus/coverage.json 和 manifests 内的 Notion 回执。创作时加载 .agents/skills/compose-wenxin/SKILL.md。以实际数据库和回执核实状态；已有批次只查重，缺项才补写。如这次只要求找素材，到逐句出处、版本和句位就停。
+
+## 离线恢复完整大库
+
+完整版交付包在项目根附有 `verified-corpus.tar.xz`。解开外层 ZIP 后，在含本文件的目录执行以下命令。原始 JSON 还原到 `corpus/cache`，程序核验固定版本的每个文件，再构建 SQLite 和逐句索引。
+
+```powershell
+tar -xf verified-corpus.tar.xz
+python -X utf8 corpus/corpus.py build --require-complete --report corpus/coverage.json
+python -X utf8 concordance/index.py build
+python -X utf8 concordance/index.py status --check-current
+```
+
+已有数据库的本机可直接运行 `python -X utf8 corpus/corpus.py query --author 李煜 --limit 3`。轻量技能自带的选本数据库可以直接查询。只使用 Notion 时先看[五个摘句的原句与诗境](https://app.notion.com/p/4272910a146c815c933becd1976d7f37)。
+
 任何能读取此目录的客户端，从这个文件接手。入口可随整个 wenxin 目录移动；下列路径均以本文件所在目录为起点。
 
 ## 创作与检索
@@ -23,4 +40,4 @@ python -X utf8 -m unittest discover -s form
 python -X utf8 -m unittest discover -s integrations
 ```
 
-重点核对正文、声韵和题面约束。已完成的四题盲评在基线与技能之间各有两项获优；新规则需另题检验。若更换客户端，打开同一项目目录并先读本文、实际回执和工作树，再选取待办。
+重点核对正文、声韵和题面约束。第一轮四题两组各有两项获优。第二轮按题内取材口径，文心组两项优选，基线一项；见[第二轮对照](experiments/holdout2-results.md)。最新一条限定原文筛选的规则仍待新的盲评。若更换客户端，打开同一项目目录并先读本文、实际回执和工作树，再选取待办。

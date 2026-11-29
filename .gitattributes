@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.sqlite3 binary
+*.json -text
+*.jsonl -text

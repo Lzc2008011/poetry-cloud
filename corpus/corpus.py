@@ -246,7 +246,7 @@ def report(args):
                   "same_title_poem_groups": database.execute(
                       "SELECT count(*) FROM variant_candidates").fetchone()[0]}
         if args.report:
-            args.report.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            args.report.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
         print(compact({"upstream_commit": COMMIT, "groups": stats,
                        "missing_or_invalid": len(missing),
                        "same_title_poem_groups": result["same_title_poem_groups"]}))

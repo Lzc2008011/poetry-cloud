@@ -1,0 +1,13 @@
+{
+  "repository": "chinese-poetry/chinese-poetry",
+  "commit": "b8594f81a89752241442f2ce267d6f66f96704ee",
+  "source_path": "元曲/yuanqu.json",
+  "source_url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%83%E6%9B%B2/yuanqu.json",
+  "blob_sha1": "e1690a9bab29c86f67733d56d064f28e53b301c8",
+  "sha256": "c2be37d2349cec99ec7f2d7c4107eb08bbb3ac869221db24531c8ffed2a88b12",
+  "bytes": 4188599,
+  "source_records": 11057,
+  "distinct_author_labels": 233,
+  "distinct_author_title_paragraphs": 11049,
+  "source_index_base": 0
+}
