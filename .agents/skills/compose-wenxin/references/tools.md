@@ -44,3 +44,9 @@ python -X utf8 -B scripts/find.py concordance --project C:/projects/wenxin slot 
 ```
 
 两个命令分别转交给项目的 `corpus/corpus.py` 与 `concordance/index.py` 并直接返回其输出与退出码。子命令、参数与语料覆盖可用 `corpus --help`、`corpus status`、`concordance --help`、`concordance status --check-current` 查询。
+
+## 按写作问题调取
+
+`python -X utf8 scripts/find.py route "声音断了 谁接着说" --limit 3` 返回 41 条知识索引中与查询重合的条目，含命中词、来源及可执行的下一条查询。用题面词查不到，可分别换成动作、时序或视角。检索按中文二三字片段和短语重合排列，空数组表示当前索引未找到候选。
+
+`study P07` 读双篇比较和改动实验。用 `work P07a`、`work P07b` 查各自来源。也可按篇名查新增底本，例如 `work 葬花吟 --collection paired`。每条都标有录文范围，《葬花吟》离线附本组引用的两行，全文回到程甲本第二十七回。遇同题异篇，可查首段开头（如 `work 山中相送罷`），并核作者、底本与句位。

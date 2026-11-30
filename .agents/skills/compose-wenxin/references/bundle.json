@@ -32,6 +32,11 @@
       "sha256": "12d66b06a437b92781b5dce64e7520dfafe4640f79f6b7de604c433eb53f22f9"
     },
     {
+      "source": "poetics/close-pairs.jsonl",
+      "file": "close-pairs.jsonl",
+      "sha256": "add56e3d1665531cbb10574d9c6e31244a4557cab2c45d464b462a8dc7ae074c"
+    },
+    {
       "source": "poetics/comparative.jsonl",
       "file": "comparative.jsonl",
       "sha256": "3b0effa7bf7e2c9053a2d8ec1304d69ffc4768ded2905ecb0e258338072e8056"
@@ -40,6 +45,16 @@
       "source": "poetics/comparative.md",
       "file": "comparative.md",
       "sha256": "4da69ff62a0dc2a69076a7b7896ca4397fde2fe34c064b5e55650f0f2e050d56"
+    },
+    {
+      "source": "poetics/pair-originals.jsonl",
+      "file": "pair-originals.jsonl",
+      "sha256": "8f55cc4714d8653b8a504078f98e57bbf1f4d5f88a1800e9b6f5c45f23b39b0f"
+    },
+    {
+      "source": "poetics/route-index.jsonl",
+      "file": "route-index.jsonl",
+      "sha256": "7c40ca8aaea9bb4a85ad2030d95ea1b0e0154bb3c136adfbf820a60823ffab86"
     },
     {
       "source": "poetics/six-books.jsonl",

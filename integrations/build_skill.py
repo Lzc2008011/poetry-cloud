@@ -11,6 +11,10 @@ import sqlite3
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / ".agents" / "skills" / "compose-wenxin"
 FILES = {
+    "poetics/route-index.jsonl": "route-index.jsonl",
+    "poetics/pair-originals.jsonl": "pair-originals.jsonl",
+    "poetics/close-pairs.jsonl": "close-pairs.jsonl",
+
     "research/anthologies.sqlite3": "anthologies.sqlite3",
     "research/README.md": "research.md",
     "research/results/manifest.json": "research-manifest.json",

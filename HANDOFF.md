@@ -19,6 +19,10 @@ python -X utf8 concordance/index.py status --check-current
 
 任何能读取此目录的客户端，从这个文件接手。入口可随整个 wenxin 目录移动；下列路径均以本文件所在目录为起点。
 
+## 2026-11-30 创作检索与拆解
+
+从技能目录运行 `python -X utf8 scripts/find.py route "同一个动作 前后换义" --limit 3`，再用 `work P01a` 读原篇、`study P01` 比较两种处理。41 条问题索引覆盖原有 29 张知识卡和新增 12 组对读。三路检索实测与盲评见[第三轮研究记录](experiments/craft3/results.md)。Notion 的执行手册可进入同一批双篇卡。
+
 ## 创作与检索
 
 - [项目级创作技能](.agents/skills/compose-wenxin/SKILL.md) 包含离线检索和形式工具。支持项目技能发现的客户端应打开 wenxin 作为项目根；其他客户端直接读取该文件并照工具说明调用。

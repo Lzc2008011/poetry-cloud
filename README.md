@@ -2,7 +2,7 @@
 
 文心提供古典诗词的选本检索、宋词精读、格律校验和原句回查。详细交接与恢复步骤见 [HANDOFF.md](HANDOFF.md)。
 
-- [文心便携入口](.agents/skills/compose-wenxin/SKILL.md) 及[离线命令](.agents/skills/compose-wenxin/references/tools.md)附 646 条选本、十组对读和七家各四首的精读。用 Python 3.10+ 从下列命令开始，或复制整个 `compose-wenxin` 目录，在副本中运行 `scripts/find.py`。
+- [文心便携入口](.agents/skills/compose-wenxin/SKILL.md) 及[离线命令](.agents/skills/compose-wenxin/references/tools.md)附 646 条选本、原有十组对读、七家各四首精读，以及按写作问题检索的十二组双篇实验。用 Python 3.10+ 从下列命令开始，或复制整个 `compose-wenxin` 目录，在副本中运行 `scripts/find.py`。
 - [公开语料](corpus/README.md)提供扩展篇目、分片版本和异文标记查询。 [原句索引](concordance/index.py)提供逐句检索和格律句位筛选。
 - [十组对读](poetics/comparative.md)、[宋词七家](ci-studies/README.md)和[格律说明](form/README.md)记录文本依据、用法与校核口径。
 - [完整数据对账](corpus/coverage.json)记录335个已校验分片、332,905条来源记录及332,867条不同录文。逐句索引有3,009,573条可检分句。[全库统计](large-study/README.md)和[元曲原文检索](yuanqu/README.md)均可离线复跑。元曲11,057条，包含杂剧曲段。

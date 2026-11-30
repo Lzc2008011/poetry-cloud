@@ -10,6 +10,8 @@ import sqlite3
 import subprocess
 import sys
 
+from retrieval import rank_routes
+
 
 DATA = Path(__file__).resolve().parents[1] / "references"
 CLAUSE_BREAK = re.compile(r"[。！？；，、：……,.!?;:\n]+")
@@ -75,11 +77,15 @@ def selected_works():
 
 
 def works(args):
-    collections = {"anthology": anthology_works, "selected": selected_works}
+    collections = {
+        "anthology": anthology_works,
+        "selected": selected_works,
+        "paired": lambda: read_jsonl("pair-originals.jsonl"),
+    }
     names = collections if args.collection == "all" else (args.collection,)
     for name in names:
         for item in collections[name]():
-            if not args.author or args.author == item["author"]:
+            if not args.author or args.author in (item["author"], item.get("source_author")):
                 yield item
 
 
@@ -110,9 +116,13 @@ def matches(items, query, fields):
 
 def find_works(args):
     candidates = works(args)
+    if re.fullmatch(r"P[0-9]{2}[ab]", args.query, re.I):
+        return (item for item in candidates if item["id"].casefold() == args.query.casefold())
     if args.query.startswith(("anthology:", "wx-text-", "WX-tang-", "WX-song-")):
         return (item for item in candidates if args.query in (item["id"], item.get("work_id")))
-    return matches(candidates, args.query, ("title", "author"))
+    return (item for item in candidates
+            if any(args.query in item.get(field, "") for field in ("title", "author", "source_title", "source_author"))
+            or (item["paragraphs"] and item["paragraphs"][0].startswith(args.query)))
 
 
 def limit_results(results, limit):
@@ -149,9 +159,9 @@ def main():
         description=__doc__,
         epilog="项目入口：find.py {corpus,concordance} [--project 路径] 子命令及选项",
     )
-    parser.add_argument("action", choices=["line", "work", "card", "book", "problem", "comparative", "ci"])
+    parser.add_argument("action", choices=["line", "work", "card", "book", "problem", "comparative", "ci", "route", "study"])
     parser.add_argument("query", nargs="?", default="", help="原句片段、篇目或记录 ID、技法关键词、诗学书名或专题名称")
-    parser.add_argument("--collection", choices=["all", "anthology", "selected"], default="all")
+    parser.add_argument("--collection", choices=["all", "anthology", "selected", "paired"], default="all")
     parser.add_argument("--author", help="按录文中的作者名精确筛选")
     parser.add_argument("--length", type=int, help="按返回分句的字符数筛选")
     parser.add_argument("--limit", type=int, default=10)
@@ -159,7 +169,7 @@ def main():
     args = parser.parse_args()
     if args.limit < 1 or (args.length is not None and args.length < 1):
         parser.error("limit 和 length 须为正整数")
-    if args.action not in ("comparative", "ci") and not args.query.strip():
+    if args.action not in ("comparative", "ci", "study") and not args.query.strip():
         parser.error("请输入查询内容")
     if args.length is not None and args.action != "line":
         parser.error("length 只适用于 line")
@@ -168,6 +178,12 @@ def main():
     try:
         if args.action == "line":
             result = limit_results(lines(args), args.limit)
+        elif args.action == "route":
+            result = rank_routes(args.query, read_jsonl("route-index.jsonl"))[:args.limit]
+        elif args.action == "study":
+            studies = (pair for pair in read_jsonl("close-pairs.jsonl")
+                       if not args.query or pair["id"].casefold() == args.query.casefold())
+            result = limit_results(studies, args.limit)
         elif args.action == "work":
             result = limit_results(find_works(args), args.limit)
         elif args.action == "card":
