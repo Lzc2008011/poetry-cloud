@@ -43,8 +43,8 @@ description: 用文心协助写古诗词、填词、拟古、从真实经历构�
 ## 按需取证
 
 - 查写作方法用 [十组对读](references/comparative.md) 或 [技法卡](references/technique-cards.jsonl)。写宋词过片、换景、结拍可查 [七家精读](references/ci-readings.jsonl)。引用诗学理论时按 [六书札记](references/six-books.jsonl)回查卷篇与原句，把文本依据和自己的解读分别说明。
-- 查某句是否确出原作，根据 [离线工具](references/tools.md) 用 `line`、`work` 或项目的 `concordance` 及 `corpus`。按情境找范例用 `problem` 或 `comparative`，把排行当成找篇目的线索。头几条相似只到字面时，改搜叙事关系并读前后段。没有本地库时沿 [文学工作台](https://app.notion.com/p/4252910a146c8173a989f63143b4e6f7)查公开出处。待核引句作为线索单列。
-- 对用户原作按需读[原创档案](https://app.notion.com/p/3b72910a146c812fbe0ac211cab81f34)、[修订链](https://app.notion.com/p/3b72910a146c8182b009ed499cfaf466)和[三组旧稿对读](https://app.notion.com/p/3fe2910a146c81a9bbfee4e62182da20)。以当轮确认的稿子为准，旧稿和试改稿分存。个人原作与反馈只在其授权范围内使用。
+- 查某句是否确出原作，根据 [离线工具](references/tools.md) 用 `line`、`work` 或项目的 `concordance` 及 `corpus`。按情境找范例用 `problem` 或 `comparative`，把排行当成找篇目的线索。头几条相似只到字面时，改搜叙事关系并读前后段。待核引句作为线索单列。
+- 处理用户个人原作时，以当轮确认的稿子为准，旧稿和试改稿分存。个人原作与反馈只在其授权范围内使用。
 
 ## 交付前读一遍
 

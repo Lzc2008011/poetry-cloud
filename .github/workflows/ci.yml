@@ -1,0 +1,40 @@
+name: Offline Checks
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: [ "3.10", "3.12" ]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Verify portable skill bundle
+        run: python -X utf8 -B integrations/build_skill.py --check
+
+      - name: Run form tests
+        run: python -X utf8 -B -m unittest discover -s form
+
+      - name: Run poetics tests
+        run: python -X utf8 -B -m unittest discover -s poetics
+
+      - name: Run integrations tests
+        run: python -X utf8 -B -m unittest discover -s integrations
+
+      - name: Run round4 mining tests
+        run: python -X utf8 -B -m unittest discover -s round4/mining
+
+      - name: Run poetry-cloud unit tests
+        run: python -X utf8 -B -m unittest discover -s poetry-cloud -p "test_cloud*.py"

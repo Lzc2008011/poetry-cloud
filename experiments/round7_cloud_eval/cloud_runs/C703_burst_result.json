@@ -648,7 +648,7 @@
     },
     "matchups": 36
   },
-  "lineage": "C:\\Users\\HP\\Documents\\Codex\\2026-11-27\\new-chat-2\\wenxin\\poetry-cloud\\r7_cloud_evolution_lineage.jsonl",
+  "lineage": "poetry-cloud/r7_cloud_evolution_lineage.jsonl",
   "state": {
     "schema": "wenxin-cloud-state/v1",
     "task_id": "C703",

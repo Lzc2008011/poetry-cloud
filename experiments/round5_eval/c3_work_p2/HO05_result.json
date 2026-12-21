@@ -141,5 +141,5 @@
     "blocked_revisions": [],
     "elite_fallback_used": true
   },
-  "lineage": "C:\\Users\\HP\\Documents\\Codex\\2026-11-27\\new-chat-2\\wenxin\\poetry-cloud\\c3_lineage_holdout8.jsonl"
+  "lineage": "poetry-cloud/c3_lineage_holdout8.jsonl"
 }
