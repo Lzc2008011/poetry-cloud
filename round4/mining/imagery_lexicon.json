@@ -1,0 +1,5694 @@
+{
+  "version": "1.0",
+  "layer": "CURATED_LEXICON",
+  "matching": "leftmost-longest, non-overlapping; aliases explicit; no global conversion",
+  "categories": [
+    "天文天象",
+    "时令节候",
+    "地理山水",
+    "水体舟楫",
+    "植物草木",
+    "动物禽虫",
+    "建筑居处",
+    "器物用具",
+    "衣饰饮食",
+    "人体感官",
+    "声响音乐",
+    "色彩光影",
+    "人物称谓",
+    "人事动作与心绪"
+  ],
+  "concepts": [
+    {
+      "id": 0,
+      "name": "明月",
+      "category": "天文天象",
+      "aliases": [
+        "明月"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 1,
+      "name": "皓月",
+      "category": "天文天象",
+      "aliases": [
+        "皓月"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 2,
+      "name": "殘月",
+      "category": "天文天象",
+      "aliases": [
+        "殘月",
+        "残月"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 3,
+      "name": "新月",
+      "category": "天文天象",
+      "aliases": [
+        "新月"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 4,
+      "name": "孤月",
+      "category": "天文天象",
+      "aliases": [
+        "孤月"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 5,
+      "name": "月輪",
+      "category": "天文天象",
+      "aliases": [
+        "月輪",
+        "月轮"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 6,
+      "name": "月華",
+      "category": "天文天象",
+      "aliases": [
+        "月華",
+        "月华"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 7,
+      "name": "月影",
+      "category": "天文天象",
+      "aliases": [
+        "月影"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 8,
+      "name": "星辰",
+      "category": "天文天象",
+      "aliases": [
+        "星辰"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 9,
+      "name": "北斗",
+      "category": "天文天象",
+      "aliases": [
+        "北斗"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 10,
+      "name": "銀河",
+      "category": "天文天象",
+      "aliases": [
+        "銀河",
+        "银河"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 11,
+      "name": "天河",
+      "category": "天文天象",
+      "aliases": [
+        "天河"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 12,
+      "name": "長庚",
+      "category": "天文天象",
+      "aliases": [
+        "長庚",
+        "长庚"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 13,
+      "name": "牽牛",
+      "category": "天文天象",
+      "aliases": [
+        "牽牛",
+        "牵牛"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 14,
+      "name": "織女",
+      "category": "天文天象",
+      "aliases": [
+        "織女",
+        "织女"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 15,
+      "name": "斜陽",
+      "category": "天文天象",
+      "aliases": [
+        "斜陽",
+        "斜阳"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 16,
+      "name": "夕陽",
+      "category": "天文天象",
+      "aliases": [
+        "夕陽",
+        "夕阳"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 17,
+      "name": "朝日",
+      "category": "天文天象",
+      "aliases": [
+        "朝日"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 18,
+      "name": "落日",
+      "category": "天文天象",
+      "aliases": [
+        "落日"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 19,
+      "name": "春風",
+      "category": "天文天象",
+      "aliases": [
+        "春風",
+        "春风"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 20,
+      "name": "秋風",
+      "category": "天文天象",
+      "aliases": [
+        "秋風",
+        "秋风"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 21,
+      "name": "東風",
+      "category": "天文天象",
+      "aliases": [
+        "東風",
+        "东风"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 22,
+      "name": "西風",
+      "category": "天文天象",
+      "aliases": [
+        "西風",
+        "西风"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 23,
+      "name": "朔風",
+      "category": "天文天象",
+      "aliases": [
+        "朔風",
+        "朔风"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 24,
+      "name": "南風",
+      "category": "天文天象",
+      "aliases": [
+        "南風",
+        "南风"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 25,
+      "name": "白雲",
+      "category": "天文天象",
+      "aliases": [
+        "白雲",
+        "白云"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 26,
+      "name": "浮雲",
+      "category": "天文天象",
+      "aliases": [
+        "浮雲",
+        "浮云"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 27,
+      "name": "暮雲",
+      "category": "天文天象",
+      "aliases": [
+        "暮雲",
+        "暮云"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 28,
+      "name": "陰雲",
+      "category": "天文天象",
+      "aliases": [
+        "陰雲",
+        "阴云"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 29,
+      "name": "雷霆",
+      "category": "天文天象",
+      "aliases": [
+        "雷霆"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 30,
+      "name": "霜雪",
+      "category": "天文天象",
+      "aliases": [
+        "霜雪"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 31,
+      "name": "風雨",
+      "category": "天文天象",
+      "aliases": [
+        "風雨",
+        "风雨"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 32,
+      "name": "煙雨",
+      "category": "天文天象",
+      "aliases": [
+        "煙雨",
+        "烟雨"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 33,
+      "name": "細雨",
+      "category": "天文天象",
+      "aliases": [
+        "細雨",
+        "细雨"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 34,
+      "name": "驟雨",
+      "category": "天文天象",
+      "aliases": [
+        "驟雨",
+        "骤雨"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 35,
+      "name": "霧氣",
+      "category": "天文天象",
+      "aliases": [
+        "霧氣",
+        "雾气"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 36,
+      "name": "露珠",
+      "category": "天文天象",
+      "aliases": [
+        "露珠"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 37,
+      "name": "流霞",
+      "category": "天文天象",
+      "aliases": [
+        "流霞"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 38,
+      "name": "晴空",
+      "category": "天文天象",
+      "aliases": [
+        "晴空"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 39,
+      "name": "月",
+      "category": "天文天象",
+      "aliases": [
+        "月"
+      ],
+      "polysemy_risk": true,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 40,
+      "name": "雪",
+      "category": "天文天象",
+      "aliases": [
+        "雪"
+      ],
+      "polysemy_risk": true,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 41,
+      "name": "雲",
+      "category": "天文天象",
+      "aliases": [
+        "雲",
+        "云"
+      ],
+      "polysemy_risk": true,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 42,
+      "name": "春日",
+      "category": "时令节候",
+      "aliases": [
+        "春日"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 43,
+      "name": "春夜",
+      "category": "时令节候",
+      "aliases": [
+        "春夜"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 44,
+      "name": "春暮",
+      "category": "时令节候",
+      "aliases": [
+        "春暮"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 45,
+      "name": "暮春",
+      "category": "时令节候",
+      "aliases": [
+        "暮春"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 46,
+      "name": "早春",
+      "category": "时令节候",
+      "aliases": [
+        "早春"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 47,
+      "name": "三春",
+      "category": "时令节候",
+      "aliases": [
+        "三春"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 48,
+      "name": "芳春",
+      "category": "时令节候",
+      "aliases": [
+        "芳春"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 49,
+      "name": "殘春",
+      "category": "时令节候",
+      "aliases": [
+        "殘春",
+        "残春"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 50,
+      "name": "清明",
+      "category": "时令节候",
+      "aliases": [
+        "清明"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 51,
+      "name": "寒食",
+      "category": "时令节候",
+      "aliases": [
+        "寒食"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 52,
+      "name": "上巳",
+      "category": "时令节候",
+      "aliases": [
+        "上巳"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 53,
+      "name": "重陽",
+      "category": "时令节候",
+      "aliases": [
+        "重陽",
+        "重阳"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 54,
+      "name": "七夕",
+      "category": "时令节候",
+      "aliases": [
+        "七夕"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 55,
+      "name": "中秋",
+      "category": "时令节候",
+      "aliases": [
+        "中秋"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 56,
+      "name": "元夕",
+      "category": "时令节候",
+      "aliases": [
+        "元夕"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 57,
+      "name": "除夜",
+      "category": "时令节候",
+      "aliases": [
+        "除夜"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 58,
+      "name": "歲暮",
+      "category": "时令节候",
+      "aliases": [
+        "歲暮",
+        "岁暮"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 59,
+      "name": "新歲",
+      "category": "时令节候",
+      "aliases": [
+        "新歲",
+        "新岁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 60,
+      "name": "秋夜",
+      "category": "时令节候",
+      "aliases": [
+        "秋夜"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 61,
+      "name": "秋日",
+      "category": "时令节候",
+      "aliases": [
+        "秋日"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 62,
+      "name": "深秋",
+      "category": "时令节候",
+      "aliases": [
+        "深秋"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 63,
+      "name": "晚秋",
+      "category": "时令节候",
+      "aliases": [
+        "晚秋"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 64,
+      "name": "秋暮",
+      "category": "时令节候",
+      "aliases": [
+        "秋暮"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 65,
+      "name": "夏日",
+      "category": "时令节候",
+      "aliases": [
+        "夏日"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 66,
+      "name": "長夏",
+      "category": "时令节候",
+      "aliases": [
+        "長夏",
+        "长夏"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 67,
+      "name": "冬日",
+      "category": "时令节候",
+      "aliases": [
+        "冬日"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 68,
+      "name": "冬至",
+      "category": "时令节候",
+      "aliases": [
+        "冬至"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 69,
+      "name": "寒冬",
+      "category": "时令节候",
+      "aliases": [
+        "寒冬"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 70,
+      "name": "薄暮",
+      "category": "时令节候",
+      "aliases": [
+        "薄暮"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 71,
+      "name": "黃昏",
+      "category": "时令节候",
+      "aliases": [
+        "黃昏",
+        "黄昏"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 72,
+      "name": "清晨",
+      "category": "时令节候",
+      "aliases": [
+        "清晨"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 73,
+      "name": "平明",
+      "category": "时令节候",
+      "aliases": [
+        "平明"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 74,
+      "name": "破曉",
+      "category": "时令节候",
+      "aliases": [
+        "破曉",
+        "破晓"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 75,
+      "name": "夜半",
+      "category": "时令节候",
+      "aliases": [
+        "夜半"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 76,
+      "name": "三更",
+      "category": "时令节候",
+      "aliases": [
+        "三更"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 77,
+      "name": "五更",
+      "category": "时令节候",
+      "aliases": [
+        "五更"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 78,
+      "name": "薄寒",
+      "category": "时令节候",
+      "aliases": [
+        "薄寒"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 79,
+      "name": "青山",
+      "category": "地理山水",
+      "aliases": [
+        "青山"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 80,
+      "name": "遠山",
+      "category": "地理山水",
+      "aliases": [
+        "遠山",
+        "远山"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 81,
+      "name": "空山",
+      "category": "地理山水",
+      "aliases": [
+        "空山"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 82,
+      "name": "南山",
+      "category": "地理山水",
+      "aliases": [
+        "南山"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 83,
+      "name": "北山",
+      "category": "地理山水",
+      "aliases": [
+        "北山"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 84,
+      "name": "西山",
+      "category": "地理山水",
+      "aliases": [
+        "西山"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 85,
+      "name": "東山",
+      "category": "地理山水",
+      "aliases": [
+        "東山",
+        "东山"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 86,
+      "name": "山川",
+      "category": "地理山水",
+      "aliases": [
+        "山川"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 87,
+      "name": "山林",
+      "category": "地理山水",
+      "aliases": [
+        "山林"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 88,
+      "name": "山谷",
+      "category": "地理山水",
+      "aliases": [
+        "山谷"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 89,
+      "name": "山徑",
+      "category": "地理山水",
+      "aliases": [
+        "山徑",
+        "山径"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 90,
+      "name": "山路",
+      "category": "地理山水",
+      "aliases": [
+        "山路"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 91,
+      "name": "山寺",
+      "category": "地理山水",
+      "aliases": [
+        "山寺"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 92,
+      "name": "山城",
+      "category": "地理山水",
+      "aliases": [
+        "山城"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 93,
+      "name": "山村",
+      "category": "地理山水",
+      "aliases": [
+        "山村"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 94,
+      "name": "山峰",
+      "category": "地理山水",
+      "aliases": [
+        "山峰"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 95,
+      "name": "巖壑",
+      "category": "地理山水",
+      "aliases": [
+        "巖壑",
+        "岩壑"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 96,
+      "name": "巖石",
+      "category": "地理山水",
+      "aliases": [
+        "巖石",
+        "岩石"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 97,
+      "name": "丘陵",
+      "category": "地理山水",
+      "aliases": [
+        "丘陵"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 98,
+      "name": "荒原",
+      "category": "地理山水",
+      "aliases": [
+        "荒原"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 99,
+      "name": "平野",
+      "category": "地理山水",
+      "aliases": [
+        "平野"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 100,
+      "name": "曠野",
+      "category": "地理山水",
+      "aliases": [
+        "曠野",
+        "旷野"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 101,
+      "name": "沙漠",
+      "category": "地理山水",
+      "aliases": [
+        "沙漠"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 102,
+      "name": "黃沙",
+      "category": "地理山水",
+      "aliases": [
+        "黃沙",
+        "黄沙"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 103,
+      "name": "滄海",
+      "category": "地理山水",
+      "aliases": [
+        "滄海",
+        "沧海"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 104,
+      "name": "江南",
+      "category": "地理山水",
+      "aliases": [
+        "江南"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 105,
+      "name": "江北",
+      "category": "地理山水",
+      "aliases": [
+        "江北"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 106,
+      "name": "江城",
+      "category": "地理山水",
+      "aliases": [
+        "江城"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 107,
+      "name": "故園",
+      "category": "地理山水",
+      "aliases": [
+        "故園",
+        "故园"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 108,
+      "name": "故鄉",
+      "category": "地理山水",
+      "aliases": [
+        "故鄉",
+        "故乡"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 109,
+      "name": "天涯",
+      "category": "地理山水",
+      "aliases": [
+        "天涯"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 110,
+      "name": "海角",
+      "category": "地理山水",
+      "aliases": [
+        "海角"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 111,
+      "name": "邊塞",
+      "category": "地理山水",
+      "aliases": [
+        "邊塞",
+        "边塞"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 112,
+      "name": "關山",
+      "category": "地理山水",
+      "aliases": [
+        "關山",
+        "关山"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 113,
+      "name": "長安",
+      "category": "地理山水",
+      "aliases": [
+        "長安",
+        "长安"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 114,
+      "name": "洛陽",
+      "category": "地理山水",
+      "aliases": [
+        "洛陽",
+        "洛阳"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 115,
+      "name": "江水",
+      "category": "水体舟楫",
+      "aliases": [
+        "江水"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 116,
+      "name": "江流",
+      "category": "水体舟楫",
+      "aliases": [
+        "江流"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 117,
+      "name": "江潮",
+      "category": "水体舟楫",
+      "aliases": [
+        "江潮"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 118,
+      "name": "江湖",
+      "category": "水体舟楫",
+      "aliases": [
+        "江湖"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 119,
+      "name": "江海",
+      "category": "水体舟楫",
+      "aliases": [
+        "江海"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 120,
+      "name": "長江",
+      "category": "水体舟楫",
+      "aliases": [
+        "長江",
+        "长江"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 121,
+      "name": "黃河",
+      "category": "水体舟楫",
+      "aliases": [
+        "黃河",
+        "黄河"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 122,
+      "name": "河水",
+      "category": "水体舟楫",
+      "aliases": [
+        "河水"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 123,
+      "name": "溪水",
+      "category": "水体舟楫",
+      "aliases": [
+        "溪水"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 124,
+      "name": "溪流",
+      "category": "水体舟楫",
+      "aliases": [
+        "溪流"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 125,
+      "name": "清溪",
+      "category": "水体舟楫",
+      "aliases": [
+        "清溪"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 126,
+      "name": "碧溪",
+      "category": "水体舟楫",
+      "aliases": [
+        "碧溪"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 127,
+      "name": "湖水",
+      "category": "水体舟楫",
+      "aliases": [
+        "湖水"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 128,
+      "name": "池塘",
+      "category": "水体舟楫",
+      "aliases": [
+        "池塘"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 129,
+      "name": "池水",
+      "category": "水体舟楫",
+      "aliases": [
+        "池水"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 130,
+      "name": "寒潭",
+      "category": "水体舟楫",
+      "aliases": [
+        "寒潭"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 131,
+      "name": "深潭",
+      "category": "水体舟楫",
+      "aliases": [
+        "深潭"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 132,
+      "name": "瀑布",
+      "category": "水体舟楫",
+      "aliases": [
+        "瀑布"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 133,
+      "name": "流水",
+      "category": "水体舟楫",
+      "aliases": [
+        "流水"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 134,
+      "name": "春水",
+      "category": "水体舟楫",
+      "aliases": [
+        "春水"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 135,
+      "name": "秋水",
+      "category": "水体舟楫",
+      "aliases": [
+        "秋水"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 136,
+      "name": "滄浪",
+      "category": "水体舟楫",
+      "aliases": [
+        "滄浪",
+        "沧浪"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 137,
+      "name": "波濤",
+      "category": "水体舟楫",
+      "aliases": [
+        "波濤",
+        "波涛"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 138,
+      "name": "潮聲",
+      "category": "水体舟楫",
+      "aliases": [
+        "潮聲",
+        "潮声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 139,
+      "name": "煙波",
+      "category": "水体舟楫",
+      "aliases": [
+        "煙波",
+        "烟波"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 140,
+      "name": "碧波",
+      "category": "水体舟楫",
+      "aliases": [
+        "碧波"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 141,
+      "name": "扁舟",
+      "category": "水体舟楫",
+      "aliases": [
+        "扁舟"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 142,
+      "name": "孤舟",
+      "category": "水体舟楫",
+      "aliases": [
+        "孤舟"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 143,
+      "name": "漁舟",
+      "category": "水体舟楫",
+      "aliases": [
+        "漁舟",
+        "渔舟"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 144,
+      "name": "蘭舟",
+      "category": "水体舟楫",
+      "aliases": [
+        "蘭舟",
+        "兰舟"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 145,
+      "name": "畫舫",
+      "category": "水体舟楫",
+      "aliases": [
+        "畫舫",
+        "画舫"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 146,
+      "name": "舟楫",
+      "category": "水体舟楫",
+      "aliases": [
+        "舟楫"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 147,
+      "name": "歸帆",
+      "category": "水体舟楫",
+      "aliases": [
+        "歸帆",
+        "归帆"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 148,
+      "name": "孤帆",
+      "category": "水体舟楫",
+      "aliases": [
+        "孤帆"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 149,
+      "name": "風帆",
+      "category": "水体舟楫",
+      "aliases": [
+        "風帆",
+        "风帆"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 150,
+      "name": "船舷",
+      "category": "水体舟楫",
+      "aliases": [
+        "船舷"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 151,
+      "name": "渡口",
+      "category": "水体舟楫",
+      "aliases": [
+        "渡口"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 152,
+      "name": "津渡",
+      "category": "水体舟楫",
+      "aliases": [
+        "津渡"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 153,
+      "name": "梅花",
+      "category": "植物草木",
+      "aliases": [
+        "梅花"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 154,
+      "name": "紅梅",
+      "category": "植物草木",
+      "aliases": [
+        "紅梅",
+        "红梅"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 155,
+      "name": "寒梅",
+      "category": "植物草木",
+      "aliases": [
+        "寒梅"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 156,
+      "name": "桃花",
+      "category": "植物草木",
+      "aliases": [
+        "桃花"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 157,
+      "name": "杏花",
+      "category": "植物草木",
+      "aliases": [
+        "杏花"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 158,
+      "name": "梨花",
+      "category": "植物草木",
+      "aliases": [
+        "梨花"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 159,
+      "name": "海棠",
+      "category": "植物草木",
+      "aliases": [
+        "海棠"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 160,
+      "name": "芙蓉",
+      "category": "植物草木",
+      "aliases": [
+        "芙蓉"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 161,
+      "name": "荷花",
+      "category": "植物草木",
+      "aliases": [
+        "荷花",
+        "蓮花",
+        "莲花"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 162,
+      "name": "芰荷",
+      "category": "植物草木",
+      "aliases": [
+        "芰荷"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 163,
+      "name": "菊花",
+      "category": "植物草木",
+      "aliases": [
+        "菊花"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 164,
+      "name": "黃菊",
+      "category": "植物草木",
+      "aliases": [
+        "黃菊",
+        "黄菊"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 165,
+      "name": "蘭草",
+      "category": "植物草木",
+      "aliases": [
+        "蘭草",
+        "兰草"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 166,
+      "name": "芝蘭",
+      "category": "植物草木",
+      "aliases": [
+        "芝蘭",
+        "芝兰"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 167,
+      "name": "牡丹",
+      "category": "植物草木",
+      "aliases": [
+        "牡丹"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 168,
+      "name": "芍藥",
+      "category": "植物草木",
+      "aliases": [
+        "芍藥",
+        "芍药"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 169,
+      "name": "桂花",
+      "category": "植物草木",
+      "aliases": [
+        "桂花"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 170,
+      "name": "桂樹",
+      "category": "植物草木",
+      "aliases": [
+        "桂樹",
+        "桂树"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 171,
+      "name": "楊柳",
+      "category": "植物草木",
+      "aliases": [
+        "楊柳",
+        "杨柳"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 172,
+      "name": "垂柳",
+      "category": "植物草木",
+      "aliases": [
+        "垂柳"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 173,
+      "name": "柳絲",
+      "category": "植物草木",
+      "aliases": [
+        "柳絲",
+        "柳丝"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 174,
+      "name": "梧桐",
+      "category": "植物草木",
+      "aliases": [
+        "梧桐"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 175,
+      "name": "芭蕉",
+      "category": "植物草木",
+      "aliases": [
+        "芭蕉"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 176,
+      "name": "松柏",
+      "category": "植物草木",
+      "aliases": [
+        "松柏"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 177,
+      "name": "青松",
+      "category": "植物草木",
+      "aliases": [
+        "青松"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 178,
+      "name": "蒼松",
+      "category": "植物草木",
+      "aliases": [
+        "蒼松",
+        "苍松"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 179,
+      "name": "修竹",
+      "category": "植物草木",
+      "aliases": [
+        "修竹"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 180,
+      "name": "翠竹",
+      "category": "植物草木",
+      "aliases": [
+        "翠竹"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 181,
+      "name": "竹林",
+      "category": "植物草木",
+      "aliases": [
+        "竹林"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 182,
+      "name": "蘆葦",
+      "category": "植物草木",
+      "aliases": [
+        "蘆葦",
+        "芦苇"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 183,
+      "name": "蘆花",
+      "category": "植物草木",
+      "aliases": [
+        "蘆花",
+        "芦花"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 184,
+      "name": "芳草",
+      "category": "植物草木",
+      "aliases": [
+        "芳草"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 185,
+      "name": "春草",
+      "category": "植物草木",
+      "aliases": [
+        "春草"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 186,
+      "name": "秋草",
+      "category": "植物草木",
+      "aliases": [
+        "秋草"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 187,
+      "name": "落花",
+      "category": "植物草木",
+      "aliases": [
+        "落花"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 188,
+      "name": "落葉",
+      "category": "植物草木",
+      "aliases": [
+        "落葉",
+        "落叶"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 189,
+      "name": "紅葉",
+      "category": "植物草木",
+      "aliases": [
+        "紅葉",
+        "红叶"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 190,
+      "name": "青苔",
+      "category": "植物草木",
+      "aliases": [
+        "青苔"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 191,
+      "name": "苔蘚",
+      "category": "植物草木",
+      "aliases": [
+        "苔蘚",
+        "苔藓"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 192,
+      "name": "浮萍",
+      "category": "植物草木",
+      "aliases": [
+        "浮萍"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 193,
+      "name": "菖蒲",
+      "category": "植物草木",
+      "aliases": [
+        "菖蒲"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 194,
+      "name": "薜蘿",
+      "category": "植物草木",
+      "aliases": [
+        "薜蘿",
+        "薜萝"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 195,
+      "name": "杜鵑",
+      "category": "动物禽虫",
+      "aliases": [
+        "杜鵑",
+        "杜鹃",
+        "子規",
+        "子规"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 196,
+      "name": "鷓鴣",
+      "category": "动物禽虫",
+      "aliases": [
+        "鷓鴣",
+        "鹧鸪"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 197,
+      "name": "鴻雁",
+      "category": "动物禽虫",
+      "aliases": [
+        "鴻雁",
+        "鸿雁",
+        "征鴻",
+        "征鸿"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 198,
+      "name": "孤雁",
+      "category": "动物禽虫",
+      "aliases": [
+        "孤雁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 199,
+      "name": "歸雁",
+      "category": "动物禽虫",
+      "aliases": [
+        "歸雁",
+        "归雁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 200,
+      "name": "白鷺",
+      "category": "动物禽虫",
+      "aliases": [
+        "白鷺",
+        "白鹭"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 201,
+      "name": "黃鶯",
+      "category": "动物禽虫",
+      "aliases": [
+        "黃鶯",
+        "黄莺",
+        "黃鸝",
+        "黄鹂"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 202,
+      "name": "燕子",
+      "category": "动物禽虫",
+      "aliases": [
+        "燕子"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 203,
+      "name": "雙燕",
+      "category": "动物禽虫",
+      "aliases": [
+        "雙燕",
+        "双燕"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 204,
+      "name": "白鷗",
+      "category": "动物禽虫",
+      "aliases": [
+        "白鷗",
+        "白鸥"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 205,
+      "name": "海鷗",
+      "category": "动物禽虫",
+      "aliases": [
+        "海鷗",
+        "海鸥"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 206,
+      "name": "沙鷗",
+      "category": "动物禽虫",
+      "aliases": [
+        "沙鷗",
+        "沙鸥"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 207,
+      "name": "鴛鴦",
+      "category": "动物禽虫",
+      "aliases": [
+        "鴛鴦",
+        "鸳鸯"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 208,
+      "name": "鳳凰",
+      "category": "动物禽虫",
+      "aliases": [
+        "鳳凰",
+        "凤凰"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 209,
+      "name": "仙鶴",
+      "category": "动物禽虫",
+      "aliases": [
+        "仙鶴",
+        "仙鹤"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 210,
+      "name": "白鶴",
+      "category": "动物禽虫",
+      "aliases": [
+        "白鶴",
+        "白鹤"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 211,
+      "name": "猿啼",
+      "category": "动物禽虫",
+      "aliases": [
+        "猿啼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 212,
+      "name": "猿猴",
+      "category": "动物禽虫",
+      "aliases": [
+        "猿猴"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 213,
+      "name": "猛虎",
+      "category": "动物禽虫",
+      "aliases": [
+        "猛虎"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 214,
+      "name": "麒麟",
+      "category": "动物禽虫",
+      "aliases": [
+        "麒麟"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 215,
+      "name": "蛟龍",
+      "category": "动物禽虫",
+      "aliases": [
+        "蛟龍",
+        "蛟龙"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 216,
+      "name": "鯉魚",
+      "category": "动物禽虫",
+      "aliases": [
+        "鯉魚",
+        "鲤鱼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 217,
+      "name": "游魚",
+      "category": "动物禽虫",
+      "aliases": [
+        "游魚",
+        "遊魚",
+        "游鱼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 218,
+      "name": "蝴蝶",
+      "category": "动物禽虫",
+      "aliases": [
+        "蝴蝶"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 219,
+      "name": "蜻蜓",
+      "category": "动物禽虫",
+      "aliases": [
+        "蜻蜓"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 220,
+      "name": "螢火",
+      "category": "动物禽虫",
+      "aliases": [
+        "螢火",
+        "萤火"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 221,
+      "name": "秋蟬",
+      "category": "动物禽虫",
+      "aliases": [
+        "秋蟬",
+        "秋蝉"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 222,
+      "name": "寒蟬",
+      "category": "动物禽虫",
+      "aliases": [
+        "寒蟬",
+        "寒蝉"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 223,
+      "name": "蟋蟀",
+      "category": "动物禽虫",
+      "aliases": [
+        "蟋蟀",
+        "促織",
+        "促织"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 224,
+      "name": "莎雞",
+      "category": "动物禽虫",
+      "aliases": [
+        "莎雞",
+        "莎鸡"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 225,
+      "name": "蜜蜂",
+      "category": "动物禽虫",
+      "aliases": [
+        "蜜蜂"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 226,
+      "name": "春蠶",
+      "category": "动物禽虫",
+      "aliases": [
+        "春蠶",
+        "春蚕"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 227,
+      "name": "飛鳥",
+      "category": "动物禽虫",
+      "aliases": [
+        "飛鳥",
+        "飞鸟"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 228,
+      "name": "宿鳥",
+      "category": "动物禽虫",
+      "aliases": [
+        "宿鳥",
+        "宿鸟"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 229,
+      "name": "啼鳥",
+      "category": "动物禽虫",
+      "aliases": [
+        "啼鳥",
+        "啼鸟"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 230,
+      "name": "駿馬",
+      "category": "动物禽虫",
+      "aliases": [
+        "駿馬",
+        "骏马"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 231,
+      "name": "戰馬",
+      "category": "动物禽虫",
+      "aliases": [
+        "戰馬",
+        "战马"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 232,
+      "name": "高樓",
+      "category": "建筑居处",
+      "aliases": [
+        "高樓",
+        "高楼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 233,
+      "name": "樓臺",
+      "category": "建筑居处",
+      "aliases": [
+        "樓臺",
+        "楼台"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 234,
+      "name": "樓閣",
+      "category": "建筑居处",
+      "aliases": [
+        "樓閣",
+        "楼阁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 235,
+      "name": "危樓",
+      "category": "建筑居处",
+      "aliases": [
+        "危樓",
+        "危楼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 236,
+      "name": "小樓",
+      "category": "建筑居处",
+      "aliases": [
+        "小樓",
+        "小楼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 237,
+      "name": "西樓",
+      "category": "建筑居处",
+      "aliases": [
+        "西樓",
+        "西楼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 238,
+      "name": "南樓",
+      "category": "建筑居处",
+      "aliases": [
+        "南樓",
+        "南楼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 239,
+      "name": "朱樓",
+      "category": "建筑居处",
+      "aliases": [
+        "朱樓",
+        "朱楼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 240,
+      "name": "畫樓",
+      "category": "建筑居处",
+      "aliases": [
+        "畫樓",
+        "画楼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 241,
+      "name": "樓頭",
+      "category": "建筑居处",
+      "aliases": [
+        "樓頭",
+        "楼头"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 242,
+      "name": "亭臺",
+      "category": "建筑居处",
+      "aliases": [
+        "亭臺",
+        "亭台"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 243,
+      "name": "長亭",
+      "category": "建筑居处",
+      "aliases": [
+        "長亭",
+        "长亭"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 244,
+      "name": "短亭",
+      "category": "建筑居处",
+      "aliases": [
+        "短亭"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 245,
+      "name": "草堂",
+      "category": "建筑居处",
+      "aliases": [
+        "草堂"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 246,
+      "name": "茅屋",
+      "category": "建筑居处",
+      "aliases": [
+        "茅屋"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 247,
+      "name": "柴門",
+      "category": "建筑居处",
+      "aliases": [
+        "柴門",
+        "柴门"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 248,
+      "name": "柴扉",
+      "category": "建筑居处",
+      "aliases": [
+        "柴扉"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 249,
+      "name": "蓬門",
+      "category": "建筑居处",
+      "aliases": [
+        "蓬門",
+        "蓬门"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 250,
+      "name": "朱門",
+      "category": "建筑居处",
+      "aliases": [
+        "朱門",
+        "朱门"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 251,
+      "name": "重門",
+      "category": "建筑居处",
+      "aliases": [
+        "重門",
+        "重门"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 252,
+      "name": "宮殿",
+      "category": "建筑居处",
+      "aliases": [
+        "宮殿",
+        "宫殿"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 253,
+      "name": "宮闕",
+      "category": "建筑居处",
+      "aliases": [
+        "宮闕",
+        "宫阙"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 254,
+      "name": "庭院",
+      "category": "建筑居处",
+      "aliases": [
+        "庭院"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 255,
+      "name": "深院",
+      "category": "建筑居处",
+      "aliases": [
+        "深院"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 256,
+      "name": "門庭",
+      "category": "建筑居处",
+      "aliases": [
+        "門庭",
+        "门庭"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 257,
+      "name": "庭除",
+      "category": "建筑居处",
+      "aliases": [
+        "庭除"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 258,
+      "name": "闌干",
+      "category": "建筑居处",
+      "aliases": [
+        "闌干",
+        "欄杆",
+        "栏杆",
+        "阑干"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 259,
+      "name": "雕欄",
+      "category": "建筑居处",
+      "aliases": [
+        "雕欄",
+        "雕栏"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 260,
+      "name": "玉階",
+      "category": "建筑居处",
+      "aliases": [
+        "玉階",
+        "玉阶"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 261,
+      "name": "臺階",
+      "category": "建筑居处",
+      "aliases": [
+        "臺階",
+        "台阶"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 262,
+      "name": "窗戶",
+      "category": "建筑居处",
+      "aliases": [
+        "窗戶",
+        "窗户"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 263,
+      "name": "紗窗",
+      "category": "建筑居处",
+      "aliases": [
+        "紗窗",
+        "纱窗"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 264,
+      "name": "軒窗",
+      "category": "建筑居处",
+      "aliases": [
+        "軒窗",
+        "轩窗"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 265,
+      "name": "畫堂",
+      "category": "建筑居处",
+      "aliases": [
+        "畫堂",
+        "画堂"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 266,
+      "name": "洞房",
+      "category": "建筑居处",
+      "aliases": [
+        "洞房"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 267,
+      "name": "禪房",
+      "category": "建筑居处",
+      "aliases": [
+        "禪房",
+        "禅房"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 268,
+      "name": "僧舍",
+      "category": "建筑居处",
+      "aliases": [
+        "僧舍"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 269,
+      "name": "驛亭",
+      "category": "建筑居处",
+      "aliases": [
+        "驛亭",
+        "驿亭"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 270,
+      "name": "孤燈",
+      "category": "器物用具",
+      "aliases": [
+        "孤燈",
+        "孤灯"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 271,
+      "name": "寒燈",
+      "category": "器物用具",
+      "aliases": [
+        "寒燈",
+        "寒灯"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 272,
+      "name": "青燈",
+      "category": "器物用具",
+      "aliases": [
+        "青燈",
+        "青灯"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 273,
+      "name": "殘燈",
+      "category": "器物用具",
+      "aliases": [
+        "殘燈",
+        "残灯"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 274,
+      "name": "銀燭",
+      "category": "器物用具",
+      "aliases": [
+        "銀燭",
+        "银烛"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 275,
+      "name": "紅燭",
+      "category": "器物用具",
+      "aliases": [
+        "紅燭",
+        "红烛"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 276,
+      "name": "蠟燭",
+      "category": "器物用具",
+      "aliases": [
+        "蠟燭",
+        "蜡烛"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 277,
+      "name": "香爐",
+      "category": "器物用具",
+      "aliases": [
+        "香爐",
+        "香炉"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 278,
+      "name": "寶鼎",
+      "category": "器物用具",
+      "aliases": [
+        "寶鼎",
+        "宝鼎"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 279,
+      "name": "銅鏡",
+      "category": "器物用具",
+      "aliases": [
+        "銅鏡",
+        "铜镜"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 280,
+      "name": "菱鏡",
+      "category": "器物用具",
+      "aliases": [
+        "菱鏡",
+        "菱镜"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 281,
+      "name": "寶鏡",
+      "category": "器物用具",
+      "aliases": [
+        "寶鏡",
+        "宝镜"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 282,
+      "name": "羅帳",
+      "category": "器物用具",
+      "aliases": [
+        "羅帳",
+        "罗帐"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 283,
+      "name": "紗帳",
+      "category": "器物用具",
+      "aliases": [
+        "紗帳",
+        "纱帐"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 284,
+      "name": "屏風",
+      "category": "器物用具",
+      "aliases": [
+        "屏風",
+        "屏风"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 285,
+      "name": "畫屏",
+      "category": "器物用具",
+      "aliases": [
+        "畫屏",
+        "画屏"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 286,
+      "name": "竹簾",
+      "category": "器物用具",
+      "aliases": [
+        "竹簾",
+        "竹帘"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 287,
+      "name": "珠簾",
+      "category": "器物用具",
+      "aliases": [
+        "珠簾",
+        "珠帘"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 288,
+      "name": "簾幕",
+      "category": "器物用具",
+      "aliases": [
+        "簾幕",
+        "帘幕"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 289,
+      "name": "衾枕",
+      "category": "器物用具",
+      "aliases": [
+        "衾枕"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 290,
+      "name": "羅衾",
+      "category": "器物用具",
+      "aliases": [
+        "羅衾",
+        "罗衾"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 291,
+      "name": "鴛枕",
+      "category": "器物用具",
+      "aliases": [
+        "鴛枕",
+        "鸳枕"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 292,
+      "name": "玉枕",
+      "category": "器物用具",
+      "aliases": [
+        "玉枕"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 293,
+      "name": "角枕",
+      "category": "器物用具",
+      "aliases": [
+        "角枕"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 294,
+      "name": "書卷",
+      "category": "器物用具",
+      "aliases": [
+        "書卷",
+        "书卷"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 295,
+      "name": "詩卷",
+      "category": "器物用具",
+      "aliases": [
+        "詩卷",
+        "诗卷"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 296,
+      "name": "琴書",
+      "category": "器物用具",
+      "aliases": [
+        "琴書",
+        "琴书"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 297,
+      "name": "書劍",
+      "category": "器物用具",
+      "aliases": [
+        "書劍",
+        "书剑"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 298,
+      "name": "寶劍",
+      "category": "器物用具",
+      "aliases": [
+        "寶劍",
+        "宝剑"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 299,
+      "name": "長劍",
+      "category": "器物用具",
+      "aliases": [
+        "長劍",
+        "长剑"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 300,
+      "name": "弓箭",
+      "category": "器物用具",
+      "aliases": [
+        "弓箭"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 301,
+      "name": "金印",
+      "category": "器物用具",
+      "aliases": [
+        "金印"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 302,
+      "name": "印綬",
+      "category": "器物用具",
+      "aliases": [
+        "印綬",
+        "印绶"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 303,
+      "name": "筇杖",
+      "category": "器物用具",
+      "aliases": [
+        "筇杖"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 304,
+      "name": "拄杖",
+      "category": "器物用具",
+      "aliases": [
+        "拄杖"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 305,
+      "name": "蒲扇",
+      "category": "器物用具",
+      "aliases": [
+        "蒲扇"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 306,
+      "name": "紈扇",
+      "category": "器物用具",
+      "aliases": [
+        "紈扇",
+        "纨扇"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 307,
+      "name": "羅衣",
+      "category": "衣饰饮食",
+      "aliases": [
+        "羅衣",
+        "罗衣"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 308,
+      "name": "征衣",
+      "category": "衣饰饮食",
+      "aliases": [
+        "征衣"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 309,
+      "name": "寒衣",
+      "category": "衣饰饮食",
+      "aliases": [
+        "寒衣"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 310,
+      "name": "布衣",
+      "category": "衣饰饮食",
+      "aliases": [
+        "布衣"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 311,
+      "name": "青衫",
+      "category": "衣饰饮食",
+      "aliases": [
+        "青衫"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 312,
+      "name": "紫袍",
+      "category": "衣饰饮食",
+      "aliases": [
+        "紫袍"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 313,
+      "name": "錦衣",
+      "category": "衣饰饮食",
+      "aliases": [
+        "錦衣",
+        "锦衣"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 314,
+      "name": "蓑衣",
+      "category": "衣饰饮食",
+      "aliases": [
+        "蓑衣"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 315,
+      "name": "笠帽",
+      "category": "衣饰饮食",
+      "aliases": [
+        "笠帽"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 316,
+      "name": "烏帽",
+      "category": "衣饰饮食",
+      "aliases": [
+        "烏帽",
+        "乌帽"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 317,
+      "name": "紗帽",
+      "category": "衣饰饮食",
+      "aliases": [
+        "紗帽",
+        "纱帽"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 318,
+      "name": "玉簪",
+      "category": "衣饰饮食",
+      "aliases": [
+        "玉簪"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 319,
+      "name": "金釵",
+      "category": "衣饰饮食",
+      "aliases": [
+        "金釵",
+        "金钗"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 320,
+      "name": "鳳釵",
+      "category": "衣饰饮食",
+      "aliases": [
+        "鳳釵",
+        "凤钗"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 321,
+      "name": "翠鈿",
+      "category": "衣饰饮食",
+      "aliases": [
+        "翠鈿",
+        "翠钿"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 322,
+      "name": "羅帶",
+      "category": "衣饰饮食",
+      "aliases": [
+        "羅帶",
+        "罗带"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 323,
+      "name": "玉帶",
+      "category": "衣饰饮食",
+      "aliases": [
+        "玉帶",
+        "玉带"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 324,
+      "name": "香囊",
+      "category": "衣饰饮食",
+      "aliases": [
+        "香囊"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 325,
+      "name": "繡鞋",
+      "category": "衣饰饮食",
+      "aliases": [
+        "繡鞋",
+        "绣鞋"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 326,
+      "name": "美酒",
+      "category": "衣饰饮食",
+      "aliases": [
+        "美酒"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 327,
+      "name": "濁酒",
+      "category": "衣饰饮食",
+      "aliases": [
+        "濁酒",
+        "浊酒"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 328,
+      "name": "清酒",
+      "category": "衣饰饮食",
+      "aliases": [
+        "清酒"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 329,
+      "name": "綠酒",
+      "category": "衣饰饮食",
+      "aliases": [
+        "綠酒",
+        "绿酒"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 330,
+      "name": "新酒",
+      "category": "衣饰饮食",
+      "aliases": [
+        "新酒"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 331,
+      "name": "杯酒",
+      "category": "衣饰饮食",
+      "aliases": [
+        "杯酒"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 332,
+      "name": "酒杯",
+      "category": "衣饰饮食",
+      "aliases": [
+        "酒杯"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 333,
+      "name": "金樽",
+      "category": "衣饰饮食",
+      "aliases": [
+        "金樽",
+        "金尊"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 334,
+      "name": "玉杯",
+      "category": "衣饰饮食",
+      "aliases": [
+        "玉杯"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 335,
+      "name": "玉觴",
+      "category": "衣饰饮食",
+      "aliases": [
+        "玉觴",
+        "玉觞"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 336,
+      "name": "瓊漿",
+      "category": "衣饰饮食",
+      "aliases": [
+        "瓊漿",
+        "琼浆"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 337,
+      "name": "茶甌",
+      "category": "衣饰饮食",
+      "aliases": [
+        "茶甌",
+        "茶瓯"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 338,
+      "name": "香茶",
+      "category": "衣饰饮食",
+      "aliases": [
+        "香茶"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 339,
+      "name": "春茶",
+      "category": "衣饰饮食",
+      "aliases": [
+        "春茶"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 340,
+      "name": "野蔬",
+      "category": "衣饰饮食",
+      "aliases": [
+        "野蔬"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 341,
+      "name": "蓴羹",
+      "category": "衣饰饮食",
+      "aliases": [
+        "蓴羹",
+        "莼羹"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 342,
+      "name": "鱸魚",
+      "category": "衣饰饮食",
+      "aliases": [
+        "鱸魚",
+        "鲈鱼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 343,
+      "name": "炊煙",
+      "category": "衣饰饮食",
+      "aliases": [
+        "炊煙",
+        "炊烟"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 344,
+      "name": "酒",
+      "category": "衣饰饮食",
+      "aliases": [
+        "酒"
+      ],
+      "polysemy_risk": true,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 345,
+      "name": "白髮",
+      "category": "人体感官",
+      "aliases": [
+        "白髮",
+        "白发"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 346,
+      "name": "華髮",
+      "category": "人体感官",
+      "aliases": [
+        "華髮",
+        "华发"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 347,
+      "name": "青絲",
+      "category": "人体感官",
+      "aliases": [
+        "青絲",
+        "青丝"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 348,
+      "name": "烏髮",
+      "category": "人体感官",
+      "aliases": [
+        "烏髮",
+        "乌发"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 349,
+      "name": "鬢髮",
+      "category": "人体感官",
+      "aliases": [
+        "鬢髮",
+        "鬓发"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 350,
+      "name": "衰鬢",
+      "category": "人体感官",
+      "aliases": [
+        "衰鬢",
+        "衰鬓"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 351,
+      "name": "雲鬢",
+      "category": "人体感官",
+      "aliases": [
+        "雲鬢",
+        "云鬓"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 352,
+      "name": "朱顏",
+      "category": "人体感官",
+      "aliases": [
+        "朱顏",
+        "朱颜"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 353,
+      "name": "紅顏",
+      "category": "人体感官",
+      "aliases": [
+        "紅顏",
+        "红颜"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 354,
+      "name": "玉顏",
+      "category": "人体感官",
+      "aliases": [
+        "玉顏",
+        "玉颜"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 355,
+      "name": "容顏",
+      "category": "人体感官",
+      "aliases": [
+        "容顏",
+        "容颜"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 356,
+      "name": "愁眉",
+      "category": "人体感官",
+      "aliases": [
+        "愁眉"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 357,
+      "name": "蛾眉",
+      "category": "人体感官",
+      "aliases": [
+        "蛾眉",
+        "娥眉"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 358,
+      "name": "蛾黛",
+      "category": "人体感官",
+      "aliases": [
+        "蛾黛"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 359,
+      "name": "黛眉",
+      "category": "人体感官",
+      "aliases": [
+        "黛眉"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 360,
+      "name": "雙眸",
+      "category": "人体感官",
+      "aliases": [
+        "雙眸",
+        "双眸"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 361,
+      "name": "明眸",
+      "category": "人体感官",
+      "aliases": [
+        "明眸"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 362,
+      "name": "秋瞳",
+      "category": "人体感官",
+      "aliases": [
+        "秋瞳"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 363,
+      "name": "淚眼",
+      "category": "人体感官",
+      "aliases": [
+        "淚眼",
+        "泪眼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 364,
+      "name": "醉眼",
+      "category": "人体感官",
+      "aliases": [
+        "醉眼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 365,
+      "name": "睡眼",
+      "category": "人体感官",
+      "aliases": [
+        "睡眼"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 366,
+      "name": "眼淚",
+      "category": "人体感官",
+      "aliases": [
+        "眼淚",
+        "眼泪",
+        "淚水",
+        "泪水"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 367,
+      "name": "清淚",
+      "category": "人体感官",
+      "aliases": [
+        "清淚",
+        "清泪"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 368,
+      "name": "血淚",
+      "category": "人体感官",
+      "aliases": [
+        "血淚",
+        "血泪"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 369,
+      "name": "衣淚",
+      "category": "人体感官",
+      "aliases": [
+        "衣淚",
+        "衣泪"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 370,
+      "name": "素手",
+      "category": "人体感官",
+      "aliases": [
+        "素手"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 371,
+      "name": "玉手",
+      "category": "人体感官",
+      "aliases": [
+        "玉手"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 372,
+      "name": "纖手",
+      "category": "人体感官",
+      "aliases": [
+        "纖手",
+        "纤手"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 373,
+      "name": "玉指",
+      "category": "人体感官",
+      "aliases": [
+        "玉指"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 374,
+      "name": "皓腕",
+      "category": "人体感官",
+      "aliases": [
+        "皓腕"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 375,
+      "name": "香肌",
+      "category": "人体感官",
+      "aliases": [
+        "香肌"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 376,
+      "name": "冰肌",
+      "category": "人体感官",
+      "aliases": [
+        "冰肌"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 377,
+      "name": "冰骨",
+      "category": "人体感官",
+      "aliases": [
+        "冰骨"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 378,
+      "name": "心頭",
+      "category": "人体感官",
+      "aliases": [
+        "心頭",
+        "心头"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 379,
+      "name": "心事",
+      "category": "人体感官",
+      "aliases": [
+        "心事"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 380,
+      "name": "愁腸",
+      "category": "人体感官",
+      "aliases": [
+        "愁腸",
+        "愁肠"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 381,
+      "name": "肝膽",
+      "category": "人体感官",
+      "aliases": [
+        "肝膽",
+        "肝胆"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 382,
+      "name": "鐘聲",
+      "category": "声响音乐",
+      "aliases": [
+        "鐘聲",
+        "钟声",
+        "鐘声",
+        "鍾聲"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 383,
+      "name": "鼓聲",
+      "category": "声响音乐",
+      "aliases": [
+        "鼓聲",
+        "鼓声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 384,
+      "name": "角聲",
+      "category": "声响音乐",
+      "aliases": [
+        "角聲",
+        "角声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 385,
+      "name": "笛聲",
+      "category": "声响音乐",
+      "aliases": [
+        "笛聲",
+        "笛声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 386,
+      "name": "琴聲",
+      "category": "声响音乐",
+      "aliases": [
+        "琴聲",
+        "琴声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 387,
+      "name": "簫聲",
+      "category": "声响音乐",
+      "aliases": [
+        "簫聲",
+        "箫声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 388,
+      "name": "歌聲",
+      "category": "声响音乐",
+      "aliases": [
+        "歌聲",
+        "歌声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 389,
+      "name": "鳥聲",
+      "category": "声响音乐",
+      "aliases": [
+        "鳥聲",
+        "鸟声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 390,
+      "name": "雨聲",
+      "category": "声响音乐",
+      "aliases": [
+        "雨聲",
+        "雨声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 391,
+      "name": "風聲",
+      "category": "声响音乐",
+      "aliases": [
+        "風聲",
+        "风声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 392,
+      "name": "松聲",
+      "category": "声响音乐",
+      "aliases": [
+        "松聲",
+        "松声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 393,
+      "name": "泉聲",
+      "category": "声响音乐",
+      "aliases": [
+        "泉聲",
+        "泉声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 394,
+      "name": "溪聲",
+      "category": "声响音乐",
+      "aliases": [
+        "溪聲",
+        "溪声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 395,
+      "name": "砧聲",
+      "category": "声响音乐",
+      "aliases": [
+        "砧聲",
+        "砧声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 396,
+      "name": "讀書聲",
+      "category": "声响音乐",
+      "aliases": [
+        "讀書聲",
+        "读书声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 397,
+      "name": "琵琶",
+      "category": "声响音乐",
+      "aliases": [
+        "琵琶"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 398,
+      "name": "箜篌",
+      "category": "声响音乐",
+      "aliases": [
+        "箜篌"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 399,
+      "name": "箏聲",
+      "category": "声响音乐",
+      "aliases": [
+        "箏聲",
+        "筝声"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 400,
+      "name": "羌笛",
+      "category": "声响音乐",
+      "aliases": [
+        "羌笛"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 401,
+      "name": "玉笛",
+      "category": "声响音乐",
+      "aliases": [
+        "玉笛"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 402,
+      "name": "橫笛",
+      "category": "声响音乐",
+      "aliases": [
+        "橫笛",
+        "横笛"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 403,
+      "name": "玉簫",
+      "category": "声响音乐",
+      "aliases": [
+        "玉簫",
+        "玉箫"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 404,
+      "name": "洞簫",
+      "category": "声响音乐",
+      "aliases": [
+        "洞簫",
+        "洞箫"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 405,
+      "name": "瑤琴",
+      "category": "声响音乐",
+      "aliases": [
+        "瑤琴",
+        "瑶琴"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 406,
+      "name": "古琴",
+      "category": "声响音乐",
+      "aliases": [
+        "古琴"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 407,
+      "name": "鳴琴",
+      "category": "声响音乐",
+      "aliases": [
+        "鳴琴",
+        "鸣琴"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 408,
+      "name": "清歌",
+      "category": "声响音乐",
+      "aliases": [
+        "清歌"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 409,
+      "name": "高歌",
+      "category": "声响音乐",
+      "aliases": [
+        "高歌"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 410,
+      "name": "長嘯",
+      "category": "声响音乐",
+      "aliases": [
+        "長嘯",
+        "长啸"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 411,
+      "name": "悲歌",
+      "category": "声响音乐",
+      "aliases": [
+        "悲歌"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 412,
+      "name": "漁歌",
+      "category": "声响音乐",
+      "aliases": [
+        "漁歌",
+        "渔歌"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 413,
+      "name": "樵歌",
+      "category": "声响音乐",
+      "aliases": [
+        "樵歌"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 414,
+      "name": "梵唄",
+      "category": "声响音乐",
+      "aliases": [
+        "梵唄",
+        "梵呗"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 415,
+      "name": "霓裳",
+      "category": "声响音乐",
+      "aliases": [
+        "霓裳"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 416,
+      "name": "陽關",
+      "category": "声响音乐",
+      "aliases": [
+        "陽關",
+        "阳关"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 417,
+      "name": "渭城",
+      "category": "声响音乐",
+      "aliases": [
+        "渭城"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 418,
+      "name": "梅花落",
+      "category": "声响音乐",
+      "aliases": [
+        "梅花落"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 419,
+      "name": "月色",
+      "category": "色彩光影",
+      "aliases": [
+        "月色"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 420,
+      "name": "夜色",
+      "category": "色彩光影",
+      "aliases": [
+        "夜色"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 421,
+      "name": "暮色",
+      "category": "色彩光影",
+      "aliases": [
+        "暮色"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 422,
+      "name": "春色",
+      "category": "色彩光影",
+      "aliases": [
+        "春色"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 423,
+      "name": "秋色",
+      "category": "色彩光影",
+      "aliases": [
+        "秋色"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 424,
+      "name": "山色",
+      "category": "色彩光影",
+      "aliases": [
+        "山色"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 425,
+      "name": "水色",
+      "category": "色彩光影",
+      "aliases": [
+        "水色"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 426,
+      "name": "湖光",
+      "category": "色彩光影",
+      "aliases": [
+        "湖光"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 427,
+      "name": "山光",
+      "category": "色彩光影",
+      "aliases": [
+        "山光"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 428,
+      "name": "月光",
+      "category": "色彩光影",
+      "aliases": [
+        "月光"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 429,
+      "name": "日光",
+      "category": "色彩光影",
+      "aliases": [
+        "日光"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 430,
+      "name": "星光",
+      "category": "色彩光影",
+      "aliases": [
+        "星光"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 431,
+      "name": "燈光",
+      "category": "色彩光影",
+      "aliases": [
+        "燈光",
+        "灯光"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 432,
+      "name": "燭光",
+      "category": "色彩光影",
+      "aliases": [
+        "燭光",
+        "烛光"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 433,
+      "name": "清輝",
+      "category": "色彩光影",
+      "aliases": [
+        "清輝",
+        "清辉"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 434,
+      "name": "斜暉",
+      "category": "色彩光影",
+      "aliases": [
+        "斜暉",
+        "斜晖"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 435,
+      "name": "夕照",
+      "category": "色彩光影",
+      "aliases": [
+        "夕照"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 436,
+      "name": "返照",
+      "category": "色彩光影",
+      "aliases": [
+        "返照"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 437,
+      "name": "落照",
+      "category": "色彩光影",
+      "aliases": [
+        "落照"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 438,
+      "name": "晴光",
+      "category": "色彩光影",
+      "aliases": [
+        "晴光"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 439,
+      "name": "寒光",
+      "category": "色彩光影",
+      "aliases": [
+        "寒光"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 440,
+      "name": "浮光",
+      "category": "色彩光影",
+      "aliases": [
+        "浮光"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 441,
+      "name": "煙光",
+      "category": "色彩光影",
+      "aliases": [
+        "煙光",
+        "烟光"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 442,
+      "name": "碧空",
+      "category": "色彩光影",
+      "aliases": [
+        "碧空"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 443,
+      "name": "蒼翠",
+      "category": "色彩光影",
+      "aliases": [
+        "蒼翠",
+        "苍翠"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 444,
+      "name": "翠微",
+      "category": "色彩光影",
+      "aliases": [
+        "翠微"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 445,
+      "name": "蒼茫",
+      "category": "色彩光影",
+      "aliases": [
+        "蒼茫",
+        "苍茫"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 446,
+      "name": "青碧",
+      "category": "色彩光影",
+      "aliases": [
+        "青碧"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 447,
+      "name": "丹青",
+      "category": "色彩光影",
+      "aliases": [
+        "丹青"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 448,
+      "name": "朱紅",
+      "category": "色彩光影",
+      "aliases": [
+        "朱紅",
+        "朱红"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 449,
+      "name": "嫣紅",
+      "category": "色彩光影",
+      "aliases": [
+        "嫣紅",
+        "嫣红"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 450,
+      "name": "殘紅",
+      "category": "色彩光影",
+      "aliases": [
+        "殘紅",
+        "残红"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 451,
+      "name": "落紅",
+      "category": "色彩光影",
+      "aliases": [
+        "落紅",
+        "落红"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 452,
+      "name": "暗香",
+      "category": "色彩光影",
+      "aliases": [
+        "暗香"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 453,
+      "name": "疏影",
+      "category": "色彩光影",
+      "aliases": [
+        "疏影"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 454,
+      "name": "清影",
+      "category": "色彩光影",
+      "aliases": [
+        "清影"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 455,
+      "name": "倒影",
+      "category": "色彩光影",
+      "aliases": [
+        "倒影"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 456,
+      "name": "遊子",
+      "category": "人物称谓",
+      "aliases": [
+        "遊子",
+        "游子"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 457,
+      "name": "征人",
+      "category": "人物称谓",
+      "aliases": [
+        "征人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 458,
+      "name": "行人",
+      "category": "人物称谓",
+      "aliases": [
+        "行人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 459,
+      "name": "旅人",
+      "category": "人物称谓",
+      "aliases": [
+        "旅人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 460,
+      "name": "客子",
+      "category": "人物称谓",
+      "aliases": [
+        "客子"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 461,
+      "name": "故人",
+      "category": "人物称谓",
+      "aliases": [
+        "故人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 462,
+      "name": "故舊",
+      "category": "人物称谓",
+      "aliases": [
+        "故舊",
+        "故旧"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 463,
+      "name": "佳人",
+      "category": "人物称谓",
+      "aliases": [
+        "佳人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 464,
+      "name": "美人",
+      "category": "人物称谓",
+      "aliases": [
+        "美人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 465,
+      "name": "玉人",
+      "category": "人物称谓",
+      "aliases": [
+        "玉人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 466,
+      "name": "伊人",
+      "category": "人物称谓",
+      "aliases": [
+        "伊人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 467,
+      "name": "閨人",
+      "category": "人物称谓",
+      "aliases": [
+        "閨人",
+        "闺人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 468,
+      "name": "思婦",
+      "category": "人物称谓",
+      "aliases": [
+        "思婦",
+        "思妇"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 469,
+      "name": "征婦",
+      "category": "人物称谓",
+      "aliases": [
+        "征婦",
+        "征妇"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 470,
+      "name": "少年",
+      "category": "人物称谓",
+      "aliases": [
+        "少年"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 471,
+      "name": "白頭翁",
+      "category": "人物称谓",
+      "aliases": [
+        "白頭翁",
+        "白头翁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 472,
+      "name": "老翁",
+      "category": "人物称谓",
+      "aliases": [
+        "老翁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 473,
+      "name": "漁父",
+      "category": "人物称谓",
+      "aliases": [
+        "漁父",
+        "渔父",
+        "漁翁",
+        "渔翁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 474,
+      "name": "樵夫",
+      "category": "人物称谓",
+      "aliases": [
+        "樵夫"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 475,
+      "name": "農夫",
+      "category": "人物称谓",
+      "aliases": [
+        "農夫",
+        "农夫"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 476,
+      "name": "耕夫",
+      "category": "人物称谓",
+      "aliases": [
+        "耕夫"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 477,
+      "name": "牧童",
+      "category": "人物称谓",
+      "aliases": [
+        "牧童"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 478,
+      "name": "兒童",
+      "category": "人物称谓",
+      "aliases": [
+        "兒童",
+        "儿童"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 479,
+      "name": "稚子",
+      "category": "人物称谓",
+      "aliases": [
+        "稚子"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 480,
+      "name": "嬰兒",
+      "category": "人物称谓",
+      "aliases": [
+        "嬰兒",
+        "婴儿"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 481,
+      "name": "僧人",
+      "category": "人物称谓",
+      "aliases": [
+        "僧人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 482,
+      "name": "山僧",
+      "category": "人物称谓",
+      "aliases": [
+        "山僧"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 483,
+      "name": "老僧",
+      "category": "人物称谓",
+      "aliases": [
+        "老僧"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 484,
+      "name": "禪師",
+      "category": "人物称谓",
+      "aliases": [
+        "禪師",
+        "禅师"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 485,
+      "name": "道人",
+      "category": "人物称谓",
+      "aliases": [
+        "道人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 486,
+      "name": "道士",
+      "category": "人物称谓",
+      "aliases": [
+        "道士"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 487,
+      "name": "仙人",
+      "category": "人物称谓",
+      "aliases": [
+        "仙人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 488,
+      "name": "隱士",
+      "category": "人物称谓",
+      "aliases": [
+        "隱士",
+        "隐士"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 489,
+      "name": "逸士",
+      "category": "人物称谓",
+      "aliases": [
+        "逸士"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 490,
+      "name": "王孫",
+      "category": "人物称谓",
+      "aliases": [
+        "王孫",
+        "王孙"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 491,
+      "name": "公子",
+      "category": "人物称谓",
+      "aliases": [
+        "公子"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 492,
+      "name": "君王",
+      "category": "人物称谓",
+      "aliases": [
+        "君王"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 493,
+      "name": "天子",
+      "category": "人物称谓",
+      "aliases": [
+        "天子"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 494,
+      "name": "將軍",
+      "category": "人物称谓",
+      "aliases": [
+        "將軍",
+        "将军"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 495,
+      "name": "遷客",
+      "category": "人物称谓",
+      "aliases": [
+        "遷客",
+        "迁客"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 496,
+      "name": "羈客",
+      "category": "人物称谓",
+      "aliases": [
+        "羈客",
+        "羁客"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 497,
+      "name": "相思",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "相思"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 498,
+      "name": "離愁",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "離愁",
+        "离愁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 499,
+      "name": "離恨",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "離恨",
+        "离恨"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 500,
+      "name": "別恨",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "別恨",
+        "别恨"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 501,
+      "name": "幽恨",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "幽恨"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 502,
+      "name": "春愁",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "春愁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 503,
+      "name": "秋愁",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "秋愁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 504,
+      "name": "鄉愁",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "鄉愁",
+        "乡愁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 505,
+      "name": "鄉心",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "鄉心",
+        "乡心"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 506,
+      "name": "歸心",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "歸心",
+        "归心"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 507,
+      "name": "客愁",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "客愁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 508,
+      "name": "羈愁",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "羈愁",
+        "羁愁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 509,
+      "name": "愁思",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "愁思"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 510,
+      "name": "愁緒",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "愁緒",
+        "愁绪"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 511,
+      "name": "寂寞",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "寂寞"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 512,
+      "name": "孤獨",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "孤獨",
+        "孤独"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 513,
+      "name": "孤寂",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "孤寂"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 514,
+      "name": "惆悵",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "惆悵",
+        "惆怅"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 515,
+      "name": "躊躇",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "躊躇",
+        "踌躇"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 516,
+      "name": "斷腸",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "斷腸",
+        "断肠"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 517,
+      "name": "傷心",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "傷心",
+        "伤心"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 518,
+      "name": "傷春",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "傷春",
+        "伤春"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 519,
+      "name": "悲秋",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "悲秋"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 520,
+      "name": "懷古",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "懷古",
+        "怀古"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 521,
+      "name": "憶舊",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "憶舊",
+        "忆旧"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 522,
+      "name": "懷人",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "懷人",
+        "怀人"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 523,
+      "name": "送別",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "送別",
+        "送别"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 524,
+      "name": "餞別",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "餞別",
+        "饯别"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 525,
+      "name": "登臨",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "登臨",
+        "登临"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 526,
+      "name": "獨坐",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "獨坐",
+        "独坐"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 527,
+      "name": "獨行",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "獨行",
+        "独行"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 528,
+      "name": "獨酌",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "獨酌",
+        "独酌"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 529,
+      "name": "閑居",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "閑居",
+        "閒居",
+        "闲居"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 530,
+      "name": "閑愁",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "閑愁",
+        "閒愁",
+        "闲愁"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 531,
+      "name": "醉眠",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "醉眠"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 532,
+      "name": "歸去",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "歸去",
+        "归去"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 533,
+      "name": "歸來",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "歸來",
+        "归来"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 534,
+      "name": "歸夢",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "歸夢",
+        "归梦"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 535,
+      "name": "幽夢",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "幽夢",
+        "幽梦"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    },
+    {
+      "id": 536,
+      "name": "春夢",
+      "category": "人事动作与心绪",
+      "aliases": [
+        "春夢",
+        "春梦"
+      ],
+      "polysemy_risk": false,
+      "semantic_caution": "字面匹配，专名、曲名、比喻与实景未消歧"
+    }
+  ]
+}

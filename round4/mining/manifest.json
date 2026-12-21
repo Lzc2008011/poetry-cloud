@@ -1,0 +1,123 @@
+{
+  "version": "1.0",
+  "status": "COMPLETE",
+  "created_utc": "2026-11-30T11:17:59.104864+00:00",
+  "source": "corpus/wenxin.sqlite3",
+  "source_access": "mode=ro&immutable=1; fallback mode=ro; query_only=ON",
+  "full_source_passes": 1,
+  "work_count": 332867,
+  "clause_count": 3032670,
+  "corpus_groups": {
+    "宋诗": 254218,
+    "唐诗": 57603,
+    "宋词": 21046
+  },
+  "approximate_forms": {
+    "七绝": 83229,
+    "其他诗": 82744,
+    "七律": 68340,
+    "五绝": 17101,
+    "五律": 60407,
+    "宋词": 21046
+  },
+  "concept_count": 537,
+  "category_count": 14,
+  "verb_count": 77,
+  "scan_seconds": 19.504,
+  "table_rows": {
+    "imagery_stats": 537,
+    "cooccurrence_pairs": 19490,
+    "novel_collocations": 92,
+    "expression_candidates": 2400,
+    "expression_distribution": 203,
+    "author_profiles": 50
+  },
+  "parameters": {
+    "clause_min_support": 15,
+    "work_min_support": 30,
+    "novel_min_support": 5,
+    "novel_max_support": 25,
+    "novel_min_authors": 4,
+    "novel_min_npmi": 0.25,
+    "expression_reservoir_per_form_role": 160,
+    "random_seed": 20261130
+  },
+  "definitions": {
+    "support": "number of windows containing both types, at most once per window",
+    "windows": "all nonempty clauses / all works, including windows without lexicon hits",
+    "imagery_position": "occurrence-weighted; first/last clause, remaining middle; one-clause fragment opening only",
+    "top_authors": "ranked by imagery hit works; authors with total works >=30",
+    "author_log_odds": "Jeffreys 0.5 smoothed document Bernoulli log odds versus all other authors; observed imagery only",
+    "distinctive_pairs": "author share of clause pair occurrences divided by author share of corpus works; >=3 occurrences",
+    "expression_sample": "seeded reservoir within approximate form x role; pivot tokens are lexical cues, not verified rhetorical turns"
+  },
+  "findings": [
+    {
+      "kind": "genre_coverage",
+      "text": "“海棠”在宋词每万篇覆盖145.40，唐诗为7.81，比值18.61；可比较词与诗的表达语境。",
+      "examples": [
+        {
+          "sentence": "海棠花下醉芳菲",
+          "author": "张先",
+          "title": "南歌子",
+          "fingerprint": "a4e915e8c5a3016fa44f4318fe19a99b773b3f02e07478eeb90bc94ee71f0a94"
+        }
+      ]
+    },
+    {
+      "kind": "position",
+      "text": "“清淚”出现210次，结句占36.19%、起句占1.90%；可精读它在收束语意中的实际作用。",
+      "examples": [
+        {
+          "sentence": "兩行清淚滴西風",
+          "author": "徐鉉",
+          "title": "迴至瓜洲獻侍中",
+          "fingerprint": "793b6af5ed365f92276260f5a7cb0b64283c2fc9dc92a3a8e52cc1c673ed8e5b"
+        }
+      ]
+    },
+    {
+      "kind": "rare_pair",
+      "text": "分句搭配“清明—上巳”：support=17，跨17位作者，NPMI=0.4855；可精读其语境差异，不能据此认定艺术新颖。",
+      "examples": [
+        {
+          "sentence": "清明上巳西湖好",
+          "author": "欧阳修",
+          "title": "采桑子",
+          "fingerprint": "d1eef0e2c042a58f4ddc6562ade674c99964bff990579a4884f55deb7dabc62e"
+        },
+        {
+          "sentence": "上巳是清明",
+          "author": "韩淲",
+          "title": "菩萨蛮",
+          "fingerprint": "023607738402bf617de50aa1835413b74441f49bb8f25b82e949dce3519e35fb"
+        }
+      ]
+    },
+    {
+      "kind": "author_profile",
+      "text": "李白计1207篇；文档频率 log-odds 提升度首位为“莎雞”（命中5篇，提升度4.7987），可据原句复核其题材与用法。",
+      "examples": [
+        {
+          "sentence": "月冷莎雞悲",
+          "author": "李白",
+          "title": "琴曲歌辭  秋思二首 一",
+          "fingerprint": "e2339e42057228ec569a6099e738c36bdc9e9b347b399102176c34df9e41284b"
+        }
+      ]
+    },
+    {
+      "kind": "author_profile",
+      "text": "李清照计86篇；文档频率 log-odds 提升度首位为“鳳釵”（命中1篇，提升度4.9958），可据原句复核其题材与用法。",
+      "examples": [
+        {
+          "sentence": "烛底凤钗明",
+          "author": "李清照",
+          "title": "菩萨蛮",
+          "fingerprint": "4353c595c7c68cd1a887dc907d79b4881b1b923ba5715bd600c756f832b92bc8"
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 20.011
+}
