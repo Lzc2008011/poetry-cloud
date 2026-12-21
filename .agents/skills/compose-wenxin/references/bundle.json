@@ -39,12 +39,12 @@
     {
       "source": "poetics/close-pairs.jsonl",
       "file": "close-pairs.jsonl",
-      "sha256": "add56e3d1665531cbb10574d9c6e31244a4557cab2c45d464b462a8dc7ae074c"
+      "sha256": "7ea0f5e85c25137a059ed29f2a4a0f5c325a3ecaa7caf00c4b68ad8a87360d22"
     },
     {
       "source": "poetics/comparative.jsonl",
       "file": "comparative.jsonl",
-      "sha256": "3b0effa7bf7e2c9053a2d8ec1304d69ffc4768ded2905ecb0e258338072e8056"
+      "sha256": "28f39d8cf5070276e4aa6b28b3f3d53ed1c8daa89dd1821f7bf6b27394d04109"
     },
     {
       "source": "poetics/comparative.md",
@@ -54,7 +54,7 @@
     {
       "source": "poetics/pair-originals.jsonl",
       "file": "pair-originals.jsonl",
-      "sha256": "8f55cc4714d8653b8a504078f98e57bbf1f4d5f88a1800e9b6f5c45f23b39b0f"
+      "sha256": "da4a69b3b53079fed582fec7b37e896288b4c0bbedcc9591885bbda5c179bc41"
     },
     {
       "source": "poetics/route-index.jsonl",

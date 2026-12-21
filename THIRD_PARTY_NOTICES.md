@@ -20,4 +20,4 @@ This repository includes or references the following third-party datasets, code,
 - **Sources**: Recorded per-tune in `form/patterns.json` (`source` and `notes` fields), citing:
   - Sou-Yun (搜韵) Imperial Ci Tune Registry (`sou-yun.cn`)
   - Long Yusheng (龙榆生), *Tang Song Ci Gelv* (`唐宋词格律`)
-- **Note for public release**: `form/longyusheng-source.xml` is an unreferenced raw XML file in this repository. Verify redistribution permissions or remove the raw XML before switching this repository to public; the derived schema lives in `form/patterns.json`.
+- **Public release note**: The raw `form/longyusheng-source.xml` file has been removed; this repository only includes the derived machine-readable schema in `form/patterns.json`.

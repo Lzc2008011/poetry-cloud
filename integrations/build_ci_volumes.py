@@ -19,7 +19,7 @@ AUTHOR_KEYS = {
     "辛弃疾": "xinqiji",
     "姜夔": "jiangkui",
 }
-SKL30 = "https://app.notion.com/p/4232910a146c81b088d8e55ded4511ca"
+SKL30 = ""  # Optional Notion page URL (configure locally)
 VOLUME_SIZE = 28
 
 

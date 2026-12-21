@@ -88,7 +88,6 @@ python -X utf8 -B -m unittest discover -s poetry-cloud -p "test_cloud*.py"
 ## 更多文档
 
 - [变更日志 CHANGELOG.md](CHANGELOG.md)
-- [工程交接 HANDOFF.md](HANDOFF.md)
 - [诗云引擎说明 poetry-cloud/README.md](poetry-cloud/README.md)
 - [格律校验说明 form/README.md](form/README.md)
 - [公开语料说明 corpus/README.md](corpus/README.md)
