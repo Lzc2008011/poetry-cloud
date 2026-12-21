@@ -127,6 +127,7 @@ class BlueprintTests(unittest.TestCase):
             cm.build_blueprint({"form": "不存在的体式"})
 
 
+@unittest.skipUnless(CONCORDANCE.exists(), "Requires rebuilt concordance/concordance.sqlite3")
 class RecallTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -251,6 +252,7 @@ class RecallTests(unittest.TestCase):
         self.assertEqual(self.before, after)
 
 
+@unittest.skipUnless(CONCORDANCE.exists(), "Requires rebuilt concordance/concordance.sqlite3")
 class CliTests(unittest.TestCase):
     def _run(self, args):
         return subprocess.run(

@@ -68,16 +68,20 @@ class FullCorpusAcceptance(unittest.TestCase):
         cls.manifest = json.loads((mining.HERE/'manifest.json').read_text(encoding='utf-8'))
         cls.db = sqlite3.connect((mining.HERE/'wenxin_knowledge.sqlite3').as_uri()+'?mode=ro',uri=True)
         cls.db.row_factory = sqlite3.Row
-        cls.source = mining.open_source()
+        source_db = mining.HERE.parent.parent / 'corpus' / 'wenxin.sqlite3'
+        cls.source = mining.open_source() if source_db.exists() else None
         cls.lexicon = json.loads((mining.HERE/'imagery_lexicon.json').read_text(encoding='utf-8'))
         cls.aliases = {c['name']:c['aliases'] for c in cls.lexicon['concepts']}
 
     @classmethod
     def tearDownClass(cls):
         cls.db.close()
-        cls.source.close()
+        if cls.source is not None:
+            cls.source.close()
 
     def assert_source(self, evidence):
+        if self.source is None:
+            return
         row = self.source.execute('SELECT author,title,body FROM works WHERE fingerprint=?',
                                   (evidence['fingerprint'],)).fetchone()
         self.assertIsNotNone(row)

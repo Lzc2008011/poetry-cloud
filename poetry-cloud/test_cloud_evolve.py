@@ -115,6 +115,8 @@ class EvolveEndToEnd(unittest.TestCase):
         self.assertEqual(set(self.state["slot_drawers"]), {"1", "2", "3", "4"})
         self.assertIn("T1", self.state["drafts"])
 
+    @unittest.skipUnless((ROOT / "concordance" / "concordance.sqlite3").exists(),
+                         "Requires rebuilt concordance/concordance.sqlite3")
     def test_miner_to_pool_to_assembler(self):
         seed = {"form": "五绝", "scene": "秋夜独行", "emotion": "孤寂",
                 "cues": "秋,月,江,舟",
@@ -151,6 +153,8 @@ class EvolveEndToEnd(unittest.TestCase):
             blind_out=self.dir / "b.json", key_out=self.dir / "k.json")
         self.assertEqual(report["candidates_passed"], 1)
 
+    @unittest.skipUnless((ROOT / "concordance" / "concordance.sqlite3").exists(),
+                         "Requires rebuilt concordance/concordance.sqlite3")
     def test_real_corpus_full_chain_reaches_card(self):
         """真实语料：mine → pool → assemble → burst → finalize → render。"""
         seed = {"form": "五绝", "scene": "秋夜独行", "emotion": "孤寂",
@@ -348,13 +352,14 @@ class EvolveEndToEnd(unittest.TestCase):
 
     def test_cli_cloud_all_six_subcommands(self):
         work = self.dir
-        seed_path = write_json(work / "seed.json", {
-            "form": "五绝", "scene": "秋夜独行", "emotion": "孤寂",
-            "cues": "秋,月,江,舟"})
-        brief_path = work / "brief.json"
-        self.run_cli("mine", "--seed", str(seed_path), "--out", str(brief_path),
-                     "--lines-per-slot", "6")
-        self.assertIn("corpus_line_cloud", read_json(brief_path))
+        if (ROOT / "concordance" / "concordance.sqlite3").exists():
+            seed_path = write_json(work / "seed.json", {
+                "form": "五绝", "scene": "秋夜独行", "emotion": "孤寂",
+                "cues": "秋,月,江,舟"})
+            brief_path = work / "brief.json"
+            self.run_cli("mine", "--seed", str(seed_path), "--out", str(brief_path),
+                         "--lines-per-slot", "6")
+            self.assertIn("corpus_line_cloud", read_json(brief_path))
 
         pool_path = write_json(work / "pool.json", synthetic_pool())
         assembled_path = work / "assembled.json"
