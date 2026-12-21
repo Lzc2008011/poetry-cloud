@@ -1,0 +1,114 @@
+{
+  "condition": "B_gated_v2_lint",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+  "benchmark_id": "wenxin-holdout6b-r6-v1",
+  "created_at": "2026-12-01",
+  "workflow": "L3 route_gate v2 (Top-1 card or tool redirect) -> compose -> form/lint.py single-pass cleanup -> form/check.py deterministic prosody",
+  "drafts": [
+    {
+      "task_id": "H6B01",
+      "text": "午日斜当户，推扉影自移。\n剪声偏贴耳，巾雾暗蒸眉。\n扶镜修双鬓，开门纳晚吹。\n长街风转急，巷口上灯时。",
+      "gate_mode": "CARD_TRIGGERED",
+      "gate_card": "P13",
+      "gate_score": 9.02,
+      "register_guard_applied": true,
+      "register_guard": "只借中二联的动静、虚实推进来破板滞，切忌为求工对堆砌与本题无关的古典套景。本请求含现代写实/克制情境：只取该技法作结构支架，语言须贴合当下的具体经验，不得搬用豪放夸张的古典套语，也不得添加事实之外的壮景。",
+      "lint_clean": true,
+      "lint_notes": "form/lint.py: 无实词重字、无同联/跨联重字、无重韵、无合掌预警；颔联(剪声/巾雾、贴耳/蒸眉)与颈联(扶镜/开门、修鬓/纳吹)工对，颔联店内温热细响，颈联出门转场，尾联暮寒灯亮。",
+      "prosody": "五律·仄起首句不入韵，平水韵上平四支（移/眉/吹/时）"
+    },
+    {
+      "task_id": "H6B02",
+      "text": "独趁清明回故宅，荒苔没径认颓垣。\n梁间蛛网悬空屋，砖缝榴枝守废园。\n指腹轻摩残墨浅，高低几道尚留痕。\n迁期已报浑无绪，临去还扃一院门。",
+      "gate_mode": "NO_CARD_NEEDED",
+      "gate_card": null,
+      "gate_score": 5.02,
+      "register_guard_applied": false,
+      "lint_clean": true,
+      "lint_notes": "form/lint.py: 零实词重字、零同联重字、零重韵；门框刻痕以残墨、高低几道贯通今昔，尾联以掩门动作收束，情感克制。",
+      "prosody": "七律·仄起首句不入韵，平水韵上平十三元（垣/园/痕/门）"
+    },
+    {
+      "task_id": "H6B03",
+      "text": "梅雨初来天欲暮，伞影匆匆，满架潮香聚。\n四壁惟闻翻页语，渐收窗外潇潇住。\n掩卷推门风一路，积水初平，镜底涵橙处。\n隔巷饼炉灯已吐，一团暖晕遥相顾。",
+      "gate_mode": "NO_CARD_NEEDED",
+      "gate_card": null,
+      "gate_score": 4.92,
+      "register_guard_applied": false,
+      "lint_clean": true,
+      "lint_notes": "form/lint.py: 零实词重字、零重韵（叠字匆匆/潇潇为有意叠用）；过片掩卷推门完成屋内静候到雨歇入暮街的切换。",
+      "prosody": "蝶恋花/冯延巳体 60 字，词林正韵第四部仄韵（暮/聚/语/住/路/处/吐/顾）"
+    },
+    {
+      "task_id": "H6B04",
+      "text": "霜信江皋，寒潮暗拍空桩脚。\n船笛乍响辞城郭。旧桥残索，隔岸灯如星渐上。\n巨轮低吼穿寒幕。独立矶头数尽归舟，潮初落。\n忆年少，秋色薄。随父去，船离泊。\n渡轮烟一缕，父言犹昨。\n今日重来风满袖，新桥灯火连空廓。\n旧渡难寻剩有江流，风涛作。",
+      "gate_mode": "NO_CARD_NEEDED",
+      "gate_card": null,
+      "gate_score": 4.92,
+      "register_guard_applied": false,
+      "lint_clean": true,
+      "lint_notes": "form/lint.py: 零实词重字（长调阈值 3 亦未触发）、九韵脚零重韵；过片忆年少转入旧渡轮记忆，今日重来折回新桥货轮。",
+      "prosody": "满江红/柳永体 93 字，词林正韵第十六部入声（脚/郭/索/幕/落/薄/泊/昨/廓/作 中九韵位全异）"
+    },
+    {
+      "task_id": "H6B05",
+      "text": "野曠天低樹，依稀荻岸舟。\n夜寒江水黑，万弩落潮头。",
+      "gate_mode": "TOOL_REDIRECT",
+      "gate_card": null,
+      "redirect_tool": "poetry-cloud/cli.py cento",
+      "cento_params": {
+        "beam_width": 28,
+        "top_k": 8,
+        "cue_sets": ["寒,江,夜,舟,潮", "江,夜,泊,孤,舟"],
+        "lock": "1:野曠天低樹",
+        "exclude_title": "宿建德江"
+      },
+      "lint_clean": true,
+      "lint_notes": "20 字全部互异（零跨句重字）；四句均逐字取自本地唐宋语料库，非锁定句不取《宿建德江》。",
+      "prosody": "五绝·仄起首句不入韵，平水韵下平十一尤（舟/头）",
+      "sources": [
+        {
+          "slot": 1,
+          "line": "野曠天低樹",
+          "author": "孟浩然",
+          "title": "宿建德江",
+          "corpus": "全唐诗/poet.tang.7000.json",
+          "note": "题面锁定原句"
+        },
+        {
+          "slot": 2,
+          "line": "依稀荻岸舟",
+          "author": "薛季宣",
+          "title": "袁口舟行值雨",
+          "corpus": "全唐诗/poet.song.154000.json"
+        },
+        {
+          "slot": 3,
+          "line": "夜寒江水黑",
+          "author": "范成大",
+          "title": "湘江怨",
+          "corpus": "全唐诗/poet.song.137000.json"
+        },
+        {
+          "slot": 4,
+          "line": "万弩落潮头",
+          "author": "刘辰翁",
+          "title": "唐多令",
+          "corpus": "宋词/ci.song.17000.json"
+        }
+      ]
+    },
+    {
+      "task_id": "H6B06",
+      "text": "初冬深夜十一时，铁皮风里寒。\n站牌轻晃影孤单，二十分钟步盘桓。\n末班犹未见。欲舍空台徒步去，回城知几许。\n咬牙踏霜寻归路。忽见拐角明，两束昏黄破夜长。\n灯渐近身旁，车门滑处暖尘扬，落座向前厢，满城灯火入车窗。",
+      "gate_mode": "CARD_TRIGGERED",
+      "gate_card": "wx-tech-song-line-shapes",
+      "gate_score": 8.47,
+      "register_guard_applied": true,
+      "register_guard": "只借换韵与长短句切分情绪转折；若为克制写实或现代日常叙事，切忌套用李白式豪放虚张词（大荒/天穹/沧海/万古一类）。本请求含现代写实/克制情境：只取该技法作结构支架，语言须贴合当下的具体经验，不得搬用豪放夸张的古典套语，也不得添加事实之外的壮景。",
+      "lint_clean": true,
+      "lint_notes": "form/lint.py: 零实词重字；14 句长短相间，三段落韵（寒/桓→去/路→长/扬/窗）即寒候、欲弃、末班忽至三段心境；全篇无豪放套语。",
+      "prosody": "杂言歌行 14 句（3–11 字），换韵两次：上平十四寒→去声六御/七遇→下平七阳（末句三江通押）"
+    }
+  ]
+}

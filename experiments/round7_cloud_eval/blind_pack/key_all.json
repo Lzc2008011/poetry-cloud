@@ -1,0 +1,52 @@
+{
+  "benchmark_id": "wenxin-cloud6-r7-v1",
+  "seed": 202612017,
+  "arms": [
+    "B_gated",
+    "Cloud_v1"
+  ],
+  "keys": [
+    {
+      "match_id": "M01",
+      "task_id": "C701",
+      "pair": "B_gated_vs_Cloud_v1",
+      "alpha_arm": "Cloud_v1",
+      "beta_arm": "B_gated"
+    },
+    {
+      "match_id": "M02",
+      "task_id": "C702",
+      "pair": "B_gated_vs_Cloud_v1",
+      "alpha_arm": "B_gated",
+      "beta_arm": "Cloud_v1"
+    },
+    {
+      "match_id": "M03",
+      "task_id": "C703",
+      "pair": "B_gated_vs_Cloud_v1",
+      "alpha_arm": "B_gated",
+      "beta_arm": "Cloud_v1"
+    },
+    {
+      "match_id": "M04",
+      "task_id": "C704",
+      "pair": "B_gated_vs_Cloud_v1",
+      "alpha_arm": "B_gated",
+      "beta_arm": "Cloud_v1"
+    },
+    {
+      "match_id": "M05",
+      "task_id": "C705",
+      "pair": "B_gated_vs_Cloud_v1",
+      "alpha_arm": "Cloud_v1",
+      "beta_arm": "B_gated"
+    },
+    {
+      "match_id": "M06",
+      "task_id": "C706",
+      "pair": "B_gated_vs_Cloud_v1",
+      "alpha_arm": "Cloud_v1",
+      "beta_arm": "B_gated"
+    }
+  ]
+}

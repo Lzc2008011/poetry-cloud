@@ -1,0 +1,9 @@
+{
+  "pair_count": 6,
+  "blind_pairs_sha256": "bb2a766bbd75dbd243cc66da02e45364c05f0c84652b9d124e4fe7638636b693",
+  "key_sha256": "e7141c36dddfef6d32a9fd3cf0584b1e51709cd9d25dad59a20477abf14c6439",
+  "hard_pass_counts": {
+    "A2_frozen_r3_baseline": 6,
+    "C2_multi_turn_evolution": 6
+  }
+}

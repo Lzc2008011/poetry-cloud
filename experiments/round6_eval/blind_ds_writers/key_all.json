@@ -1,0 +1,137 @@
+{
+  "benchmark_id": "wenxin-holdout6b-r6-v1",
+  "seed": 2026120188,
+  "arms": [
+    "A_r3",
+    "B_v2_lint",
+    "C4_isolated"
+  ],
+  "keys": [
+    {
+      "match_id": "M01",
+      "task_id": "H6B01",
+      "pair": "A_r3_vs_B_v2_lint",
+      "alpha_arm": "B_v2_lint",
+      "beta_arm": "A_r3"
+    },
+    {
+      "match_id": "M02",
+      "task_id": "H6B02",
+      "pair": "A_r3_vs_B_v2_lint",
+      "alpha_arm": "A_r3",
+      "beta_arm": "B_v2_lint"
+    },
+    {
+      "match_id": "M03",
+      "task_id": "H6B03",
+      "pair": "A_r3_vs_B_v2_lint",
+      "alpha_arm": "B_v2_lint",
+      "beta_arm": "A_r3"
+    },
+    {
+      "match_id": "M04",
+      "task_id": "H6B04",
+      "pair": "A_r3_vs_B_v2_lint",
+      "alpha_arm": "A_r3",
+      "beta_arm": "B_v2_lint"
+    },
+    {
+      "match_id": "M05",
+      "task_id": "H6B05",
+      "pair": "A_r3_vs_B_v2_lint",
+      "alpha_arm": "A_r3",
+      "beta_arm": "B_v2_lint"
+    },
+    {
+      "match_id": "M06",
+      "task_id": "H6B06",
+      "pair": "A_r3_vs_B_v2_lint",
+      "alpha_arm": "B_v2_lint",
+      "beta_arm": "A_r3"
+    },
+    {
+      "match_id": "M07",
+      "task_id": "H6B01",
+      "pair": "A_r3_vs_C4_isolated",
+      "alpha_arm": "C4_isolated",
+      "beta_arm": "A_r3"
+    },
+    {
+      "match_id": "M08",
+      "task_id": "H6B02",
+      "pair": "A_r3_vs_C4_isolated",
+      "alpha_arm": "C4_isolated",
+      "beta_arm": "A_r3"
+    },
+    {
+      "match_id": "M09",
+      "task_id": "H6B03",
+      "pair": "A_r3_vs_C4_isolated",
+      "alpha_arm": "A_r3",
+      "beta_arm": "C4_isolated"
+    },
+    {
+      "match_id": "M10",
+      "task_id": "H6B04",
+      "pair": "A_r3_vs_C4_isolated",
+      "alpha_arm": "C4_isolated",
+      "beta_arm": "A_r3"
+    },
+    {
+      "match_id": "M11",
+      "task_id": "H6B05",
+      "pair": "A_r3_vs_C4_isolated",
+      "alpha_arm": "A_r3",
+      "beta_arm": "C4_isolated"
+    },
+    {
+      "match_id": "M12",
+      "task_id": "H6B06",
+      "pair": "A_r3_vs_C4_isolated",
+      "alpha_arm": "A_r3",
+      "beta_arm": "C4_isolated"
+    },
+    {
+      "match_id": "M13",
+      "task_id": "H6B01",
+      "pair": "B_v2_lint_vs_C4_isolated",
+      "alpha_arm": "B_v2_lint",
+      "beta_arm": "C4_isolated"
+    },
+    {
+      "match_id": "M14",
+      "task_id": "H6B02",
+      "pair": "B_v2_lint_vs_C4_isolated",
+      "alpha_arm": "B_v2_lint",
+      "beta_arm": "C4_isolated"
+    },
+    {
+      "match_id": "M15",
+      "task_id": "H6B03",
+      "pair": "B_v2_lint_vs_C4_isolated",
+      "alpha_arm": "C4_isolated",
+      "beta_arm": "B_v2_lint"
+    },
+    {
+      "match_id": "M16",
+      "task_id": "H6B04",
+      "pair": "B_v2_lint_vs_C4_isolated",
+      "alpha_arm": "B_v2_lint",
+      "beta_arm": "C4_isolated"
+    },
+    {
+      "match_id": "M17",
+      "task_id": "H6B05",
+      "pair": "B_v2_lint_vs_C4_isolated",
+      "alpha_arm": "B_v2_lint",
+      "beta_arm": "C4_isolated"
+    },
+    {
+      "match_id": "M18",
+      "task_id": "H6B06",
+      "pair": "B_v2_lint_vs_C4_isolated",
+      "alpha_arm": "B_v2_lint",
+      "beta_arm": "C4_isolated"
+    }
+  ]
+}

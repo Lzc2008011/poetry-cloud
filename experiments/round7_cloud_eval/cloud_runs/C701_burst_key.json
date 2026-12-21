@@ -1,0 +1,1513 @@
+{
+  "schema": "wenxin-tournament-key/v1",
+  "task_id": "cloud-burst-8b5f1a2b74e4fdb2",
+  "form": "五绝",
+  "rhyme_book": "平水韵",
+  "seed": "6b9b2daf2b0601c03a39ac3603970b15cfe09c6ce81566e9d62edc9b2beb0aa7",
+  "seed_source": "sha256(task_id)",
+  "forbidden_chars": [
+    "孤",
+    "泪",
+    "苦"
+  ],
+  "forbidden_terms": [],
+  "candidates": [
+    {
+      "id": "D0_original",
+      "role": "D0_original",
+      "text": "夜深书案冷\n寒气隔窗生\n停笔听风过\n灯前万籁清",
+      "parent_id": null,
+      "note": "原始全篇精英锚点（局部引爆前）",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 2
+      }
+    },
+    {
+      "id": "R1_slot_3",
+      "role": "R1_替换第3句",
+      "text": "夜深书案冷\n寒气隔窗生\n启牖纳星斗\n灯前万籁清",
+      "parent_id": "D0_original",
+      "note": "provenance=DERIVED_ORIGINAL；句位 3",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    },
+    {
+      "id": "R2_slot_3",
+      "role": "R2_替换第3句",
+      "text": "夜深书案冷\n寒气隔窗生\n开户纳新月\n灯前万籁清",
+      "parent_id": "D0_original",
+      "note": "provenance=DERIVED_ORIGINAL；句位 3",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    },
+    {
+      "id": "R3_slot_3",
+      "role": "R3_替换第3句",
+      "text": "夜深书案冷\n寒气隔窗生\n掩卷听风起\n灯前万籁清",
+      "parent_id": "D0_original",
+      "note": "provenance=DERIVED_ORIGINAL；句位 3",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 2
+      }
+    },
+    {
+      "id": "R4_slot_3",
+      "role": "R4_替换第3句",
+      "text": "夜深书案冷\n寒气隔窗生\n合卷听风起\n灯前万籁清",
+      "parent_id": "D0_original",
+      "note": "provenance=DERIVED_ORIGINAL；句位 3",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 2
+      }
+    },
+    {
+      "id": "R5_slot_3",
+      "role": "R5_替换第3句",
+      "text": "夜深书案冷\n寒气隔窗生\n释卷听风起\n灯前万籁清",
+      "parent_id": "D0_original",
+      "note": "provenance=DERIVED_ORIGINAL；句位 3",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 2
+      }
+    },
+    {
+      "id": "R6_slot_3",
+      "role": "R6_替换第3句",
+      "text": "夜深书案冷\n寒气隔窗生\n起视树梢月\n灯前万籁清",
+      "parent_id": "D0_original",
+      "note": "provenance=DERIVED_ORIGINAL；句位 3",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    },
+    {
+      "id": "R7_slot_3",
+      "role": "R7_替换第3句",
+      "text": "夜深书案冷\n寒气隔窗生\n起看月中树\n灯前万籁清",
+      "parent_id": "D0_original",
+      "note": "provenance=DERIVED_ORIGINAL；句位 3",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 3
+      }
+    },
+    {
+      "id": "R8_slot_3",
+      "role": "R8_替换第3句",
+      "text": "夜深书案冷\n寒气隔窗生\n闲立数星斗\n灯前万籁清",
+      "parent_id": "D0_original",
+      "note": "provenance=DERIVED_ORIGINAL；句位 3",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    }
+  ],
+  "rejected": [],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "D0_original",
+      "beta_id": "R1_slot_3"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "R2_slot_3",
+      "beta_id": "D0_original"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "D0_original",
+      "beta_id": "R3_slot_3"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "D0_original",
+      "beta_id": "R4_slot_3"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "D0_original",
+      "beta_id": "R5_slot_3"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "R6_slot_3",
+      "beta_id": "D0_original"
+    },
+    {
+      "matchup_id": "M007",
+      "alpha_id": "D0_original",
+      "beta_id": "R7_slot_3"
+    },
+    {
+      "matchup_id": "M008",
+      "alpha_id": "R8_slot_3",
+      "beta_id": "D0_original"
+    },
+    {
+      "matchup_id": "M009",
+      "alpha_id": "R2_slot_3",
+      "beta_id": "R1_slot_3"
+    },
+    {
+      "matchup_id": "M010",
+      "alpha_id": "R1_slot_3",
+      "beta_id": "R3_slot_3"
+    },
+    {
+      "matchup_id": "M011",
+      "alpha_id": "R1_slot_3",
+      "beta_id": "R4_slot_3"
+    },
+    {
+      "matchup_id": "M012",
+      "alpha_id": "R1_slot_3",
+      "beta_id": "R5_slot_3"
+    },
+    {
+      "matchup_id": "M013",
+      "alpha_id": "R1_slot_3",
+      "beta_id": "R6_slot_3"
+    },
+    {
+      "matchup_id": "M014",
+      "alpha_id": "R1_slot_3",
+      "beta_id": "R7_slot_3"
+    },
+    {
+      "matchup_id": "M015",
+      "alpha_id": "R1_slot_3",
+      "beta_id": "R8_slot_3"
+    },
+    {
+      "matchup_id": "M016",
+      "alpha_id": "R3_slot_3",
+      "beta_id": "R2_slot_3"
+    },
+    {
+      "matchup_id": "M017",
+      "alpha_id": "R4_slot_3",
+      "beta_id": "R2_slot_3"
+    },
+    {
+      "matchup_id": "M018",
+      "alpha_id": "R5_slot_3",
+      "beta_id": "R2_slot_3"
+    },
+    {
+      "matchup_id": "M019",
+      "alpha_id": "R6_slot_3",
+      "beta_id": "R2_slot_3"
+    },
+    {
+      "matchup_id": "M020",
+      "alpha_id": "R7_slot_3",
+      "beta_id": "R2_slot_3"
+    },
+    {
+      "matchup_id": "M021",
+      "alpha_id": "R8_slot_3",
+      "beta_id": "R2_slot_3"
+    },
+    {
+      "matchup_id": "M022",
+      "alpha_id": "R3_slot_3",
+      "beta_id": "R4_slot_3"
+    },
+    {
+      "matchup_id": "M023",
+      "alpha_id": "R3_slot_3",
+      "beta_id": "R5_slot_3"
+    },
+    {
+      "matchup_id": "M024",
+      "alpha_id": "R6_slot_3",
+      "beta_id": "R3_slot_3"
+    },
+    {
+      "matchup_id": "M025",
+      "alpha_id": "R7_slot_3",
+      "beta_id": "R3_slot_3"
+    },
+    {
+      "matchup_id": "M026",
+      "alpha_id": "R3_slot_3",
+      "beta_id": "R8_slot_3"
+    },
+    {
+      "matchup_id": "M027",
+      "alpha_id": "R5_slot_3",
+      "beta_id": "R4_slot_3"
+    },
+    {
+      "matchup_id": "M028",
+      "alpha_id": "R4_slot_3",
+      "beta_id": "R6_slot_3"
+    },
+    {
+      "matchup_id": "M029",
+      "alpha_id": "R4_slot_3",
+      "beta_id": "R7_slot_3"
+    },
+    {
+      "matchup_id": "M030",
+      "alpha_id": "R8_slot_3",
+      "beta_id": "R4_slot_3"
+    },
+    {
+      "matchup_id": "M031",
+      "alpha_id": "R6_slot_3",
+      "beta_id": "R5_slot_3"
+    },
+    {
+      "matchup_id": "M032",
+      "alpha_id": "R5_slot_3",
+      "beta_id": "R7_slot_3"
+    },
+    {
+      "matchup_id": "M033",
+      "alpha_id": "R8_slot_3",
+      "beta_id": "R5_slot_3"
+    },
+    {
+      "matchup_id": "M034",
+      "alpha_id": "R7_slot_3",
+      "beta_id": "R6_slot_3"
+    },
+    {
+      "matchup_id": "M035",
+      "alpha_id": "R6_slot_3",
+      "beta_id": "R8_slot_3"
+    },
+    {
+      "matchup_id": "M036",
+      "alpha_id": "R8_slot_3",
+      "beta_id": "R7_slot_3"
+    }
+  ],
+  "burst": {
+    "schema": "wenxin-cloud-burst-key/v1",
+    "task_id": "cloud-burst-8b5f1a2b74e4fdb2",
+    "base_draft_id": "D0_original",
+    "base_text": "夜深书案冷\n寒气隔窗生\n停笔听风过\n灯前万籁清",
+    "base_lines": [
+      {
+        "slot": 1,
+        "text": "夜深书案冷",
+        "id": "SEED-1",
+        "candidate_id": "SEED-1",
+        "provenance": "USER_SEED",
+        "axis": "用户锁定",
+        "source_ref": "user_seed_lines",
+        "note": "lock_mode=exact",
+        "locked": true
+      },
+      {
+        "slot": 2,
+        "text": "寒气隔窗生",
+        "id": "S2-6",
+        "candidate_id": "S2-6",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false
+      },
+      {
+        "slot": 3,
+        "text": "停笔听风过",
+        "id": "S3-9",
+        "candidate_id": "S3-9",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "",
+        "locked": false
+      },
+      {
+        "slot": 4,
+        "text": "灯前万籁清",
+        "id": "S4-9",
+        "candidate_id": "S4-9",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "",
+        "locked": false
+      }
+    ],
+    "base_audit": {
+      "passed": true,
+      "prosody": {
+        "ok": true,
+        "status": "待人工辨读",
+        "variant": "平起首句不入韵",
+        "errors": 0,
+        "review": 2
+      },
+      "lint": {
+        "advisory_count": 0,
+        "high_content_repeats": 0,
+        "same_couplet_repeats": 0,
+        "rhyme_repeats": 0,
+        "high_total": 0,
+        "lexical_diversity": 1.0,
+        "repeat_threshold": 2
+      },
+      "forbidden": {
+        "ok": true,
+        "chars": [],
+        "terms": []
+      },
+      "reasons": []
+    },
+    "target_slots": [
+      3
+    ],
+    "locked_slots": [
+      1
+    ],
+    "held_slots": [
+      1,
+      2,
+      4
+    ],
+    "replacements": {
+      "R1_slot_3": {
+        "id": "R1_slot_3",
+        "slots": [
+          3
+        ],
+        "texts": [
+          "启牖纳星斗"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "推窗纳星的开启动作",
+        "text": "夜深书案冷\n寒气隔窗生\n启牖纳星斗\n灯前万籁清"
+      },
+      "R2_slot_3": {
+        "id": "R2_slot_3",
+        "slots": [
+          3
+        ],
+        "texts": [
+          "开户纳新月"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "开户受月的近景",
+        "text": "夜深书案冷\n寒气隔窗生\n开户纳新月\n灯前万籁清"
+      },
+      "R3_slot_3": {
+        "id": "R3_slot_3",
+        "slots": [
+          3
+        ],
+        "texts": [
+          "掩卷听风起"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "由案头转向听觉",
+        "text": "夜深书案冷\n寒气隔窗生\n掩卷听风起\n灯前万籁清"
+      },
+      "R4_slot_3": {
+        "id": "R4_slot_3",
+        "slots": [
+          3
+        ],
+        "texts": [
+          "合卷听风起"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "合卷听风的静场",
+        "text": "夜深书案冷\n寒气隔窗生\n合卷听风起\n灯前万籁清"
+      },
+      "R5_slot_3": {
+        "id": "R5_slot_3",
+        "slots": [
+          3
+        ],
+        "texts": [
+          "释卷听风起"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "释卷听风的松弛",
+        "text": "夜深书案冷\n寒气隔窗生\n释卷听风起\n灯前万籁清"
+      },
+      "R6_slot_3": {
+        "id": "R6_slot_3",
+        "slots": [
+          3
+        ],
+        "texts": [
+          "起视树梢月"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "起身望月的抬升",
+        "text": "夜深书案冷\n寒气隔窗生\n起视树梢月\n灯前万籁清"
+      },
+      "R7_slot_3": {
+        "id": "R7_slot_3",
+        "slots": [
+          3
+        ],
+        "texts": [
+          "起看月中树"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "月中树影的反转",
+        "text": "夜深书案冷\n寒气隔窗生\n起看月中树\n灯前万籁清"
+      },
+      "R8_slot_3": {
+        "id": "R8_slot_3",
+        "slots": [
+          3
+        ],
+        "texts": [
+          "闲立数星斗"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "闲立数星的静定",
+        "text": "夜深书案冷\n寒气隔窗生\n闲立数星斗\n灯前万籁清"
+      }
+    },
+    "rejected": [],
+    "source_state": {
+      "schema": "wenxin-cloud-state/v1",
+      "task_id": "C701",
+      "form": "五绝",
+      "resolved_form": "五绝",
+      "variant": "平起首句不入韵",
+      "rhyme_book": "平水韵",
+      "rhyme_group": null,
+      "forbidden_chars": [
+        "孤",
+        "泪",
+        "苦"
+      ],
+      "forbidden_terms": [],
+      "cues": [
+        "冬",
+        "夜",
+        "灯",
+        "窗",
+        "寒",
+        "树",
+        "风",
+        "书"
+      ],
+      "slot_count": 4,
+      "selected": "T1",
+      "drafts": {
+        "T1": {
+          "id": "T1",
+          "role": "初始路线 T1",
+          "origin": "assembler",
+          "parent_id": null,
+          "text": "夜深书案冷\n寒气隔窗生\n停笔听风过\n灯前万籁清",
+          "lines": [
+            {
+              "slot": 1,
+              "text": "夜深书案冷",
+              "id": "SEED-1",
+              "candidate_id": "SEED-1",
+              "provenance": "USER_SEED",
+              "axis": "用户锁定",
+              "source_ref": "user_seed_lines",
+              "note": "lock_mode=exact",
+              "locked": true
+            },
+            {
+              "slot": 2,
+              "text": "寒气隔窗生",
+              "id": "S2-6",
+              "candidate_id": "S2-6",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "写实白描",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            },
+            {
+              "slot": 3,
+              "text": "停笔听风过",
+              "id": "S3-9",
+              "candidate_id": "S3-9",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "视角反转",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            },
+            {
+              "slot": 4,
+              "text": "灯前万籁清",
+              "id": "S4-9",
+              "candidate_id": "S4-9",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "视角反转",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            }
+          ],
+          "variant": "平起首句不入韵",
+          "status": "待人工辨读",
+          "review_count": 2,
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "features": {
+            "lint_advisory_count": 0,
+            "lexical_diversity": 1.0,
+            "theme_coherence": 0.425,
+            "axis_signature": [
+              "用户锁定",
+              "写实白描",
+              "视角反转",
+              "视角反转"
+            ],
+            "provenance_mix": {
+              "USER_SEED": 1,
+              "VERBATIM_CORPUS": 0,
+              "ADAPTED_SYNTAX": 0,
+              "DERIVED_ORIGINAL": 3
+            },
+            "cue_coverage": 0.1875
+          },
+          "audit": null
+        },
+        "T2": {
+          "id": "T2",
+          "role": "初始路线 T2",
+          "origin": "assembler",
+          "parent_id": null,
+          "text": "夜深书案冷\n灯晕隔窗明\n起视树梢月\n临风得句清",
+          "lines": [
+            {
+              "slot": 1,
+              "text": "夜深书案冷",
+              "id": "SEED-1",
+              "candidate_id": "SEED-1",
+              "provenance": "USER_SEED",
+              "axis": "用户锁定",
+              "source_ref": "user_seed_lines",
+              "note": "lock_mode=exact",
+              "locked": true
+            },
+            {
+              "slot": 2,
+              "text": "灯晕隔窗明",
+              "id": "S2-1",
+              "candidate_id": "S2-1",
+              "provenance": "ADAPTED_SYNTAX",
+              "axis": "意象通感",
+              "source_ref": "谢薖《悼亡三首 其一》「燈寒對夜窗」句法骨架",
+              "note": "化用灯窗相映的骨架",
+              "locked": false
+            },
+            {
+              "slot": 3,
+              "text": "起视树梢月",
+              "id": "S3-11",
+              "candidate_id": "S3-11",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "视角反转",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            },
+            {
+              "slot": 4,
+              "text": "临风得句清",
+              "id": "S4-12",
+              "candidate_id": "S4-12",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "写实白描",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            }
+          ],
+          "variant": "平起首句不入韵",
+          "status": "待人工辨读",
+          "review_count": 3,
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "features": {
+            "lint_advisory_count": 0,
+            "lexical_diversity": 1.0,
+            "theme_coherence": 0.470833,
+            "axis_signature": [
+              "用户锁定",
+              "意象通感",
+              "视角反转",
+              "写实白描"
+            ],
+            "provenance_mix": {
+              "USER_SEED": 1,
+              "VERBATIM_CORPUS": 0,
+              "ADAPTED_SYNTAX": 1,
+              "DERIVED_ORIGINAL": 2
+            },
+            "cue_coverage": 0.1875
+          },
+          "audit": null
+        },
+        "T3": {
+          "id": "T3",
+          "role": "初始路线 T3",
+          "origin": "assembler",
+          "parent_id": null,
+          "text": "夜深书案冷\n树影压窗横\n推牖受寒月\n灯前万籁清",
+          "lines": [
+            {
+              "slot": 1,
+              "text": "夜深书案冷",
+              "id": "SEED-1",
+              "candidate_id": "SEED-1",
+              "provenance": "USER_SEED",
+              "axis": "用户锁定",
+              "source_ref": "user_seed_lines",
+              "note": "lock_mode=exact",
+              "locked": true
+            },
+            {
+              "slot": 2,
+              "text": "树影压窗横",
+              "id": "S2-2",
+              "candidate_id": "S2-2",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "意象通感",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            },
+            {
+              "slot": 3,
+              "text": "推牖受寒月",
+              "id": "S3-4",
+              "candidate_id": "S3-4",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "意象通感",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            },
+            {
+              "slot": 4,
+              "text": "灯前万籁清",
+              "id": "S4-9",
+              "candidate_id": "S4-9",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "视角反转",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            }
+          ],
+          "variant": "平起首句不入韵",
+          "status": "待人工辨读",
+          "review_count": 2,
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "features": {
+            "lint_advisory_count": 0,
+            "lexical_diversity": 1.0,
+            "theme_coherence": 0.654167,
+            "axis_signature": [
+              "用户锁定",
+              "意象通感",
+              "意象通感",
+              "视角反转"
+            ],
+            "provenance_mix": {
+              "USER_SEED": 1,
+              "VERBATIM_CORPUS": 0,
+              "ADAPTED_SYNTAX": 0,
+              "DERIVED_ORIGINAL": 3
+            },
+            "cue_coverage": 0.1875
+          },
+          "audit": null
+        }
+      },
+      "trajectories": [
+        {
+          "text": "夜深书案冷\n寒气隔窗生\n停笔听风过\n灯前万籁清",
+          "lines": [
+            {
+              "slot": 1,
+              "text": "夜深书案冷",
+              "id": "SEED-1",
+              "candidate_id": "SEED-1",
+              "provenance": "USER_SEED",
+              "axis": "用户锁定",
+              "source_ref": "user_seed_lines",
+              "note": "lock_mode=exact",
+              "locked": true
+            },
+            {
+              "slot": 2,
+              "text": "寒气隔窗生",
+              "id": "S2-6",
+              "candidate_id": "S2-6",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "写实白描",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            },
+            {
+              "slot": 3,
+              "text": "停笔听风过",
+              "id": "S3-9",
+              "candidate_id": "S3-9",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "视角反转",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            },
+            {
+              "slot": 4,
+              "text": "灯前万籁清",
+              "id": "S4-9",
+              "candidate_id": "S4-9",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "视角反转",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            }
+          ],
+          "variant": "平起首句不入韵",
+          "status": "待人工辨读",
+          "review_count": 2,
+          "features": {
+            "lint_advisory_count": 0,
+            "lexical_diversity": 1.0,
+            "theme_coherence": 0.425,
+            "axis_signature": [
+              "用户锁定",
+              "写实白描",
+              "视角反转",
+              "视角反转"
+            ],
+            "provenance_mix": {
+              "USER_SEED": 1,
+              "VERBATIM_CORPUS": 0,
+              "ADAPTED_SYNTAX": 0,
+              "DERIVED_ORIGINAL": 3
+            },
+            "cue_coverage": 0.1875
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "rhyme_groups": [
+            {
+              "lines": [
+                2,
+                4
+              ],
+              "shared": [
+                "八庚"
+              ]
+            }
+          ],
+          "pair_units": [],
+          "locked_slots": [
+            1
+          ],
+          "open_slots": [
+            2,
+            3,
+            4
+          ],
+          "id": "T1",
+          "line_texts": [
+            "夜深书案冷",
+            "寒气隔窗生",
+            "停笔听风过",
+            "灯前万籁清"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 0,
+            "ADAPTED_SYNTAX": 0,
+            "DERIVED_ORIGINAL": 3
+          },
+          "axis_signature": [
+            "用户锁定",
+            "写实白描",
+            "视角反转",
+            "视角反转"
+          ]
+        },
+        {
+          "text": "夜深书案冷\n灯晕隔窗明\n起视树梢月\n临风得句清",
+          "lines": [
+            {
+              "slot": 1,
+              "text": "夜深书案冷",
+              "id": "SEED-1",
+              "candidate_id": "SEED-1",
+              "provenance": "USER_SEED",
+              "axis": "用户锁定",
+              "source_ref": "user_seed_lines",
+              "note": "lock_mode=exact",
+              "locked": true
+            },
+            {
+              "slot": 2,
+              "text": "灯晕隔窗明",
+              "id": "S2-1",
+              "candidate_id": "S2-1",
+              "provenance": "ADAPTED_SYNTAX",
+              "axis": "意象通感",
+              "source_ref": "谢薖《悼亡三首 其一》「燈寒對夜窗」句法骨架",
+              "note": "化用灯窗相映的骨架",
+              "locked": false
+            },
+            {
+              "slot": 3,
+              "text": "起视树梢月",
+              "id": "S3-11",
+              "candidate_id": "S3-11",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "视角反转",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            },
+            {
+              "slot": 4,
+              "text": "临风得句清",
+              "id": "S4-12",
+              "candidate_id": "S4-12",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "写实白描",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            }
+          ],
+          "variant": "平起首句不入韵",
+          "status": "待人工辨读",
+          "review_count": 3,
+          "features": {
+            "lint_advisory_count": 0,
+            "lexical_diversity": 1.0,
+            "theme_coherence": 0.470833,
+            "axis_signature": [
+              "用户锁定",
+              "意象通感",
+              "视角反转",
+              "写实白描"
+            ],
+            "provenance_mix": {
+              "USER_SEED": 1,
+              "VERBATIM_CORPUS": 0,
+              "ADAPTED_SYNTAX": 1,
+              "DERIVED_ORIGINAL": 2
+            },
+            "cue_coverage": 0.1875
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "rhyme_groups": [
+            {
+              "lines": [
+                2,
+                4
+              ],
+              "shared": [
+                "八庚"
+              ]
+            }
+          ],
+          "pair_units": [],
+          "locked_slots": [
+            1
+          ],
+          "open_slots": [
+            2,
+            3,
+            4
+          ],
+          "id": "T2",
+          "line_texts": [
+            "夜深书案冷",
+            "灯晕隔窗明",
+            "起视树梢月",
+            "临风得句清"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 0,
+            "ADAPTED_SYNTAX": 1,
+            "DERIVED_ORIGINAL": 2
+          },
+          "axis_signature": [
+            "用户锁定",
+            "意象通感",
+            "视角反转",
+            "写实白描"
+          ]
+        },
+        {
+          "text": "夜深书案冷\n树影压窗横\n推牖受寒月\n灯前万籁清",
+          "lines": [
+            {
+              "slot": 1,
+              "text": "夜深书案冷",
+              "id": "SEED-1",
+              "candidate_id": "SEED-1",
+              "provenance": "USER_SEED",
+              "axis": "用户锁定",
+              "source_ref": "user_seed_lines",
+              "note": "lock_mode=exact",
+              "locked": true
+            },
+            {
+              "slot": 2,
+              "text": "树影压窗横",
+              "id": "S2-2",
+              "candidate_id": "S2-2",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "意象通感",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            },
+            {
+              "slot": 3,
+              "text": "推牖受寒月",
+              "id": "S3-4",
+              "candidate_id": "S3-4",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "意象通感",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            },
+            {
+              "slot": 4,
+              "text": "灯前万籁清",
+              "id": "S4-9",
+              "candidate_id": "S4-9",
+              "provenance": "DERIVED_ORIGINAL",
+              "axis": "视角反转",
+              "source_ref": "",
+              "note": "",
+              "locked": false
+            }
+          ],
+          "variant": "平起首句不入韵",
+          "status": "待人工辨读",
+          "review_count": 2,
+          "features": {
+            "lint_advisory_count": 0,
+            "lexical_diversity": 1.0,
+            "theme_coherence": 0.654167,
+            "axis_signature": [
+              "用户锁定",
+              "意象通感",
+              "意象通感",
+              "视角反转"
+            ],
+            "provenance_mix": {
+              "USER_SEED": 1,
+              "VERBATIM_CORPUS": 0,
+              "ADAPTED_SYNTAX": 0,
+              "DERIVED_ORIGINAL": 3
+            },
+            "cue_coverage": 0.1875
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "rhyme_groups": [
+            {
+              "lines": [
+                2,
+                4
+              ],
+              "shared": [
+                "八庚"
+              ]
+            }
+          ],
+          "pair_units": [],
+          "locked_slots": [
+            1
+          ],
+          "open_slots": [
+            2,
+            3,
+            4
+          ],
+          "id": "T3",
+          "line_texts": [
+            "夜深书案冷",
+            "树影压窗横",
+            "推牖受寒月",
+            "灯前万籁清"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 0,
+            "ADAPTED_SYNTAX": 0,
+            "DERIVED_ORIGINAL": 3
+          },
+          "axis_signature": [
+            "用户锁定",
+            "意象通感",
+            "意象通感",
+            "视角反转"
+          ]
+        }
+      ],
+      "slot_drawers": {
+        "1": [
+          {
+            "id": "SEED-1",
+            "candidate_id": "SEED-1",
+            "text": "夜深书案冷",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true,
+            "poems": 44,
+            "selected_in": [
+              "T1",
+              "T2",
+              "T3"
+            ],
+            "count": 44
+          }
+        ],
+        "2": [
+          {
+            "id": "S2-1",
+            "candidate_id": "S2-1",
+            "text": "灯晕隔窗明",
+            "provenance": "ADAPTED_SYNTAX",
+            "axis": "意象通感",
+            "source_ref": "谢薖《悼亡三首 其一》「燈寒對夜窗」句法骨架",
+            "note": "化用灯窗相映的骨架",
+            "locked": false,
+            "poems": 10,
+            "selected_in": [
+              "T2"
+            ],
+            "count": 10
+          },
+          {
+            "id": "S2-2",
+            "candidate_id": "S2-2",
+            "text": "树影压窗横",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "意象通感",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 10,
+            "selected_in": [
+              "T3"
+            ],
+            "count": 10
+          },
+          {
+            "id": "S2-6",
+            "candidate_id": "S2-6",
+            "text": "寒气隔窗生",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 9,
+            "selected_in": [
+              "T1"
+            ],
+            "count": 9
+          },
+          {
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "text": "灯暖一窗明",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 8,
+            "selected_in": [],
+            "count": 8
+          },
+          {
+            "id": "S2-12",
+            "candidate_id": "S2-12",
+            "text": "風樹有烏鳴",
+            "provenance": "VERBATIM_CORPUS",
+            "axis": "意象通感",
+            "source_ref": "李處權《孝感堂》",
+            "note": "逐字原引",
+            "locked": false,
+            "poems": 3,
+            "selected_in": [],
+            "count": 3
+          }
+        ],
+        "3": [
+          {
+            "id": "S3-4",
+            "candidate_id": "S3-4",
+            "text": "推牖受寒月",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "意象通感",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 19,
+            "selected_in": [
+              "T3"
+            ],
+            "count": 19
+          },
+          {
+            "id": "S3-11",
+            "candidate_id": "S3-11",
+            "text": "起视树梢月",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 16,
+            "selected_in": [
+              "T2"
+            ],
+            "count": 16
+          },
+          {
+            "id": "S3-6",
+            "candidate_id": "S3-6",
+            "text": "掩卷听风起",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 2,
+            "selected_in": [],
+            "count": 2
+          },
+          {
+            "id": "S3-7",
+            "candidate_id": "S3-7",
+            "text": "合卷听风起",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 2,
+            "selected_in": [],
+            "count": 2
+          },
+          {
+            "id": "S3-8",
+            "candidate_id": "S3-8",
+            "text": "释卷听风起",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 2,
+            "selected_in": [],
+            "count": 2
+          }
+        ],
+        "4": [
+          {
+            "id": "S4-9",
+            "candidate_id": "S4-9",
+            "text": "灯前万籁清",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 16,
+            "selected_in": [
+              "T1",
+              "T3"
+            ],
+            "count": 16
+          },
+          {
+            "id": "S4-11",
+            "candidate_id": "S4-11",
+            "text": "临风百虑清",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 6,
+            "selected_in": [],
+            "count": 6
+          },
+          {
+            "id": "S4-12",
+            "candidate_id": "S4-12",
+            "text": "临风得句清",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 6,
+            "selected_in": [
+              "T2"
+            ],
+            "count": 6
+          },
+          {
+            "id": "S4-8",
+            "candidate_id": "S4-8",
+            "text": "满襟风露清",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 6,
+            "selected_in": [],
+            "count": 6
+          },
+          {
+            "id": "S4-1",
+            "candidate_id": "S4-1",
+            "text": "风生两袖清",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "意象通感",
+            "source_ref": "",
+            "note": "",
+            "locked": false,
+            "poems": 5,
+            "selected_in": [],
+            "count": 5
+          }
+        ]
+      },
+      "filter_stats": {
+        "candidates_line": 36,
+        "candidates_pair": 0,
+        "forbidden_rejected": 0,
+        "width_rejected": 0,
+        "prosody_line_rejected": 0,
+        "season_time_pruned": 0,
+        "theme_domain_pruned": 0,
+        "variant_rhyme_pruned": 28,
+        "beam_pruned": 756,
+        "final_prosody_rejected": 0,
+        "lint_strict_rejected": 20
+      },
+      "theoretical_combinations": 1728,
+      "available_combinations": 1728,
+      "evaluated_combinations": 64,
+      "hard_passed_count": 44,
+      "feasible": true,
+      "lint_relaxed": false,
+      "diversity": {
+        "open_slots": [
+          2,
+          3,
+          4
+        ],
+        "pairwise": [
+          {
+            "pair": "T1-T2",
+            "different_open_slots": 3,
+            "open_slots": 3,
+            "ratio": 1.0
+          },
+          {
+            "pair": "T1-T3",
+            "different_open_slots": 2,
+            "open_slots": 3,
+            "ratio": 0.6667
+          },
+          {
+            "pair": "T2-T3",
+            "different_open_slots": 3,
+            "open_slots": 3,
+            "ratio": 1.0
+          }
+        ],
+        "min_open_slot_difference": 0.6667,
+        "threshold": 0.5,
+        "diversity_satisfied": true,
+        "relaxed": false,
+        "axes_covered": [
+          "写实白描",
+          "意象通感",
+          "用户锁定",
+          "视角反转"
+        ]
+      },
+      "warnings": [],
+      "evolution": []
+    },
+    "variant": "平起首句不入韵"
+  }
+}

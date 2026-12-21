@@ -1,0 +1,31 @@
+{
+  "reviewer": "antigravity-gemini",
+  "benchmark_id": "wenxin-holdout8-r5-v1",
+  "blind_verified": true,
+  "judgements": [
+    {"match_id": "M01", "winner": "Alpha", "reason": "Alpha「欲落还留照，遥灯入潦圆」将将落水珠的微动势与远处积水灯影融为同一光学镜头，转折更紧；Beta末二句偏并列。"},
+    {"match_id": "M02", "winner": "Beta", "reason": "Beta「窗光如镜纳眠人……几点渔灯落满身」精准写出窗内倒影与窗外江火叠加的诗意瞬间，无重复字；Alpha重「窗」「江」且「梦未成」与「睡颜」略抵牾。"},
+    {"match_id": "M03", "winner": "Beta", "reason": "Beta「秤尾低还举，盘心定复量」写活铁秤微晃，中二联工对自然，从喧市到霜桥再到家门暖气推进饱满；Alpha「老叟呵云白，铁盘称笋青」略硬。"},
+    {"match_id": "M04", "winner": "Beta", "reason": "Beta「指腹扪来凹处合，摩挲一晌旧时轻」触觉相认动人，「槽底粉灰犹有味」「手栽银杏过楼顶」皆贴合真实情境；Alpha「粉笔烟」「颓砖」略失真。"},
+    {"match_id": "M05", "winner": "Beta", "reason": "Beta「困眠还复醒，坐觉夜更残」「微光移上眉间」「望瓶初见底，掖被护轻寒」情感克制深挚、细节鲜活；Alpha重字较多且结句略平。"},
+    {"match_id": "M06", "winner": "Beta", "reason": "Beta「桥柱排成雁阵，梁影划开春浪……惊起垄头鹭，飞入白云乡」与下片「纸鸢直上……山脚白梭忙」古今熔铸自然、过片时空感强；Alpha重「铁轨」且略似直译题面。"},
+    {"match_id": "M07", "winner": "Alpha", "reason": "Alpha「疏鐘隔水鳴／泉聲咽危石／獨向野橋行」由远钟、近泉到独行野桥，夜行听觉与画面浑然一体；Beta「翠微」「白雲」略偏日景气息。"},
+    {"match_id": "M08", "winner": "Beta", "reason": "Beta「推车欲返频回望，几点残灯没远滩。将行忽见云开裂……樯灯明灭剪长风」把久候失落与豁然得景写得沉稳有力；Alpha「出海穹」「隐大荒」略浮且收尾仓促。"},
+    {"match_id": "M09", "winner": "Beta", "reason": "Beta「推户」「竿头悬欲落」「积水一灯明」贴合将落未落动势与视线落点；Alpha「坠露」已失未落之态，「不及一珠清」流于静态比较。"},
+    {"match_id": "M10", "winner": "Beta", "reason": "Beta「不知灯在波心动，几点渔灯上鬓旁」以微妙错觉写活玻璃内外叠影；Alpha重「窗」「江」且句法较平。"},
+    {"match_id": "M11", "winner": "Alpha", "reason": "Alpha从早市称笋到霜桥石径再到叩户闻羹，空间层次清晰、不重字；Beta重「菜」「晓」且略缺铁秤微晃动感。"},
+    {"match_id": "M12", "winner": "Beta", "reason": "Beta触觉相认（「指腹扪来凹处合」）与「手栽银杏过楼顶」远胜Alpha；Alpha五十六字内连重「秋」「残」「旧」「空」「缺」五字。"},
+    {"match_id": "M13", "winner": "Alpha", "reason": "Alpha「悬瓶见底漏初停，回头眠已稳」词味更纯、节奏从容；Beta「病房深夜」「眼酸数点落」「药瓶见底剩空悬」偏散文化且重「瓶」「悬」「滴」。"},
+    {"match_id": "M14", "winner": "Alpha", "reason": "Alpha「祖父唤儿名」「山依旧，人何往，问云程」有真切人情重量与时间落差；Beta两度直写「铁轨」且结尾「天地共澄鲜」偏空泛。"},
+    {"match_id": "M15", "winner": "Alpha", "reason": "Alpha四句夜月、远钟、咽泉、野桥独行高度统一；Beta末句「晚水獨芙蓉」与秋山夜泉独行严重脱节。"},
+    {"match_id": "M16", "winner": "Alpha", "reason": "Alpha完整呈现「久候→推车欲返→忽见云裂→渔舟剪长风」的心理与画面弧线，结句「樯灯明灭剪长风」极佳；Beta漏写欲返前戏且连重「云」「潮」。"},
+    {"match_id": "M17", "winner": "Alpha", "reason": "Alpha「欲落还留照，遥灯入潦圆」精炼传神；Beta「坠露」违背将落未落之势。"},
+    {"match_id": "M18", "winner": "Alpha", "reason": "两首皆佳，Alpha「春半夜车天未晓……几点渔灯落满身」兼顾节令夜车且零重字，视觉黑白对照更利落；Beta「灯」字两句连出略逊一筹。"},
+    {"match_id": "M19", "winner": "Alpha", "reason": "Alpha「秤尾低还举，盘心定复量」与「行到家门暖，呼儿看满筐」烟火气与工对兼备；Beta重「菜」「晓」二字。"},
+    {"match_id": "M20", "winner": "Alpha", "reason": "Alpha「拾起还凭残角认，微尘一拍似当年」收束传神且用字清爽；Beta「秋/残/旧/空/缺」多处重字且增设「残编」。"},
+    {"match_id": "M21", "winner": "Beta", "reason": "Beta「困眠还复醒」「微光移上眉间」「掖被护轻寒」真实克制、直击人心；Alpha重「灯」「帘」「青」且「天外一痕星」略套。"},
+    {"match_id": "M22", "winner": "Alpha", "reason": "Alpha结构严整、古今意象浑融（「桥柱排成雁阵」「山脚白梭忙」），过片时空转换干脆；Beta上片提前入回忆削弱过片，且多处重「山」「风」「铁」。"},
+    {"match_id": "M23", "winner": "Beta", "reason": "Beta「泉聲出翠微，山中秋已半，獨向白雲歸」意境完整连贯；Alpha「晚水獨芙蓉」完全跑题。"},
+    {"match_id": "M24", "winner": "Beta", "reason": "Beta「橹声互答水风凉，推车归去带潮香」海风气息真实自然；Alpha「出海穹」「隐大荒」「浪打裳」语辞偏浮且重「濛/朦」「金芒/金痕」。"}
+  ]
+}

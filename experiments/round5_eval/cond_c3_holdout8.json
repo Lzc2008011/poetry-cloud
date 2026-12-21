@@ -1,0 +1,164 @@
+{
+  "condition": "C3_elitist_tournament",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+  "drafts": [
+    {
+      "task_id": "HO01",
+      "text": "启户夜初霁，衣竿坠露明。遥灯浮水白，不及一珠清。",
+      "winner_id": "HO01-D2",
+      "winner_role": "D2_gated",
+      "winner_is_initial": true,
+      "revision_beat_initial": false,
+      "elite_blocked": []
+    },
+    {
+      "task_id": "HO02",
+      "text": "倦客欹头入梦长，车窗如镜纳江光。不知灯在波心动，几点渔灯上鬓旁。",
+      "winner_id": "HO02-R1",
+      "winner_role": "R1_surgical",
+      "winner_is_initial": false,
+      "revision_beat_initial": true,
+      "elite_blocked": []
+    },
+    {
+      "task_id": "HO03",
+      "text": "微明侵晓出，菜市一灯黄。白气呵成雾，青蔬压秤梁。霜桥行客少，菜担晓寒长。莫道归途冷，篮中笋甲香。",
+      "winner_id": "HO03-D1",
+      "winner_role": "D1_clean",
+      "winner_is_initial": true,
+      "revision_beat_initial": false,
+      "elite_blocked": []
+    },
+    {
+      "task_id": "HO04",
+      "text": "再到空楼秋欲晚，推门一室旧尘香。台边板擦缺犹在，案上残编字半黄。银杏当窗秋过半，青衿散尽影空长。持来缺角轻翻转，掌上残灰似旧霜。",
+      "winner_id": "HO04-D1",
+      "winner_role": "D1_clean",
+      "winner_is_initial": true,
+      "revision_beat_initial": false,
+      "elite_blocked": []
+    },
+    {
+      "task_id": "HO05",
+      "text": "长夜病床人不寐\n孤灯照壁微明\n听残药滴数寒声\n静聆余响落\n袖冷一灯青\n一线青白穿帘隙\n悄然帘外风清\n悬瓶见底漏初停\n回头眠已稳\n天外一痕星",
+      "winner_id": "D1_clean",
+      "winner_role": "D1_clean",
+      "winner_is_initial": true,
+      "revision_beat_initial": false,
+      "elite_blocked": []
+    },
+    {
+      "task_id": "HO06",
+      "text": "又上故山去\n风细近清明\n旧塍高铁凌空\n犹有稻苗青\n素练遥穿山去\n犹记风筝时节\n祖父唤儿名\n陌上草深处\n笑语落风轻\n山依旧\n人何往\n问云程\n铁桥横处\n长车呼啸向山城\n旧事都随烟雨\n独剩山青如故\n无语立风清\n目送白龙远\n铁笛一声声",
+      "winner_id": "D1_clean",
+      "winner_role": "D1_clean",
+      "winner_is_initial": true,
+      "revision_beat_initial": false,
+      "elite_blocked": []
+    },
+    {
+      "task_id": "HO07",
+      "text": "明月松間照\n秋山起暮鐘\n寒泉初夜後\n晚水獨芙蓉",
+      "winner_id": "D1_cento",
+      "winner_role": "D1_cento",
+      "winner_is_initial": true,
+      "revision_beat_initial": false,
+      "elite_blocked": [],
+      "sources": [
+        {
+          "slot": 1,
+          "line": "明月松間照",
+          "author": "王維",
+          "title": "山居秋暝",
+          "dynasty": "唐",
+          "genre": "诗",
+          "line_id": 1879083,
+          "work_id": 208659,
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json",
+          "sources": [
+            {
+              "path": "全唐诗/poet.tang.6000.json",
+              "blob": "59b46305af2e637ee6c44ef73ba1994bd1969de9",
+              "url": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json",
+              "index": 11
+            }
+          ],
+          "is_locked": true,
+          "search_batch": "cento5.json"
+        },
+        {
+          "slot": 2,
+          "line": "秋山起暮鐘",
+          "author": "韋應物",
+          "title": "淮上即事寄廣陵親故",
+          "dynasty": "唐",
+          "genre": "诗",
+          "line_id": 341433,
+          "work_id": 37968,
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.8000.json",
+          "sources": [
+            {
+              "path": "全唐诗/poet.tang.8000.json",
+              "blob": "09f8925e2c5074f4fb930a1afea5f25c90b02489",
+              "url": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.8000.json",
+              "index": 997
+            }
+          ],
+          "is_locked": false,
+          "search_batch": "cento5.json"
+        },
+        {
+          "slot": 3,
+          "line": "寒泉初夜後",
+          "author": "常察",
+          "title": "十玄談（幷序） 搜玄吟",
+          "dynasty": "唐",
+          "genre": "诗",
+          "line_id": 71351,
+          "work_id": 7890,
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.55000.json",
+          "sources": [
+            {
+              "path": "全唐诗/poet.tang.55000.json",
+              "blob": "2b25c068a8ac84b431d4b3799f269d668617d97f",
+              "url": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.55000.json",
+              "index": 389
+            }
+          ],
+          "is_locked": false,
+          "search_batch": "cento5.json"
+        },
+        {
+          "slot": 4,
+          "line": "晚水獨芙蓉",
+          "author": "耿湋",
+          "title": "晚秋宿裴員外寺院",
+          "dynasty": "唐",
+          "genre": "诗",
+          "line_id": 253556,
+          "work_id": 28069,
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json",
+          "sources": [
+            {
+              "path": "全唐诗/poet.tang.13000.json",
+              "blob": "c4fa2f95c20af302ab0ec75b4d305ebbc4a626e1",
+              "url": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json",
+              "index": 992
+            }
+          ],
+          "is_locked": false,
+          "search_batch": "cento5.json"
+        }
+      ]
+    },
+    {
+      "task_id": "HO08",
+      "text": "夏末四更天未明\n单车独去听潮声\n云压东溟三万顷\n极目望断海云生\n谁知云阵连天暮\n久立沙头风卷雾\n一片溟濛迷远渡\n衣上潮痕疑是露\n忽回首\n灰蓝裂处漏金光\n烟涛尽处转苍茫\n几叶渔舟顶浪航\n橹声互答水风凉\n推车归去带潮香",
+      "winner_id": "R1_surgical",
+      "winner_role": "R1_surgical",
+      "winner_is_initial": false,
+      "revision_beat_initial": true,
+      "elite_blocked": []
+    }
+  ]
+}

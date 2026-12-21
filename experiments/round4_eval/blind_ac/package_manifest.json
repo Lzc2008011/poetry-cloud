@@ -1,0 +1,9 @@
+{
+  "pair_count": 6,
+  "blind_pairs_sha256": "7a1c5f37fe33d9100f4b26d2750532b9a192c64edf1dc66a62c6c02fd59728af",
+  "key_sha256": "0592b2a994ea04e6b815ae6997afb2b69ea0ea5f82eb01f0cf8293da82778ae6",
+  "hard_pass_counts": {
+    "A_frozen_r3_baseline": 6,
+    "C_poetry_cloud": 6
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "benchmark_id": "wenxin-holdout8-r5-v1",
+  "pair": "AB",
+  "mapping": {
+    "M01": {
+      "task_id": "HO01",
+      "pair": "AB",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "A"
+    },
+    "M02": {
+      "task_id": "HO02",
+      "pair": "AB",
+      "alpha_arm": "A",
+      "beta_arm": "B-Gated"
+    },
+    "M03": {
+      "task_id": "HO03",
+      "pair": "AB",
+      "alpha_arm": "A",
+      "beta_arm": "B-Gated"
+    },
+    "M04": {
+      "task_id": "HO04",
+      "pair": "AB",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "A"
+    },
+    "M05": {
+      "task_id": "HO05",
+      "pair": "AB",
+      "alpha_arm": "A",
+      "beta_arm": "B-Gated"
+    },
+    "M06": {
+      "task_id": "HO06",
+      "pair": "AB",
+      "alpha_arm": "A",
+      "beta_arm": "B-Gated"
+    },
+    "M07": {
+      "task_id": "HO07",
+      "pair": "AB",
+      "alpha_arm": "A",
+      "beta_arm": "B-Gated"
+    },
+    "M08": {
+      "task_id": "HO08",
+      "pair": "AB",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "A"
+    }
+  }
+}

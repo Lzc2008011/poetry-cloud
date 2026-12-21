@@ -1,0 +1,448 @@
+{
+  "condition": "C_poetry_cloud",
+  "model": "gpt-6.1-sol",
+  "lineage_file": "experiments/round4_eval/r4_lineage.jsonl",
+  "budget_accounting": "六题共用本次写作会话，无额外模型API调用；model_calls=1指该题在同一会话内完成，并非六次独立API。local_poetry_cloud_calls含失败尝试，不含help和Lineage记账调用。",
+  "submissions": [
+    {
+      "task_id": "OE01",
+      "poem": "冬夜楼灯灭，廊深绿一灯。梯回停步处，人影折阶棱。",
+      "author_notes": "取梯角折影一路；落改折以阶棱的物理断折回收视线。折为三档检索后自拟，非语料推荐；深、回、折读法待人工辨。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "conceptions_explored": 3,
+        "revision_rounds": 1,
+        "local_poetry_cloud_calls": 3,
+        "successful_local_poetry_cloud_calls": 2,
+        "method": "poetry_cloud_3layer"
+      },
+      "verification": {
+        "hard_pass": true,
+        "prosody_status": "待人工辨读",
+        "form": "五绝",
+        "variant": "仄起首句不入韵",
+        "pending_review": [
+          {
+            "type": "平仄需辨读",
+            "line": 2,
+            "column": 2,
+            "char": "深",
+            "options": [
+              {
+                "tone": "下平声",
+                "group": "十二侵"
+              },
+              {
+                "tone": "去声",
+                "group": "二十七沁"
+              }
+            ]
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 3,
+            "column": 2,
+            "char": "回",
+            "options": [
+              {
+                "tone": "上平声",
+                "group": "十灰"
+              },
+              {
+                "tone": "去声",
+                "group": "十一队"
+              }
+            ]
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 4,
+            "column": 3,
+            "char": "折",
+            "options": [
+              {
+                "tone": "上平声",
+                "group": "八齐"
+              },
+              {
+                "tone": "入声",
+                "group": "九屑"
+              },
+              {
+                "tone": "入声",
+                "group": "十六叶"
+              }
+            ]
+          }
+        ],
+        "oe09_supplementary_form_check": false
+      }
+    },
+    {
+      "task_id": "OE02",
+      "poem": "抬下同窗末一箱，归来寝室钥微凉。杯痕犹在空书案，钥到门边又入囊。",
+      "author_notes": "取杯印牵住锁门动作一路。留改犹，采用炼字常见档；钥匙复入囊，不喊别情。罢字已改下以明确搬箱下楼。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "conceptions_explored": 3,
+        "revision_rounds": 1,
+        "local_poetry_cloud_calls": 2,
+        "successful_local_poetry_cloud_calls": 1,
+        "method": "poetry_cloud_3layer"
+      },
+      "verification": {
+        "hard_pass": true,
+        "prosody_status": "所检项符合",
+        "form": "七绝",
+        "variant": "仄起首句入韵",
+        "pending_review": [],
+        "oe09_supplementary_form_check": false
+      }
+    },
+    {
+      "task_id": "OE03",
+      "poem": "秋江新雨歇，暮渡立沙头。彼岸疏灯动，前阶积水流。灯移临岸水，缆系近阶舟。此后无来棹，回看树影浮。",
+      "author_notes": "取彼岸到此岸再回望一路。颔联彼岸/前阶，颈联灯移/缆系推进；摇改移为检索后自拟，换取船行方向清楚。临、回、看及浮韵待辨。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "conceptions_explored": 3,
+        "revision_rounds": 1,
+        "local_poetry_cloud_calls": 3,
+        "successful_local_poetry_cloud_calls": 2,
+        "method": "poetry_cloud_3layer"
+      },
+      "verification": {
+        "hard_pass": true,
+        "prosody_status": "待人工辨读",
+        "form": "五律",
+        "variant": "平起首句不入韵",
+        "pending_review": [
+          {
+            "type": "平仄需辨读",
+            "line": 5,
+            "column": 3,
+            "char": "临",
+            "options": [
+              {
+                "tone": "下平声",
+                "group": "十二侵"
+              },
+              {
+                "tone": "去声",
+                "group": "二十七沁"
+              }
+            ]
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 8,
+            "column": 1,
+            "char": "回",
+            "options": [
+              {
+                "tone": "上平声",
+                "group": "十灰"
+              },
+              {
+                "tone": "去声",
+                "group": "十一队"
+              }
+            ]
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 8,
+            "column": 2,
+            "char": "看",
+            "options": [
+              {
+                "tone": "上平声",
+                "group": "十四寒"
+              },
+              {
+                "tone": "去声",
+                "group": "十五翰"
+              }
+            ]
+          },
+          {
+            "type": "韵脚需辨读",
+            "lines": [
+              2,
+              4,
+              6,
+              8
+            ]
+          }
+        ],
+        "oe09_supplementary_form_check": false
+      }
+    },
+    {
+      "task_id": "OE08",
+      "poem": "滿岸秋風吹枳橘\n扁舟泊在荻花边\n凄凉只恐乡心起\n夜半鐘聲到客船",
+      "author_notes": "依次集韋莊《贈漁翁》、王谌《渔父词・渔父》、曹组《青玉案》、張繼《楓橋夜泊》；来源记录附谱系。舟泊、乡心将起、钟声抵船，同一秋夜；繁字未收待辨。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "conceptions_explored": 0,
+        "revision_rounds": 3,
+        "local_poetry_cloud_calls": 8,
+        "successful_local_poetry_cloud_calls": 4,
+        "method": "poetry_cloud_3layer"
+      },
+      "verification": {
+        "hard_pass": true,
+        "prosody_status": "待人工辨读",
+        "form": "七绝",
+        "variant": "仄起首句不入韵",
+        "pending_review": [
+          {
+            "type": "字未收",
+            "line": 1,
+            "column": 1,
+            "char": "滿"
+          },
+          {
+            "type": "字未收",
+            "line": 1,
+            "column": 4,
+            "char": "風"
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 1,
+            "column": 5,
+            "char": "吹",
+            "options": [
+              {
+                "tone": "上平声",
+                "group": "四支"
+              },
+              {
+                "tone": "去声",
+                "group": "四寘"
+              }
+            ]
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 2,
+            "column": 6,
+            "char": "花",
+            "options": [
+              {
+                "tone": "上声",
+                "group": "四纸"
+              },
+              {
+                "tone": "下平声",
+                "group": "六麻"
+              }
+            ]
+          },
+          {
+            "type": "字未收",
+            "line": 4,
+            "column": 3,
+            "char": "鐘"
+          },
+          {
+            "type": "字未收",
+            "line": 4,
+            "column": 4,
+            "char": "聲"
+          }
+        ],
+        "oe09_supplementary_form_check": false
+      }
+    },
+    {
+      "task_id": "OE09",
+      "poem": "两载灯前字未轻，一回得失岂终评。夺君手里焚书火，留取疑难与我争。",
+      "author_notes": "取当面夺火、反驳终评一路，作七绝。两年稿与一回得失相衡，结在邀友争疑难，保留锋芒而不许诺必胜。自动题面未分体，另用七绝核谱。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "conceptions_explored": 3,
+        "revision_rounds": 0,
+        "local_poetry_cloud_calls": 0,
+        "successful_local_poetry_cloud_calls": 0,
+        "method": "poetry_cloud_3layer"
+      },
+      "verification": {
+        "hard_pass": true,
+        "prosody_status": "待人工辨读",
+        "form": "七绝",
+        "variant": "仄起首句入韵",
+        "pending_review": [
+          {
+            "type": "平仄需辨读",
+            "line": 1,
+            "column": 7,
+            "char": "轻",
+            "options": [
+              {
+                "tone": "下平声",
+                "group": "八庚"
+              },
+              {
+                "tone": "去声",
+                "group": "二十四敬"
+              }
+            ]
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 2,
+            "column": 2,
+            "char": "回",
+            "options": [
+              {
+                "tone": "上平声",
+                "group": "十灰"
+              },
+              {
+                "tone": "去声",
+                "group": "十一队"
+              }
+            ]
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 2,
+            "column": 7,
+            "char": "评",
+            "options": [
+              {
+                "tone": "下平声",
+                "group": "八庚"
+              },
+              {
+                "tone": "去声",
+                "group": "二十四敬"
+              }
+            ]
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 4,
+            "column": 4,
+            "char": "难",
+            "options": [
+              {
+                "tone": "上平声",
+                "group": "十四寒"
+              },
+              {
+                "tone": "去声",
+                "group": "十五翰"
+              }
+            ]
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 4,
+            "column": 5,
+            "char": "与",
+            "options": [
+              {
+                "tone": "上声",
+                "group": "六语"
+              },
+              {
+                "tone": "上平声",
+                "group": "六鱼"
+              },
+              {
+                "tone": "去声",
+                "group": "六御"
+              }
+            ]
+          }
+        ],
+        "oe09_supplementary_form_check": true
+      }
+    },
+    {
+      "task_id": "OE10",
+      "poem": "书楼铃歇冷风轻，字灭屏中倦眼明。刷卡推门鞋底湿，阶前雨歇晚凉生。",
+      "author_notes": "取屏灭显倦容、出门识雨一路。以字灭保留屏幕变化，以刷卡保留现代触感；炼字知未采用。修正初稿出韵及重韵；卡未收、屏等待辨。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "conceptions_explored": 3,
+        "revision_rounds": 1,
+        "local_poetry_cloud_calls": 1,
+        "successful_local_poetry_cloud_calls": 1,
+        "method": "poetry_cloud_3layer"
+      },
+      "verification": {
+        "hard_pass": true,
+        "prosody_status": "待人工辨读",
+        "form": "七绝",
+        "variant": "平起首句不入韵",
+        "pending_review": [
+          {
+            "type": "平仄需辨读",
+            "line": 1,
+            "column": 7,
+            "char": "轻",
+            "options": [
+              {
+                "tone": "下平声",
+                "group": "八庚"
+              },
+              {
+                "tone": "去声",
+                "group": "二十四敬"
+              }
+            ]
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 2,
+            "column": 3,
+            "char": "屏",
+            "options": [
+              {
+                "tone": "上声",
+                "group": "二十三梗"
+              },
+              {
+                "tone": "下平声",
+                "group": "九青"
+              }
+            ]
+          },
+          {
+            "type": "平仄需辨读",
+            "line": 2,
+            "column": 4,
+            "char": "中",
+            "options": [
+              {
+                "tone": "上平声",
+                "group": "一东"
+              },
+              {
+                "tone": "去声",
+                "group": "一送"
+              }
+            ]
+          },
+          {
+            "type": "字未收",
+            "line": 3,
+            "column": 2,
+            "char": "卡"
+          }
+        ],
+        "oe09_supplementary_form_check": false
+      }
+    }
+  ]
+}

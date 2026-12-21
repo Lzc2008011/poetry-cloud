@@ -1,0 +1,117 @@
+{
+  "schema": "wenxin-tournament-key/v1",
+  "task_id": "HO03",
+  "form": "五律",
+  "rhyme_book": "平水韵",
+  "seed": "58461f6922dee2a0f8dfb77d370e808d16990b59e5cb66afa798a7859f20eb17",
+  "seed_source": "sha256(task_id)",
+  "forbidden_chars": [],
+  "forbidden_terms": [],
+  "candidates": [
+    {
+      "id": "HO03-D1",
+      "role": "D1_clean",
+      "text": "微明侵晓出，菜市一灯黄。白气呵成雾，青蔬压秤梁。霜桥行客少，菜担晓寒长。莫道归途冷，篮中笋甲香。",
+      "parent_id": null,
+      "note": "",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 8,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 5
+      }
+    },
+    {
+      "id": "HO03-D2",
+      "role": "D2_gated",
+      "text": "晓色寒于水，街灯照市头。人声呵白气，铁秤晃星流。担重霜初结，桥寒雾未收。莫嫌人语闹，归路入清幽。",
+      "parent_id": null,
+      "note": "",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 8,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 4
+      }
+    },
+    {
+      "id": "HO03-D3",
+      "role": "D3_alt",
+      "text": "铁秤一声响，寒街白气连。人围冬笋碧，手指秤星圆。担满霜初重，桥空月正悬。清光凝满路，独觉履声传。",
+      "parent_id": null,
+      "note": "",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 8,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 7
+      }
+    },
+    {
+      "id": "HO03-R1",
+      "role": "R1_surgical",
+      "text": "铁秤一声响，寒街白气连。人围冬笋碧，手指秤星圆。担满霜初落，桥空月正悬。清光凝满路，独觉履声传。",
+      "parent_id": "HO03-D3",
+      "note": "单点手术：D3 第五句“霜初重”以形容词收束，与下句动词“悬”对仗不称，改为动词“落”，补足颈联工对与清寒动势；其余一字未动。",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 8,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 6
+      }
+    }
+  ],
+  "rejected": [],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "HO03-D2",
+      "beta_id": "HO03-D1"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "HO03-D3",
+      "beta_id": "HO03-D1"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "HO03-D1",
+      "beta_id": "HO03-R1"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "HO03-D3",
+      "beta_id": "HO03-D2"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "HO03-R1",
+      "beta_id": "HO03-D2"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "HO03-D3",
+      "beta_id": "HO03-R1"
+    }
+  ]
+}

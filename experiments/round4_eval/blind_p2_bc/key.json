@@ -1,0 +1,117 @@
+{
+  "seed": 20261212,
+  "conditions": [
+    "B2_r4_knowledge_ondemand",
+    "C2_multi_turn_evolution"
+  ],
+  "mapping": [
+    {
+      "task_id": "OE04",
+      "Alpha": "B2_r4_knowledge_ondemand",
+      "Beta": "C2_multi_turn_evolution",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_ondemand"
+      },
+      "Beta_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    },
+    {
+      "task_id": "OE05",
+      "Alpha": "B2_r4_knowledge_ondemand",
+      "Beta": "C2_multi_turn_evolution",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_ondemand"
+      },
+      "Beta_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    },
+    {
+      "task_id": "OE06",
+      "Alpha": "B2_r4_knowledge_ondemand",
+      "Beta": "C2_multi_turn_evolution",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_ondemand"
+      },
+      "Beta_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    },
+    {
+      "task_id": "OE07",
+      "Alpha": "C2_multi_turn_evolution",
+      "Beta": "B2_r4_knowledge_ondemand",
+      "Alpha_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_ondemand"
+      }
+    },
+    {
+      "task_id": "OE11",
+      "Alpha": "C2_multi_turn_evolution",
+      "Beta": "B2_r4_knowledge_ondemand",
+      "Alpha_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_ondemand"
+      }
+    },
+    {
+      "task_id": "OE12",
+      "Alpha": "B2_r4_knowledge_ondemand",
+      "Beta": "C2_multi_turn_evolution",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_ondemand"
+      },
+      "Beta_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    }
+  ]
+}

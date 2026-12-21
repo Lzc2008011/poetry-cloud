@@ -1,0 +1,147 @@
+{
+  "benchmark_id": "wenxin-cloud6-r7-v1",
+  "condition": "Cloud_v1",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max) + poetry-cloud v1.0",
+  "passed": 6,
+  "total": 6,
+  "pass_rate": 1.0,
+  "tasks": [
+    {
+      "task_id": "C701",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "夜深书案冷",
+          "寒气隔窗生",
+          "启牖纳星斗",
+          "灯前万籁清"
+        ],
+        "char_count": 20,
+        "prosody_status": "待人工辨读",
+        "prosody_variant": null,
+        "lint_advisory_count": 0,
+        "lint_high_repeats": []
+      }
+    },
+    {
+      "task_id": "C702",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "晚风微冷客衣薄",
+          "万户楼光次第浮",
+          "独步长堤数过雁",
+          "一江灯火送归舟"
+        ],
+        "char_count": 28,
+        "prosody_status": "待人工辨读",
+        "prosody_variant": null,
+        "end_rhyme_groups": [
+          "十一尤"
+        ],
+        "lint_advisory_count": 0,
+        "lint_high_repeats": []
+      }
+    },
+    {
+      "task_id": "C703",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "雨歇檐声断",
+          "摊书拂旧尘",
+          "掀篷初散湿",
+          "披帙暗生春",
+          "叶染前年露",
+          "诗题隔世人",
+          "长街风乍起",
+          "一树绿痕新"
+        ],
+        "char_count": 40,
+        "prosody_status": "待人工辨读",
+        "prosody_variant": null,
+        "lint_advisory_count": 0,
+        "lint_high_repeats": []
+      }
+    },
+    {
+      "task_id": "C704",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "散场铃响长廊静",
+          "书翻半页秋声",
+          "半年灯火彻宵明",
+          "不知归路远",
+          "一路晚风清",
+          "忽觉肩头轻几许",
+          "此时眉上风轻",
+          "归途暮色渐凉生",
+          "满庭黄叶落",
+          "斜照赴归程"
+        ],
+        "char_count": 60,
+        "prosody_status": "待人工辨读",
+        "prosody_variant": null,
+        "lint_advisory_count": 1,
+        "lint_high_repeats": []
+      }
+    },
+    {
+      "task_id": "C705",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "独凭木栈听风起",
+          "水浅残茎半已黄",
+          "荷葉無多秋事晚",
+          "一灯初上认归航"
+        ],
+        "char_count": 28,
+        "prosody_status": "所检项符合",
+        "prosody_variant": null,
+        "verbatim_corpus_hits": [
+          {
+            "slot": 3,
+            "text": "荷葉無多秋事晚",
+            "author": "葉紹翁",
+            "title": "西湖秋晚",
+            "line_id": 2124531
+          }
+        ],
+        "lint_advisory_count": 0,
+        "lint_high_repeats": []
+      }
+    },
+    {
+      "task_id": "C706",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "站台风色紧",
+          "挥手入车厢",
+          "汽笛惊寒雾",
+          "残灯照铁梁",
+          "隔窗人影淡",
+          "轨外雪痕长",
+          "回望家山黑",
+          "凝眸月似霜"
+        ],
+        "char_count": 40,
+        "prosody_status": "待人工辨读",
+        "prosody_variant": null,
+        "end_rhyme_groups": [
+          "七阳"
+        ],
+        "lint_advisory_count": 0,
+        "lint_high_repeats": []
+      }
+    }
+  ]
+}

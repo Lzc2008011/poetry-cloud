@@ -1,0 +1,35 @@
+{
+  "reviewer": "deepseek-v4.1-flash-internal-judge",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "winner": "Alpha",
+      "reason": "Alpha 由板擦缺角到掌上残灰如旧霜，以小物寄深情，收束最为沉着；Beta 今昔对比分明，然『只送光』『轻一拭』语近平直。"
+    },
+    {
+      "matchup_id": "M002",
+      "winner": "Alpha",
+      "reason": "Alpha 意象层层收束于掌中残灰，情味深长；Beta 『板擦』『粉』字两出，『亲手种』近口语，未及洗练。"
+    },
+    {
+      "matchup_id": "M003",
+      "winner": "Beta",
+      "reason": "『影空长』以长影写人去楼空，较『室空凉』直说更为含蓄有象，一字之别 Beta 胜。"
+    },
+    {
+      "matchup_id": "M004",
+      "winner": "Alpha",
+      "reason": "Alpha 由门闭、入秋写到满窗银杏为谁而黄，今昔对照完整；Beta 中二联语意重叠，结句亦平。"
+    },
+    {
+      "matchup_id": "M005",
+      "winner": "Beta",
+      "reason": "Beta 板擦缺角、残灰如霜，收束一贯穿透；Alpha 结句一问虽佳，中二联稍嫌直白。"
+    },
+    {
+      "matchup_id": "M006",
+      "winner": "Beta",
+      "reason": "Beta 以旧尘香起、残灰霜结收，气脉沉静；Alpha 重复『板擦』『粉』字，语意亦见拖沓。"
+    }
+  ]
+}

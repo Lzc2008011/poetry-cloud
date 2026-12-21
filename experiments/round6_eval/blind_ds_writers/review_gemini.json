@@ -1,0 +1,25 @@
+{
+  "reviewer": "antigravity-gemini",
+  "benchmark_id": "wenxin-holdout6b-r6-v1",
+  "blind_verified": true,
+  "judgements": [
+    {"match_id": "M01", "winner": "Alpha", "reason": "Alpha「剪声偏贴耳，巾雾暗蒸眉。扶镜修双鬓，开门纳晚吹」细节与工对俱佳、语感自然；Beta「晚飔」略生僻且漏写老师傅扶镜。"},
+    {"match_id": "M02", "winner": "Beta", "reason": "Beta「砖缝榴枝守废园」「指腹轻摩残墨浅」「迁期已报浑无绪，临去还扃一院门」极克制而直击人心，无重字；Alpha重「初」且未写将拆。"},
+    {"match_id": "M03", "winner": "Alpha", "reason": "Alpha过片「掩卷推门风一路，积水初平，镜底涵橙处」节拍明晰、意象雅洁；Beta过片句读黏连且重「雨」。"},
+    {"match_id": "M04", "winner": "Beta", "reason": "Beta「巨轮低吼穿寒幕」「渡轮烟一缕，父言犹昨」「新桥灯火连空廓」声情并茂且前后统一；Alpha「远船笛绝」与「汽笛长鸣」抵牾且重字过多。"},
+    {"match_id": "M05", "winner": "Alpha", "reason": "Alpha「野曠天低樹，潮回水逆流。江心秋月白，寒客泊孤舟」四句浑然天成、全贴寒江夜泊孤舟听潮；Beta「万弩」突转雄奇观潮略偏离孤泊清冷。"},
+    {"match_id": "M06", "winner": "Beta", "reason": "Beta「举步欲行还又止……投币铿然响，末班摇梦入重城」三段心理转折饱满、杂言节奏与写实克制兼得；Alpha「步盘桓」「落座向前厢」略平。"},
+    {"match_id": "M07", "winner": "Alpha", "reason": "Alpha以「剪声才贴耳，白雾绕巾生」直入感官、「领口薄寒入，长街树影清」收束清隽；Beta「晚飔」偏僻且略欠临场感。"},
+    {"match_id": "M08", "winner": "Alpha", "reason": "Alpha「指腹轻摩残墨浅」「临去还扃一院门」克制深沉且用字洁净；Beta重「初」且略轻。"},
+    {"match_id": "M09", "winner": "Beta", "reason": "Beta过片切分利落、「镜底涵橙处」「一团暖晕遥相顾」贴合水映橘灯；Alpha过片句读略乱。"},
+    {"match_id": "M10", "winner": "Alpha", "reason": "Alpha「父携儿手立，渡轮吹笛……父言对岸灯如织」情感真切、前后不矛盾；Beta「远船笛绝」与「汽笛长鸣」自相矛盾且重「江/寒/鸣/空/风」。"},
+    {"match_id": "M11", "winner": "Alpha", "reason": "Alpha「潮回水逆流。江心秋月白，寒客泊孤舟」天衣无缝；Beta「万弩」气场略突兀。"},
+    {"match_id": "M12", "winner": "Alpha", "reason": "Alpha杂言换韵错落有致、「投币铿然响，末班摇梦入重城」收束余韵强；Beta通篇七言略平且「十一点钟郊外站」「公交缓缓靠牌停」偏散文。"},
+    {"match_id": "M13", "winner": "Alpha", "reason": "两首俱佳，Alpha完整写到「扶镜修双鬓」且从「午日斜当户」到「巷口上灯时」时间弧线更圆融；Beta「雪屑」喻发屑略易生歧义。"},
+    {"match_id": "M14", "winner": "Tie", "reason": "两稿字面完全相同，按规则判平。"},
+    {"match_id": "M15", "winner": "Tie", "reason": "两稿字面完全相同，按规则判平。"},
+    {"match_id": "M16", "winner": "Alpha", "reason": "Alpha「巨轮低吼穿寒幕」「渡轮烟一缕，父言犹昨」「旧渡难寻剩有江流，风涛作」满江红声口纯正大气；Beta「临废埠上」「认旧码头」略显散文化。"},
+    {"match_id": "M17", "winner": "Tie", "reason": "两稿字面完全相同，按规则判平。"},
+    {"match_id": "M18", "winner": "Alpha", "reason": "Alpha长短句切分节奏更贴合歌行体式、「车门滑处暖尘扬，落座向前厢，满城灯火入车窗」流畅自然；Beta「十一点钟」「公交缓缓靠牌停」较生硬。"}
+  ]
+}

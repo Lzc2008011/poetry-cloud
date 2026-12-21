@@ -4,7 +4,7 @@
     {
       "source": "form/README.md",
       "file": "form-guide.md",
-      "sha256": "be6ea5ef3daceed5453bff6ac83b6f81f0cfbc48b8fdc750a8a6799ad05048af"
+      "sha256": "ccac31906cd3663a784294b8d8d44ae026d318d2e705999ee185163e622a0dc4"
     },
     {
       "source": "form/UPSTREAM-MIT.txt",
@@ -14,17 +14,22 @@
     {
       "source": "form/check.py",
       "file": "form/check.py",
-      "sha256": "6be171c405544a498939b6532a7913fe3babf5f0a99390e919586a3dd17acdae"
+      "sha256": "5ffd42ccdad288b2e107db9cbdb17179ff508159e2f10b77d8f8d833b005ea96"
+    },
+    {
+      "source": "form/lint.py",
+      "file": "form/lint.py",
+      "sha256": "5dcf40d3a2742c727e7897f3d33df95fbfb0cc2385e35f745a0646359642e282"
     },
     {
       "source": "form/patterns.json",
       "file": "form/patterns.json",
-      "sha256": "507911531697b65e71c7c092741187d76312dc9da3df2a907cc00961bc19b87c"
+      "sha256": "c83ff5ce058240d8e9740638bb7040658f93ead4d82ab14b11dec6cf051008a5"
     },
     {
       "source": "form/rhyme.tsv",
       "file": "form/rhyme.tsv",
-      "sha256": "1fc86edce3bcc40ac5303007eed1e36c839667a9de4c6281f4d06d234f416cdf"
+      "sha256": "cce0e174f455b27241eb03b5fdb8f2d25157dc544323118e684da019c2ab33fa"
     },
     {
       "source": "poetics/classics.jsonl",
@@ -55,6 +60,11 @@
       "source": "poetics/route-index.jsonl",
       "file": "route-index.jsonl",
       "sha256": "7c40ca8aaea9bb4a85ad2030d95ea1b0e0154bb3c136adfbf820a60823ffab86"
+    },
+    {
+      "source": "poetics/route_gate.py",
+      "file": "route_gate.py",
+      "sha256": "690752cdb1b94e0ee1bfeb747e4ac4c4fa7028ceaf9692970a3d8455a49ae276"
     },
     {
       "source": "poetics/six-books.jsonl",
@@ -120,6 +130,16 @@
       "source": "research/results/query_comparison.json",
       "file": "questions.json",
       "sha256": "46e1e418d73943782fdb3aae78e3c70f3cb70abdbc34c3a7cf616a420242edc5"
+    },
+    {
+      "source": "round4/studies/close-pairs-r4.jsonl",
+      "file": "close-pairs-r4.jsonl",
+      "sha256": "87daa36ace382a3c14124777758526555d5710fec763a21fffb26f11dc9da342"
+    },
+    {
+      "source": "round4/studies/route-index-r4.jsonl",
+      "file": "route-index-r4.jsonl",
+      "sha256": "2ea01f8e1a0bd1e2037f663ea791437dbe48b63f8d23a734e12cf32f83693a14"
     },
     {
       "source": [

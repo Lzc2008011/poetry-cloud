@@ -1,0 +1,165 @@
+{
+  "benchmark_id": "wenxin-holdout8-r5-v1",
+  "seed": 20261201,
+  "arm_labels": {
+    "A": "A_frozen_r3",
+    "B-Gated": "B_gated_top1",
+    "C3": "C3_elitist_tournament"
+  },
+  "arm_executors": {
+    "A": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+    "B-Gated": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+    "C3": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)"
+  },
+  "pair_counts": {
+    "AB": 8,
+    "AC": 8,
+    "BC": 8
+  },
+  "mapping": {
+    "M01": {
+      "task_id": "HO01",
+      "pair": "AB",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "A"
+    },
+    "M02": {
+      "task_id": "HO02",
+      "pair": "AB",
+      "alpha_arm": "A",
+      "beta_arm": "B-Gated"
+    },
+    "M03": {
+      "task_id": "HO03",
+      "pair": "AB",
+      "alpha_arm": "A",
+      "beta_arm": "B-Gated"
+    },
+    "M04": {
+      "task_id": "HO04",
+      "pair": "AB",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "A"
+    },
+    "M05": {
+      "task_id": "HO05",
+      "pair": "AB",
+      "alpha_arm": "A",
+      "beta_arm": "B-Gated"
+    },
+    "M06": {
+      "task_id": "HO06",
+      "pair": "AB",
+      "alpha_arm": "A",
+      "beta_arm": "B-Gated"
+    },
+    "M07": {
+      "task_id": "HO07",
+      "pair": "AB",
+      "alpha_arm": "A",
+      "beta_arm": "B-Gated"
+    },
+    "M08": {
+      "task_id": "HO08",
+      "pair": "AB",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "A"
+    },
+    "M09": {
+      "task_id": "HO01",
+      "pair": "AC",
+      "alpha_arm": "C3",
+      "beta_arm": "A"
+    },
+    "M10": {
+      "task_id": "HO02",
+      "pair": "AC",
+      "alpha_arm": "A",
+      "beta_arm": "C3"
+    },
+    "M11": {
+      "task_id": "HO03",
+      "pair": "AC",
+      "alpha_arm": "A",
+      "beta_arm": "C3"
+    },
+    "M12": {
+      "task_id": "HO04",
+      "pair": "AC",
+      "alpha_arm": "C3",
+      "beta_arm": "A"
+    },
+    "M13": {
+      "task_id": "HO05",
+      "pair": "AC",
+      "alpha_arm": "C3",
+      "beta_arm": "A"
+    },
+    "M14": {
+      "task_id": "HO06",
+      "pair": "AC",
+      "alpha_arm": "C3",
+      "beta_arm": "A"
+    },
+    "M15": {
+      "task_id": "HO07",
+      "pair": "AC",
+      "alpha_arm": "A",
+      "beta_arm": "C3"
+    },
+    "M16": {
+      "task_id": "HO08",
+      "pair": "AC",
+      "alpha_arm": "A",
+      "beta_arm": "C3"
+    },
+    "M17": {
+      "task_id": "HO01",
+      "pair": "BC",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "C3"
+    },
+    "M18": {
+      "task_id": "HO02",
+      "pair": "BC",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "C3"
+    },
+    "M19": {
+      "task_id": "HO03",
+      "pair": "BC",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "C3"
+    },
+    "M20": {
+      "task_id": "HO04",
+      "pair": "BC",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "C3"
+    },
+    "M21": {
+      "task_id": "HO05",
+      "pair": "BC",
+      "alpha_arm": "C3",
+      "beta_arm": "B-Gated"
+    },
+    "M22": {
+      "task_id": "HO06",
+      "pair": "BC",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "C3"
+    },
+    "M23": {
+      "task_id": "HO07",
+      "pair": "BC",
+      "alpha_arm": "C3",
+      "beta_arm": "B-Gated"
+    },
+    "M24": {
+      "task_id": "HO08",
+      "pair": "BC",
+      "alpha_arm": "B-Gated",
+      "beta_arm": "C3"
+    }
+  }
+}

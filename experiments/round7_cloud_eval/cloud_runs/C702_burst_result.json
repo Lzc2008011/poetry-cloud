@@ -1,0 +1,2457 @@
+{
+  "schema": "wenxin-cloud-burst-result/v1",
+  "task_id": "cloud-burst-0e1565d451117455",
+  "form": "七绝",
+  "winner_id": "R1_slot_3",
+  "winner_role": "R1_替换第3句",
+  "winner_text": "晚风微冷客衣薄\n万户楼光次第浮\n独步长堤数过雁\n一江灯火送归舟",
+  "promoted": true,
+  "revision_beat_initial": true,
+  "elite_guard": {
+    "policy": "所有通过硬校验的初稿永久保留；修改稿须在直接对决中击败全部初稿方可胜出。",
+    "initial_ids": [
+      "D0_original"
+    ],
+    "qualified_revision_ids": [
+      "R1_slot_3",
+      "R2_slot_3",
+      "R3_slot_3",
+      "R4_slot_3",
+      "R5_slot_3",
+      "R6_slot_3",
+      "R7_slot_3",
+      "R8_slot_3"
+    ],
+    "blocked_revisions": [],
+    "elite_fallback_used": false
+  },
+  "standings": [
+    {
+      "id": "R1_slot_3",
+      "role": "R1_替换第3句",
+      "is_initial": false,
+      "wins": 8,
+      "losses": 0,
+      "ties": 0,
+      "matches": 8,
+      "initial_wins": 1,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": 8,
+      "win_rate": 1.0,
+      "beat_all_initials": true
+    },
+    {
+      "id": "R7_slot_3",
+      "role": "R7_替换第3句",
+      "is_initial": false,
+      "wins": 7,
+      "losses": 1,
+      "ties": 0,
+      "matches": 8,
+      "initial_wins": 1,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": 6,
+      "win_rate": 0.875,
+      "beat_all_initials": true
+    },
+    {
+      "id": "R2_slot_3",
+      "role": "R2_替换第3句",
+      "is_initial": false,
+      "wins": 6,
+      "losses": 2,
+      "ties": 0,
+      "matches": 8,
+      "initial_wins": 1,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": 4,
+      "win_rate": 0.75,
+      "beat_all_initials": true
+    },
+    {
+      "id": "R6_slot_3",
+      "role": "R6_替换第3句",
+      "is_initial": false,
+      "wins": 5,
+      "losses": 3,
+      "ties": 0,
+      "matches": 8,
+      "initial_wins": 1,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": 2,
+      "win_rate": 0.625,
+      "beat_all_initials": true
+    },
+    {
+      "id": "R4_slot_3",
+      "role": "R4_替换第3句",
+      "is_initial": false,
+      "wins": 4,
+      "losses": 4,
+      "ties": 0,
+      "matches": 8,
+      "initial_wins": 1,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": 0,
+      "win_rate": 0.5,
+      "beat_all_initials": true
+    },
+    {
+      "id": "R3_slot_3",
+      "role": "R3_替换第3句",
+      "is_initial": false,
+      "wins": 3,
+      "losses": 5,
+      "ties": 0,
+      "matches": 8,
+      "initial_wins": 1,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": -2,
+      "win_rate": 0.375,
+      "beat_all_initials": true
+    },
+    {
+      "id": "R5_slot_3",
+      "role": "R5_替换第3句",
+      "is_initial": false,
+      "wins": 2,
+      "losses": 6,
+      "ties": 0,
+      "matches": 8,
+      "initial_wins": 1,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": -4,
+      "win_rate": 0.25,
+      "beat_all_initials": true
+    },
+    {
+      "id": "R8_slot_3",
+      "role": "R8_替换第3句",
+      "is_initial": false,
+      "wins": 1,
+      "losses": 7,
+      "ties": 0,
+      "matches": 8,
+      "initial_wins": 1,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": -6,
+      "win_rate": 0.125,
+      "beat_all_initials": true
+    },
+    {
+      "id": "D0_original",
+      "role": "D0_original",
+      "is_initial": true,
+      "wins": 0,
+      "losses": 8,
+      "ties": 0,
+      "matches": 8,
+      "initial_wins": 0,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": -8,
+      "win_rate": 0.0,
+      "beat_all_initials": false
+    }
+  ],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "R1_slot_3",
+      "beta_id": "D0_original",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "D0_original",
+      "beta_id": "R2_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "R3_slot_3",
+      "beta_id": "D0_original",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "R4_slot_3",
+      "beta_id": "D0_original",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "D0_original",
+      "beta_id": "R5_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "D0_original",
+      "beta_id": "R6_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M007",
+      "alpha_id": "D0_original",
+      "beta_id": "R7_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M008",
+      "alpha_id": "D0_original",
+      "beta_id": "R8_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M009",
+      "alpha_id": "R2_slot_3",
+      "beta_id": "R1_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M010",
+      "alpha_id": "R1_slot_3",
+      "beta_id": "R3_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M011",
+      "alpha_id": "R1_slot_3",
+      "beta_id": "R4_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M012",
+      "alpha_id": "R5_slot_3",
+      "beta_id": "R1_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M013",
+      "alpha_id": "R6_slot_3",
+      "beta_id": "R1_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M014",
+      "alpha_id": "R7_slot_3",
+      "beta_id": "R1_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M015",
+      "alpha_id": "R8_slot_3",
+      "beta_id": "R1_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M016",
+      "alpha_id": "R2_slot_3",
+      "beta_id": "R3_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M017",
+      "alpha_id": "R4_slot_3",
+      "beta_id": "R2_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M018",
+      "alpha_id": "R2_slot_3",
+      "beta_id": "R5_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M019",
+      "alpha_id": "R6_slot_3",
+      "beta_id": "R2_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M020",
+      "alpha_id": "R2_slot_3",
+      "beta_id": "R7_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M021",
+      "alpha_id": "R2_slot_3",
+      "beta_id": "R8_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M022",
+      "alpha_id": "R4_slot_3",
+      "beta_id": "R3_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M023",
+      "alpha_id": "R5_slot_3",
+      "beta_id": "R3_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M024",
+      "alpha_id": "R3_slot_3",
+      "beta_id": "R6_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M025",
+      "alpha_id": "R3_slot_3",
+      "beta_id": "R7_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M026",
+      "alpha_id": "R3_slot_3",
+      "beta_id": "R8_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M027",
+      "alpha_id": "R4_slot_3",
+      "beta_id": "R5_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M028",
+      "alpha_id": "R6_slot_3",
+      "beta_id": "R4_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M029",
+      "alpha_id": "R7_slot_3",
+      "beta_id": "R4_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M030",
+      "alpha_id": "R8_slot_3",
+      "beta_id": "R4_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M031",
+      "alpha_id": "R6_slot_3",
+      "beta_id": "R5_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M032",
+      "alpha_id": "R7_slot_3",
+      "beta_id": "R5_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M033",
+      "alpha_id": "R8_slot_3",
+      "beta_id": "R5_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M034",
+      "alpha_id": "R6_slot_3",
+      "beta_id": "R7_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M035",
+      "alpha_id": "R8_slot_3",
+      "beta_id": "R6_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M036",
+      "alpha_id": "R8_slot_3",
+      "beta_id": "R7_slot_3",
+      "votes": {
+        "deepseek-v4.1-flash-burst-judge": "Beta"
+      },
+      "result": "Beta"
+    }
+  ],
+  "inter_reviewer_agreement": null,
+  "evolution": {
+    "round": 1,
+    "kind": "local_burst",
+    "task_id": "cloud-burst-0e1565d451117455",
+    "base_draft_id": "D0_original",
+    "target_slots": [
+      3
+    ],
+    "winner_id": "R1_slot_3",
+    "winner_role": "R1_替换第3句",
+    "promoted": true,
+    "revision_beat_initial": true,
+    "candidates": [
+      {
+        "id": "R1_slot_3",
+        "slots": [
+          3
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "texts": [
+          "独步长堤数过雁"
+        ],
+        "qualified": true
+      },
+      {
+        "id": "R2_slot_3",
+        "slots": [
+          3
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "texts": [
+          "独上长堤看月出"
+        ],
+        "qualified": true
+      },
+      {
+        "id": "R3_slot_3",
+        "slots": [
+          3
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "texts": [
+          "缓步长堤看月出"
+        ],
+        "qualified": true
+      },
+      {
+        "id": "R4_slot_3",
+        "slots": [
+          3
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "texts": [
+          "久立滩头看落照"
+        ],
+        "qualified": true
+      },
+      {
+        "id": "R5_slot_3",
+        "slots": [
+          3
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "texts": [
+          "缓步长堤看落照"
+        ],
+        "qualified": true
+      },
+      {
+        "id": "R6_slot_3",
+        "slots": [
+          3
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "texts": [
+          "立尽黄昏看月出"
+        ],
+        "qualified": true
+      },
+      {
+        "id": "R7_slot_3",
+        "slots": [
+          3
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "texts": [
+          "立尽黄昏数过雁"
+        ],
+        "qualified": true
+      },
+      {
+        "id": "R8_slot_3",
+        "slots": [
+          3
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL"
+        ],
+        "texts": [
+          "缓步长堤拾残叶"
+        ],
+        "qualified": true
+      }
+    ],
+    "blocked_revisions": [],
+    "non_qualified_revisions": [],
+    "elite_guard": {
+      "policy": "所有通过硬校验的初稿永久保留；修改稿须在直接对决中击败全部初稿方可胜出。",
+      "initial_ids": [
+        "D0_original"
+      ],
+      "qualified_revision_ids": [
+        "R1_slot_3",
+        "R2_slot_3",
+        "R3_slot_3",
+        "R4_slot_3",
+        "R5_slot_3",
+        "R6_slot_3",
+        "R7_slot_3",
+        "R8_slot_3"
+      ],
+      "blocked_revisions": [],
+      "elite_fallback_used": false
+    },
+    "matchups": 36
+  },
+  "lineage": "C:\\Users\\HP\\Documents\\Codex\\2026-11-27\\new-chat-2\\wenxin\\poetry-cloud\\r7_cloud_evolution_lineage.jsonl",
+  "state": {
+    "schema": "wenxin-cloud-state/v1",
+    "task_id": "C702",
+    "form": "七绝",
+    "resolved_form": "七绝",
+    "variant": "平起首句不入韵",
+    "rhyme_book": "平水韵",
+    "rhyme_group": null,
+    "forbidden_chars": [],
+    "forbidden_terms": [],
+    "cues": [
+      "秋",
+      "江",
+      "灯",
+      "舟",
+      "渡",
+      "暮",
+      "客",
+      "水"
+    ],
+    "slot_count": 4,
+    "selected": "R1_slot_3",
+    "drafts": {
+      "T1": {
+        "id": "T1",
+        "role": "初始路线 T1",
+        "origin": "assembler",
+        "parent_id": null,
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n四野碧云秋日暮\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "四野碧云秋日暮",
+            "id": "S3-12",
+            "candidate_id": "S3-12",
+            "provenance": "VERBATIM_CORPUS",
+            "axis": "意象通感",
+            "source_ref": "吴潜《青玉案》",
+            "note": "逐字原引",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 2,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {
+          "lint_advisory_count": 0,
+          "lexical_diversity": 1.0,
+          "theme_coherence": 0.5375,
+          "axis_signature": [
+            "写实白描",
+            "视角反转",
+            "意象通感",
+            "用户锁定"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 1,
+            "ADAPTED_SYNTAX": 0,
+            "DERIVED_ORIGINAL": 2
+          },
+          "cue_coverage": 0.1875
+        },
+        "audit": null
+      },
+      "T2": {
+        "id": "T2",
+        "role": "初始路线 T2",
+        "origin": "assembler",
+        "parent_id": null,
+        "text": "晚风渐紧客衣薄\n对岸星窗次第浮\n四野碧云秋日暮\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风渐紧客衣薄",
+            "id": "S1-3",
+            "candidate_id": "S1-3",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "对岸星窗次第浮",
+            "id": "S2-7",
+            "candidate_id": "S2-7",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "意象通感",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "四野碧云秋日暮",
+            "id": "S3-12",
+            "candidate_id": "S3-12",
+            "provenance": "VERBATIM_CORPUS",
+            "axis": "意象通感",
+            "source_ref": "吴潜《青玉案》",
+            "note": "逐字原引",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 2,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {
+          "lint_advisory_count": 0,
+          "lexical_diversity": 1.0,
+          "theme_coherence": 0.65,
+          "axis_signature": [
+            "写实白描",
+            "意象通感",
+            "意象通感",
+            "用户锁定"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 1,
+            "ADAPTED_SYNTAX": 0,
+            "DERIVED_ORIGINAL": 2
+          },
+          "cue_coverage": 0.1875
+        },
+        "audit": null
+      },
+      "T3": {
+        "id": "T3",
+        "role": "初始路线 T3",
+        "origin": "assembler",
+        "parent_id": null,
+        "text": "滩头风急客衣薄\n隔岸星窗次第浮\n四野碧云秋日暮\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "滩头风急客衣薄",
+            "id": "S1-8",
+            "candidate_id": "S1-8",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "隔岸星窗次第浮",
+            "id": "S2-8",
+            "candidate_id": "S2-8",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "意象通感",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "四野碧云秋日暮",
+            "id": "S3-12",
+            "candidate_id": "S3-12",
+            "provenance": "VERBATIM_CORPUS",
+            "axis": "意象通感",
+            "source_ref": "吴潜《青玉案》",
+            "note": "逐字原引",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 2,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {
+          "lint_advisory_count": 0,
+          "lexical_diversity": 1.0,
+          "theme_coherence": 0.65,
+          "axis_signature": [
+            "写实白描",
+            "意象通感",
+            "意象通感",
+            "用户锁定"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 1,
+            "ADAPTED_SYNTAX": 0,
+            "DERIVED_ORIGINAL": 2
+          },
+          "cue_coverage": 0.1875
+        },
+        "audit": null
+      },
+      "D0_original": {
+        "id": "D0_original",
+        "role": "原始全篇精英锚点",
+        "origin": "burst_anchor",
+        "parent_id": "D0_original",
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n四野碧云秋日暮\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "四野碧云秋日暮",
+            "id": "S3-12",
+            "candidate_id": "S3-12",
+            "provenance": "VERBATIM_CORPUS",
+            "axis": "意象通感",
+            "source_ref": "吴潜《青玉案》",
+            "note": "逐字原引",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 2,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {},
+        "audit": {
+          "passed": true,
+          "prosody": {
+            "ok": true,
+            "status": "待人工辨读",
+            "variant": "平起首句不入韵",
+            "errors": 0,
+            "review": 2
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "forbidden": {
+            "ok": true,
+            "chars": [],
+            "terms": []
+          },
+          "reasons": []
+        }
+      },
+      "R1_slot_3": {
+        "id": "R1_slot_3",
+        "role": "局部替换 R1_slot_3",
+        "origin": "burst",
+        "parent_id": "D0_original",
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n独步长堤数过雁\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "独步长堤数过雁",
+            "id": "R1_slot_3-3",
+            "candidate_id": "R1_slot_3-3",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "独步数雁的现场动作",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 4,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {},
+        "audit": {
+          "passed": true,
+          "prosody": {
+            "ok": true,
+            "status": "待人工辨读",
+            "variant": "平起首句不入韵",
+            "errors": 0,
+            "review": 4
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "forbidden": {
+            "ok": true,
+            "chars": [],
+            "terms": []
+          },
+          "reasons": []
+        }
+      },
+      "R2_slot_3": {
+        "id": "R2_slot_3",
+        "role": "局部替换 R2_slot_3",
+        "origin": "burst",
+        "parent_id": "D0_original",
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n独上长堤看月出\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "独上长堤看月出",
+            "id": "R2_slot_3-3",
+            "candidate_id": "R2_slot_3-3",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "登堤看月的抬升",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 4,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {},
+        "audit": {
+          "passed": true,
+          "prosody": {
+            "ok": true,
+            "status": "待人工辨读",
+            "variant": "平起首句不入韵",
+            "errors": 0,
+            "review": 4
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "forbidden": {
+            "ok": true,
+            "chars": [],
+            "terms": []
+          },
+          "reasons": []
+        }
+      },
+      "R3_slot_3": {
+        "id": "R3_slot_3",
+        "role": "局部替换 R3_slot_3",
+        "origin": "burst",
+        "parent_id": "D0_original",
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n缓步长堤看月出\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "缓步长堤看月出",
+            "id": "R3_slot_3-3",
+            "candidate_id": "R3_slot_3-3",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "缓步看月的从容",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 4,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {},
+        "audit": {
+          "passed": true,
+          "prosody": {
+            "ok": true,
+            "status": "待人工辨读",
+            "variant": "平起首句不入韵",
+            "errors": 0,
+            "review": 4
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "forbidden": {
+            "ok": true,
+            "chars": [],
+            "terms": []
+          },
+          "reasons": []
+        }
+      },
+      "R4_slot_3": {
+        "id": "R4_slot_3",
+        "role": "局部替换 R4_slot_3",
+        "origin": "burst",
+        "parent_id": "D0_original",
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n久立滩头看落照\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "久立滩头看落照",
+            "id": "R4_slot_3-3",
+            "candidate_id": "R4_slot_3-3",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "久立看落照的凝望",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 4,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {},
+        "audit": {
+          "passed": true,
+          "prosody": {
+            "ok": true,
+            "status": "待人工辨读",
+            "variant": "平起首句不入韵",
+            "errors": 0,
+            "review": 4
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "forbidden": {
+            "ok": true,
+            "chars": [],
+            "terms": []
+          },
+          "reasons": []
+        }
+      },
+      "R5_slot_3": {
+        "id": "R5_slot_3",
+        "role": "局部替换 R5_slot_3",
+        "origin": "burst",
+        "parent_id": "D0_original",
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n缓步长堤看落照\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "缓步长堤看落照",
+            "id": "R5_slot_3-3",
+            "candidate_id": "R5_slot_3-3",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "缓步看落照的晚景",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 4,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {},
+        "audit": {
+          "passed": true,
+          "prosody": {
+            "ok": true,
+            "status": "待人工辨读",
+            "variant": "平起首句不入韵",
+            "errors": 0,
+            "review": 4
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "forbidden": {
+            "ok": true,
+            "chars": [],
+            "terms": []
+          },
+          "reasons": []
+        }
+      },
+      "R6_slot_3": {
+        "id": "R6_slot_3",
+        "role": "局部替换 R6_slot_3",
+        "origin": "burst",
+        "parent_id": "D0_original",
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n立尽黄昏看月出\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "立尽黄昏看月出",
+            "id": "R6_slot_3-3",
+            "candidate_id": "R6_slot_3-3",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "立尽黄昏的时间推进",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 3,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {},
+        "audit": {
+          "passed": true,
+          "prosody": {
+            "ok": true,
+            "status": "待人工辨读",
+            "variant": "平起首句不入韵",
+            "errors": 0,
+            "review": 3
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "forbidden": {
+            "ok": true,
+            "chars": [],
+            "terms": []
+          },
+          "reasons": []
+        }
+      },
+      "R7_slot_3": {
+        "id": "R7_slot_3",
+        "role": "局部替换 R7_slot_3",
+        "origin": "burst",
+        "parent_id": "D0_original",
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n立尽黄昏数过雁\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "立尽黄昏数过雁",
+            "id": "R7_slot_3-3",
+            "candidate_id": "R7_slot_3-3",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "黄昏数雁的羁旅感",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 3,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {},
+        "audit": {
+          "passed": true,
+          "prosody": {
+            "ok": true,
+            "status": "待人工辨读",
+            "variant": "平起首句不入韵",
+            "errors": 0,
+            "review": 3
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "forbidden": {
+            "ok": true,
+            "chars": [],
+            "terms": []
+          },
+          "reasons": []
+        }
+      },
+      "R8_slot_3": {
+        "id": "R8_slot_3",
+        "role": "局部替换 R8_slot_3",
+        "origin": "burst",
+        "parent_id": "D0_original",
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n缓步长堤拾残叶\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "缓步长堤拾残叶",
+            "id": "R8_slot_3-3",
+            "candidate_id": "R8_slot_3-3",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "意象通感",
+            "source_ref": "",
+            "note": "拾叶的触觉细节",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 3,
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "features": {},
+        "audit": {
+          "passed": true,
+          "prosody": {
+            "ok": true,
+            "status": "待人工辨读",
+            "variant": "平起首句不入韵",
+            "errors": 0,
+            "review": 3
+          },
+          "lint": {
+            "advisory_count": 0,
+            "high_content_repeats": 0,
+            "same_couplet_repeats": 0,
+            "rhyme_repeats": 0,
+            "high_total": 0,
+            "lexical_diversity": 1.0,
+            "repeat_threshold": 2
+          },
+          "forbidden": {
+            "ok": true,
+            "chars": [],
+            "terms": []
+          },
+          "reasons": []
+        }
+      }
+    },
+    "trajectories": [
+      {
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n四野碧云秋日暮\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "四野碧云秋日暮",
+            "id": "S3-12",
+            "candidate_id": "S3-12",
+            "provenance": "VERBATIM_CORPUS",
+            "axis": "意象通感",
+            "source_ref": "吴潜《青玉案》",
+            "note": "逐字原引",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 2,
+        "features": {
+          "lint_advisory_count": 0,
+          "lexical_diversity": 1.0,
+          "theme_coherence": 0.5375,
+          "axis_signature": [
+            "写实白描",
+            "视角反转",
+            "意象通感",
+            "用户锁定"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 1,
+            "ADAPTED_SYNTAX": 0,
+            "DERIVED_ORIGINAL": 2
+          },
+          "cue_coverage": 0.1875
+        },
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "rhyme_groups": [
+          {
+            "lines": [
+              2,
+              4
+            ],
+            "shared": [
+              "十一尤"
+            ]
+          }
+        ],
+        "pair_units": [],
+        "locked_slots": [
+          4
+        ],
+        "open_slots": [
+          1,
+          2,
+          3
+        ],
+        "id": "T1",
+        "line_texts": [
+          "晚风微冷客衣薄",
+          "万户楼光次第浮",
+          "四野碧云秋日暮",
+          "一江灯火送归舟"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 1,
+          "VERBATIM_CORPUS": 1,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 2
+        },
+        "axis_signature": [
+          "写实白描",
+          "视角反转",
+          "意象通感",
+          "用户锁定"
+        ]
+      },
+      {
+        "text": "晚风渐紧客衣薄\n对岸星窗次第浮\n四野碧云秋日暮\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风渐紧客衣薄",
+            "id": "S1-3",
+            "candidate_id": "S1-3",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "对岸星窗次第浮",
+            "id": "S2-7",
+            "candidate_id": "S2-7",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "意象通感",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "四野碧云秋日暮",
+            "id": "S3-12",
+            "candidate_id": "S3-12",
+            "provenance": "VERBATIM_CORPUS",
+            "axis": "意象通感",
+            "source_ref": "吴潜《青玉案》",
+            "note": "逐字原引",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 2,
+        "features": {
+          "lint_advisory_count": 0,
+          "lexical_diversity": 1.0,
+          "theme_coherence": 0.65,
+          "axis_signature": [
+            "写实白描",
+            "意象通感",
+            "意象通感",
+            "用户锁定"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 1,
+            "ADAPTED_SYNTAX": 0,
+            "DERIVED_ORIGINAL": 2
+          },
+          "cue_coverage": 0.1875
+        },
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "rhyme_groups": [
+          {
+            "lines": [
+              2,
+              4
+            ],
+            "shared": [
+              "十一尤"
+            ]
+          }
+        ],
+        "pair_units": [],
+        "locked_slots": [
+          4
+        ],
+        "open_slots": [
+          1,
+          2,
+          3
+        ],
+        "id": "T2",
+        "line_texts": [
+          "晚风渐紧客衣薄",
+          "对岸星窗次第浮",
+          "四野碧云秋日暮",
+          "一江灯火送归舟"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 1,
+          "VERBATIM_CORPUS": 1,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 2
+        },
+        "axis_signature": [
+          "写实白描",
+          "意象通感",
+          "意象通感",
+          "用户锁定"
+        ]
+      },
+      {
+        "text": "滩头风急客衣薄\n隔岸星窗次第浮\n四野碧云秋日暮\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "滩头风急客衣薄",
+            "id": "S1-8",
+            "candidate_id": "S1-8",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "隔岸星窗次第浮",
+            "id": "S2-8",
+            "candidate_id": "S2-8",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "意象通感",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "四野碧云秋日暮",
+            "id": "S3-12",
+            "candidate_id": "S3-12",
+            "provenance": "VERBATIM_CORPUS",
+            "axis": "意象通感",
+            "source_ref": "吴潜《青玉案》",
+            "note": "逐字原引",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 2,
+        "features": {
+          "lint_advisory_count": 0,
+          "lexical_diversity": 1.0,
+          "theme_coherence": 0.65,
+          "axis_signature": [
+            "写实白描",
+            "意象通感",
+            "意象通感",
+            "用户锁定"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 1,
+            "ADAPTED_SYNTAX": 0,
+            "DERIVED_ORIGINAL": 2
+          },
+          "cue_coverage": 0.1875
+        },
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "rhyme_groups": [
+          {
+            "lines": [
+              2,
+              4
+            ],
+            "shared": [
+              "十一尤"
+            ]
+          }
+        ],
+        "pair_units": [],
+        "locked_slots": [
+          4
+        ],
+        "open_slots": [
+          1,
+          2,
+          3
+        ],
+        "id": "T3",
+        "line_texts": [
+          "滩头风急客衣薄",
+          "隔岸星窗次第浮",
+          "四野碧云秋日暮",
+          "一江灯火送归舟"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 1,
+          "VERBATIM_CORPUS": 1,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 2
+        },
+        "axis_signature": [
+          "写实白描",
+          "意象通感",
+          "意象通感",
+          "用户锁定"
+        ]
+      }
+    ],
+    "slot_drawers": {
+      "1": [
+        {
+          "id": "S1-3",
+          "candidate_id": "S1-3",
+          "text": "晚风渐紧客衣薄",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 4,
+          "selected_in": [
+            "T2"
+          ],
+          "count": 4
+        },
+        {
+          "id": "S1-4",
+          "candidate_id": "S1-4",
+          "text": "晚风微冷客衣薄",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 4,
+          "selected_in": [
+            "T1"
+          ],
+          "count": 4
+        },
+        {
+          "id": "S1-5",
+          "candidate_id": "S1-5",
+          "text": "霜风渐紧客衣薄",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 4,
+          "selected_in": [],
+          "count": 4
+        },
+        {
+          "id": "S1-8",
+          "candidate_id": "S1-8",
+          "text": "滩头风急客衣薄",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 4,
+          "selected_in": [
+            "T3"
+          ],
+          "count": 4
+        },
+        {
+          "id": "S1-9",
+          "candidate_id": "S1-9",
+          "text": "芦花风起客衣薄",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 4,
+          "selected_in": [],
+          "count": 4
+        }
+      ],
+      "2": [
+        {
+          "id": "S2-10",
+          "candidate_id": "S2-10",
+          "text": "万户楼光次第浮",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "视角反转",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 6,
+          "selected_in": [
+            "T1"
+          ],
+          "count": 6
+        },
+        {
+          "id": "S2-5",
+          "candidate_id": "S2-5",
+          "text": "十里楼台次第浮",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "视角反转",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 6,
+          "selected_in": [],
+          "count": 6
+        },
+        {
+          "id": "S2-7",
+          "candidate_id": "S2-7",
+          "text": "对岸星窗次第浮",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 5,
+          "selected_in": [
+            "T2"
+          ],
+          "count": 5
+        },
+        {
+          "id": "S2-8",
+          "candidate_id": "S2-8",
+          "text": "隔岸星窗次第浮",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 5,
+          "selected_in": [
+            "T3"
+          ],
+          "count": 5
+        }
+      ],
+      "3": [
+        {
+          "id": "S3-12",
+          "candidate_id": "S3-12",
+          "text": "四野碧云秋日暮",
+          "provenance": "VERBATIM_CORPUS",
+          "axis": "意象通感",
+          "source_ref": "吴潜《青玉案》",
+          "note": "逐字原引",
+          "locked": false,
+          "poems": 22,
+          "selected_in": [
+            "T1",
+            "T2",
+            "T3"
+          ],
+          "count": 22
+        }
+      ],
+      "4": [
+        {
+          "id": "SEED-4",
+          "candidate_id": "SEED-4",
+          "text": "一江灯火送归舟",
+          "provenance": "USER_SEED",
+          "axis": "用户锁定",
+          "source_ref": "user_seed_lines",
+          "note": "lock_mode=exact",
+          "locked": true,
+          "poems": 22,
+          "selected_in": [
+            "T1",
+            "T2",
+            "T3"
+          ],
+          "count": 22
+        }
+      ]
+    },
+    "filter_stats": {
+      "candidates_line": 36,
+      "candidates_pair": 0,
+      "forbidden_rejected": 0,
+      "width_rejected": 0,
+      "prosody_line_rejected": 0,
+      "season_time_pruned": 0,
+      "theme_domain_pruned": 0,
+      "variant_rhyme_pruned": 0,
+      "beam_pruned": 784,
+      "final_prosody_rejected": 0,
+      "lint_strict_rejected": 42
+    },
+    "theoretical_combinations": 1728,
+    "available_combinations": 1728,
+    "evaluated_combinations": 64,
+    "hard_passed_count": 22,
+    "feasible": true,
+    "lint_relaxed": false,
+    "diversity": {
+      "open_slots": [
+        1,
+        2,
+        3
+      ],
+      "pairwise": [
+        {
+          "pair": "T1-T2",
+          "different_open_slots": 2,
+          "open_slots": 3,
+          "ratio": 0.6667
+        },
+        {
+          "pair": "T1-T3",
+          "different_open_slots": 2,
+          "open_slots": 3,
+          "ratio": 0.6667
+        },
+        {
+          "pair": "T2-T3",
+          "different_open_slots": 2,
+          "open_slots": 3,
+          "ratio": 0.6667
+        }
+      ],
+      "min_open_slot_difference": 0.6667,
+      "threshold": 0.5,
+      "diversity_satisfied": true,
+      "relaxed": false,
+      "axes_covered": [
+        "写实白描",
+        "意象通感",
+        "用户锁定",
+        "视角反转"
+      ]
+    },
+    "warnings": [],
+    "evolution": [
+      {
+        "round": 1,
+        "kind": "local_burst",
+        "task_id": "cloud-burst-0e1565d451117455",
+        "base_draft_id": "D0_original",
+        "target_slots": [
+          3
+        ],
+        "winner_id": "R1_slot_3",
+        "winner_role": "R1_替换第3句",
+        "promoted": true,
+        "revision_beat_initial": true,
+        "candidates": [
+          {
+            "id": "R1_slot_3",
+            "slots": [
+              3
+            ],
+            "provenance": [
+              "DERIVED_ORIGINAL"
+            ],
+            "texts": [
+              "独步长堤数过雁"
+            ],
+            "qualified": true
+          },
+          {
+            "id": "R2_slot_3",
+            "slots": [
+              3
+            ],
+            "provenance": [
+              "DERIVED_ORIGINAL"
+            ],
+            "texts": [
+              "独上长堤看月出"
+            ],
+            "qualified": true
+          },
+          {
+            "id": "R3_slot_3",
+            "slots": [
+              3
+            ],
+            "provenance": [
+              "DERIVED_ORIGINAL"
+            ],
+            "texts": [
+              "缓步长堤看月出"
+            ],
+            "qualified": true
+          },
+          {
+            "id": "R4_slot_3",
+            "slots": [
+              3
+            ],
+            "provenance": [
+              "DERIVED_ORIGINAL"
+            ],
+            "texts": [
+              "久立滩头看落照"
+            ],
+            "qualified": true
+          },
+          {
+            "id": "R5_slot_3",
+            "slots": [
+              3
+            ],
+            "provenance": [
+              "DERIVED_ORIGINAL"
+            ],
+            "texts": [
+              "缓步长堤看落照"
+            ],
+            "qualified": true
+          },
+          {
+            "id": "R6_slot_3",
+            "slots": [
+              3
+            ],
+            "provenance": [
+              "DERIVED_ORIGINAL"
+            ],
+            "texts": [
+              "立尽黄昏看月出"
+            ],
+            "qualified": true
+          },
+          {
+            "id": "R7_slot_3",
+            "slots": [
+              3
+            ],
+            "provenance": [
+              "DERIVED_ORIGINAL"
+            ],
+            "texts": [
+              "立尽黄昏数过雁"
+            ],
+            "qualified": true
+          },
+          {
+            "id": "R8_slot_3",
+            "slots": [
+              3
+            ],
+            "provenance": [
+              "DERIVED_ORIGINAL"
+            ],
+            "texts": [
+              "缓步长堤拾残叶"
+            ],
+            "qualified": true
+          }
+        ],
+        "blocked_revisions": [],
+        "non_qualified_revisions": [],
+        "elite_guard": {
+          "policy": "所有通过硬校验的初稿永久保留；修改稿须在直接对决中击败全部初稿方可胜出。",
+          "initial_ids": [
+            "D0_original"
+          ],
+          "qualified_revision_ids": [
+            "R1_slot_3",
+            "R2_slot_3",
+            "R3_slot_3",
+            "R4_slot_3",
+            "R5_slot_3",
+            "R6_slot_3",
+            "R7_slot_3",
+            "R8_slot_3"
+          ],
+          "blocked_revisions": [],
+          "elite_fallback_used": false
+        },
+        "matchups": 36
+      }
+    ]
+  }
+}

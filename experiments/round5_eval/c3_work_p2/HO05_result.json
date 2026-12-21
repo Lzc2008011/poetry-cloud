@@ -1,0 +1,145 @@
+{
+  "schema": "wenxin-tournament-result/v1",
+  "task_id": "HO05",
+  "form": "临江仙/贺铸体",
+  "winner_id": "D1_clean",
+  "winner_role": "D1_clean",
+  "winner_text": "长夜病床人不寐\n孤灯照壁微明\n听残药滴数寒声\n静聆余响落\n袖冷一灯青\n一线青白穿帘隙\n悄然帘外风清\n悬瓶见底漏初停\n回头眠已稳\n天外一痕星",
+  "winner_is_initial": true,
+  "revision_beat_initial": false,
+  "standings": [
+    {
+      "id": "D1_clean",
+      "role": "D1_clean",
+      "is_initial": true,
+      "wins": 3,
+      "losses": 0,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 2,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": 3,
+      "win_rate": 1.0,
+      "beat_all_initials": false
+    },
+    {
+      "id": "R1_surgical",
+      "role": "R1_surgical",
+      "is_initial": false,
+      "wins": 2,
+      "losses": 1,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 2,
+      "initial_losses": 1,
+      "initial_ties": 0,
+      "copeland": 1,
+      "win_rate": 0.666667,
+      "beat_all_initials": false
+    },
+    {
+      "id": "D3_alt",
+      "role": "D3_alt",
+      "is_initial": true,
+      "wins": 1,
+      "losses": 2,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 1,
+      "initial_losses": 1,
+      "initial_ties": 0,
+      "copeland": -1,
+      "win_rate": 0.333333,
+      "beat_all_initials": false
+    },
+    {
+      "id": "D2_gated",
+      "role": "D2_gated",
+      "is_initial": true,
+      "wins": 0,
+      "losses": 3,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 0,
+      "initial_losses": 2,
+      "initial_ties": 0,
+      "copeland": -3,
+      "win_rate": 0.0,
+      "beat_all_initials": false
+    }
+  ],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "D2_gated",
+      "beta_id": "D1_clean",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "D3_alt",
+      "beta_id": "D1_clean",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "R1_surgical",
+      "beta_id": "D1_clean",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "D3_alt",
+      "beta_id": "D2_gated",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "R1_surgical",
+      "beta_id": "D2_gated",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "D3_alt",
+      "beta_id": "R1_surgical",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    }
+  ],
+  "reviewers": [
+    "deepseek-v4.1-flash-internal-judge"
+  ],
+  "inter_reviewer_agreement": null,
+  "agreement_details": [],
+  "elite_guard": {
+    "policy": "所有通过硬校验的初稿永久保留；修改稿须在直接对决中击败全部初稿方可胜出。",
+    "initial_ids": [
+      "D1_clean",
+      "D2_gated",
+      "D3_alt"
+    ],
+    "qualified_revision_ids": [],
+    "blocked_revisions": [],
+    "elite_fallback_used": true
+  },
+  "lineage": "C:\\Users\\HP\\Documents\\Codex\\2026-11-27\\new-chat-2\\wenxin\\poetry-cloud\\c3_lineage_holdout8.jsonl"
+}

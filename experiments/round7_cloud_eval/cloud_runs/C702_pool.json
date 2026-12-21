@@ -1,0 +1,321 @@
+{
+  "task_id": "C702",
+  "form": "七绝",
+  "variant": "平起首句不入韵",
+  "rhyme_book": "平水韵",
+  "cues": [
+    "秋",
+    "江",
+    "灯",
+    "舟",
+    "渡",
+    "暮",
+    "客",
+    "水"
+  ],
+  "forbidden_chars": [],
+  "forbidden_terms": [],
+  "user_seed_lines": [
+    {
+      "slot": 4,
+      "text": "一江灯火送归舟",
+      "lock_mode": "exact"
+    }
+  ],
+  "slot_candidates": {
+    "1": [
+      {
+        "id": "S1-1",
+        "text": "楚天秋晚雁初过",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-2",
+        "text": "暮天云薄雁声急",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-3",
+        "text": "晚风渐紧客衣薄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-4",
+        "text": "晚风微冷客衣薄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-5",
+        "text": "霜风渐紧客衣薄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-6",
+        "text": "客中时序惊秋晚",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-7",
+        "text": "他乡节物惊秋晚",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-8",
+        "text": "滩头风急客衣薄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-9",
+        "text": "芦花风起客衣薄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-10",
+        "text": "荻花风起雁声急",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-11",
+        "text": "渡头风起雁声急",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-12",
+        "text": "暮云低压雁声急",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "2": [
+      {
+        "id": "S2-1",
+        "text": "对岸窗光次第流",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "写实白描",
+        "source_ref": "薛季宣《雨後憶龍翔寺》「燈火層層到客舟」句法骨架",
+        "note": "窗光次第的推进骨架"
+      },
+      {
+        "id": "S2-2",
+        "text": "隔岸千窗次第流",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-3",
+        "text": "万户窗光次第流",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-4",
+        "text": "满岸窗光次第流",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-5",
+        "text": "十里楼台次第浮",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-6",
+        "text": "两岸窗光次第流",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-7",
+        "text": "对岸星窗次第浮",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-8",
+        "text": "隔岸星窗次第浮",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-9",
+        "text": "千户窗光次第流",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-10",
+        "text": "万户楼光次第浮",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-11",
+        "text": "寒菊年年照暮秋",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "写实白描",
+        "source_ref": "劉兼《重陽感懷》",
+        "note": "逐字原引"
+      },
+      {
+        "id": "S2-12",
+        "text": "客裏情懷更晚秋",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "视角反转",
+        "source_ref": "朱繼芳《和顔長官百詠 客路 其五》",
+        "note": "逐字原引"
+      }
+    ],
+    "3": [
+      {
+        "id": "S3-1",
+        "text": "独步长堤数过雁",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-2",
+        "text": "独上长堤看月出",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-3",
+        "text": "缓步长堤看月出",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-4",
+        "text": "久立滩头看落照",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-5",
+        "text": "缓步长堤看落照",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-6",
+        "text": "立尽黄昏看月出",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-7",
+        "text": "立尽黄昏数过雁",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-8",
+        "text": "缓步长堤拾残叶",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-9",
+        "text": "缓步长堤拾红叶",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-10",
+        "text": "独步长堤拾黄叶",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-11",
+        "text": "独步长堤数征雁",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-12",
+        "text": "四野碧云秋日暮",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "意象通感",
+        "source_ref": "吴潜《青玉案》",
+        "note": "逐字原引"
+      }
+    ]
+  }
+}

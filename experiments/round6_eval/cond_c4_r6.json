@@ -1,0 +1,100 @@
+{
+  "condition": "C4_isolated_2branch",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+  "drafts": [
+    {
+      "task_id": "H6B01",
+      "form": "五律",
+      "text": "剪声才贴耳，白雾绕巾生。镜里鬓丝细，梳边雪屑轻。门开天已暮，巷暗一灯明。领口薄寒入，长街树影清。",
+      "c4_selected_branch": "B2"
+    },
+    {
+      "task_id": "H6B02",
+      "text": "独趁清明回故宅，荒苔没径认颓垣。\n梁间蛛网悬空屋，砖缝榴枝守废园。\n指腹轻摩残墨浅，高低几道尚留痕。\n迁期已报浑无绪，临去还扃一院门。",
+      "gate_mode": "NO_CARD_NEEDED",
+      "gate_card": null,
+      "gate_score": 5.02,
+      "register_guard_applied": false,
+      "lint_clean": true,
+      "lint_notes": "form/lint.py: 零实词重字、零同联重字、零重韵；门框刻痕以残墨、高低几道贯通今昔，尾联以掩门动作收束，情感克制。",
+      "prosody": "七律·仄起首句不入韵，平水韵上平十三元（垣/园/痕/门）",
+      "c4_selected_branch": "B1"
+    },
+    {
+      "task_id": "H6B03",
+      "text": "梅雨初来天欲暮，伞影匆匆，满架潮香聚。\n四壁惟闻翻页语，渐收窗外潇潇住。\n掩卷推门风一路，积水初平，镜底涵橙处。\n隔巷饼炉灯已吐，一团暖晕遥相顾。",
+      "gate_mode": "NO_CARD_NEEDED",
+      "gate_card": null,
+      "gate_score": 4.92,
+      "register_guard_applied": false,
+      "lint_clean": true,
+      "lint_notes": "form/lint.py: 零实词重字、零重韵（叠字匆匆/潇潇为有意叠用）；过片掩卷推门完成屋内静候到雨歇入暮街的切换。",
+      "prosody": "蝶恋花/冯延巳体 60 字，词林正韵第四部仄韵（暮/聚/语/住/路/处/吐/顾）",
+      "c4_selected_branch": "B1"
+    },
+    {
+      "task_id": "H6B04",
+      "form": "满江红/柳永体",
+      "text": "霜落长洲，潮打锈桩声未息。临废埠上西风急，晚天寒色。巨舶拖烟云欲暮，新桥跨浪秋空窄。听汽笛声乍散空濛，无人迹。记年少，渔火出，风乍起，芦花白。父携儿手立，渡轮吹笛。慢渡摇波江面阔，父言对岸灯如织。认旧码头已没寒汀，烟波寂。",
+      "c4_selected_branch": "B2"
+    },
+    {
+      "task_id": "H6B05",
+      "text": "野曠天低樹，依稀荻岸舟。\n夜寒江水黑，万弩落潮头。",
+      "gate_mode": "TOOL_REDIRECT",
+      "gate_card": null,
+      "redirect_tool": "poetry-cloud/cli.py cento",
+      "cento_params": {
+        "beam_width": 28,
+        "top_k": 8,
+        "cue_sets": [
+          "寒,江,夜,舟,潮",
+          "江,夜,泊,孤,舟"
+        ],
+        "lock": "1:野曠天低樹",
+        "exclude_title": "宿建德江"
+      },
+      "lint_clean": true,
+      "lint_notes": "20 字全部互异（零跨句重字）；四句均逐字取自本地唐宋语料库，非锁定句不取《宿建德江》。",
+      "prosody": "五绝·仄起首句不入韵，平水韵下平十一尤（舟/头）",
+      "sources": [
+        {
+          "slot": 1,
+          "line": "野曠天低樹",
+          "author": "孟浩然",
+          "title": "宿建德江",
+          "corpus": "全唐诗/poet.tang.7000.json",
+          "note": "题面锁定原句"
+        },
+        {
+          "slot": 2,
+          "line": "依稀荻岸舟",
+          "author": "薛季宣",
+          "title": "袁口舟行值雨",
+          "corpus": "全唐诗/poet.song.154000.json"
+        },
+        {
+          "slot": 3,
+          "line": "夜寒江水黑",
+          "author": "范成大",
+          "title": "湘江怨",
+          "corpus": "全唐诗/poet.song.137000.json"
+        },
+        {
+          "slot": 4,
+          "line": "万弩落潮头",
+          "author": "刘辰翁",
+          "title": "唐多令",
+          "corpus": "宋词/ci.song.17000.json"
+        }
+      ],
+      "c4_selected_branch": "B1"
+    },
+    {
+      "task_id": "H6B06",
+      "form": "歌行",
+      "text": "十一点钟郊外站，铁牌摇响入寒更。长椅一条霜气重，二十分钟未见灯。裹衣欲作徒步计，风透衣缝粟暗生。回望来路无人影，咬牙欲步向城行。忽有微明浮拐角，两束昏黄破夜长。公交缓缓靠牌停，门滑开时泄暖光。扑面微温尘味起，上车投币坐空厢。呵气窗边生薄雾，车动街灯过眼凉。",
+      "c4_selected_branch": "B2"
+    }
+  ]
+}

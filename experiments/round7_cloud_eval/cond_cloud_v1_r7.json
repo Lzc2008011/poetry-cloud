@@ -1,0 +1,69 @@
+{
+  "benchmark_id": "wenxin-cloud6-r7-v1",
+  "condition": "Cloud_v1",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max) + poetry-cloud v1.0",
+  "drafts": [
+    {
+      "task_id": "C701",
+      "form": "五绝",
+      "text": "夜深书案冷\n寒气隔窗生\n启牖纳星斗\n灯前万籁清",
+      "winner_id": "R1_slot_3",
+      "promoted": true,
+      "target_slots": [
+        3
+      ]
+    },
+    {
+      "task_id": "C702",
+      "form": "七绝",
+      "text": "晚风微冷客衣薄\n万户楼光次第浮\n独步长堤数过雁\n一江灯火送归舟",
+      "winner_id": "R1_slot_3",
+      "promoted": true,
+      "target_slots": [
+        3
+      ]
+    },
+    {
+      "task_id": "C703",
+      "form": "五律",
+      "text": "雨歇檐声断\n摊书拂旧尘\n掀篷初散湿\n披帙暗生春\n叶染前年露\n诗题隔世人\n长街风乍起\n一树绿痕新",
+      "winner_id": "R2_slot_3-4",
+      "promoted": true,
+      "target_slots": [
+        3,
+        4
+      ]
+    },
+    {
+      "task_id": "C704",
+      "form": "临江仙/贺铸体",
+      "text": "散场铃响长廊静\n书翻半页秋声\n半年灯火彻宵明\n不知归路远\n一路晚风清\n忽觉肩头轻几许\n此时眉上风轻\n归途暮色渐凉生\n满庭黄叶落\n斜照赴归程",
+      "winner_id": "D0_original",
+      "promoted": false,
+      "target_slots": [
+        6
+      ]
+    },
+    {
+      "task_id": "C705",
+      "form": "七绝",
+      "text": "独凭木栈听风起\n水浅残茎半已黄\n荷葉無多秋事晚\n一灯初上认归航",
+      "winner_id": "D0_original",
+      "promoted": false,
+      "target_slots": [
+        4
+      ]
+    },
+    {
+      "task_id": "C706",
+      "form": "五律",
+      "text": "站台风色紧\n挥手入车厢\n汽笛惊寒雾\n残灯照铁梁\n隔窗人影淡\n轨外雪痕长\n回望家山黑\n凝眸月似霜",
+      "winner_id": "R5_slot_5-6",
+      "promoted": true,
+      "target_slots": [
+        5,
+        6
+      ]
+    }
+  ]
+}

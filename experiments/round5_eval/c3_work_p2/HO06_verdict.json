@@ -1,0 +1,35 @@
+{
+  "reviewer": "deepseek-v4.1-flash-internal-judge",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "winner": "Beta",
+      "reason": "Beta 今昔交织，'人何往'一问最恸，结以铁笛余响；Alpha 云、远山、祖父叠见，且下片尽滞回忆，收势稍弱。"
+    },
+    {
+      "matchup_id": "M002",
+      "winner": "Alpha",
+      "reason": "Alpha 今—昔—今结构完整、语言自然；Beta 春风、犹、旧各三见，'犹有鸟啼中'一句尤涩。"
+    },
+    {
+      "matchup_id": "M003",
+      "winner": "Alpha",
+      "reason": "Alpha 以'山青如故'应上'山依旧'，物是人非之痛层层加重；'炊烟'与'烟雨'重烟字，'独剩'亦欠妥帖。"
+    },
+    {
+      "matchup_id": "M004",
+      "winner": "Alpha",
+      "reason": "Alpha 下片'忽今日''见飞龙'转得峭拔，'一笛过前峰'悠然收束；Beta 终篇仍留忆旧，未回当下。"
+    },
+    {
+      "matchup_id": "M005",
+      "winner": "Alpha",
+      "reason": "两本皆以风筝祖父为骨，Alpha 语脉顺畅、结句铁笛回响切题；Beta 云字四出、'立风清'凑句。"
+    },
+    {
+      "matchup_id": "M006",
+      "winner": "Alpha",
+      "reason": "Alpha 清明时令与高铁穿塍对照自然、通篇匀净；Beta 春风三叠、犹字三用，词面见窘。"
+    }
+  ]
+}

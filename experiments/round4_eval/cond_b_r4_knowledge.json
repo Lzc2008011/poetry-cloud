@@ -1,0 +1,109 @@
+{
+  "condition": "B_r4_knowledge_enhanced",
+  "model": "gpt-6.1-sol",
+  "knowledge_sources": [
+    "round4/studies/close-pairs-r4.jsonl",
+    "round4/mining/wenxin_knowledge.sqlite3"
+  ],
+  "submissions": [
+    {
+      "task_id": "OE01",
+      "poem": "冬夜灯全灭，扶栏未敢跻。\n廊灯才泛绿，转角见层梯。",
+      "author_notes": "P17以实在的泛绿、照见转移视线，P20将廊端远光收回脚下阶梯。借“忽”多居篇中的线索安排第三句变化，不另堆幽冷词。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE02",
+      "poem": "同抬纸匣下层楼，返室持匙又举眸。\n课表揭来墙更白，杯痕还在等谁收。",
+      "author_notes": "借P16元稹处理遗物时的例外停顿，钥匙在手而先举眸；P20收紧至杯印。将“犹”的残留关系化为“还在”，让墙白与杯痕接住离宿。",
+      "readings": {
+        "3:6": {
+          "tone": "去声",
+          "group": "二十四敬",
+          "evidence": "更白：更加白，程度副词，读gèng。"
+        },
+        "4:7": {
+          "tone": "下平声",
+          "group": "十一尤",
+          "evidence": "收拾、收去杯痕，读shōu。"
+        }
+      },
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE03",
+      "poem": "秋雨黄昏歇，江边候晚航。\n船灯辞彼岸，阶水照吾裳。\n棹影随波近，灯痕逐级长。\n末船今已到，回首水茫茫。",
+      "author_notes": "借P13王湾的空间与时间推进：彼岸离舟、此岸候人，继以棹近、光上阶。两中联按物象—动作—所及相对；依据意象多在中段展开的统计，让灯水承担推进。",
+      "readings": {
+        "6:5": {
+          "tone": "下平声",
+          "group": "七阳",
+          "evidence": "灯影延长，长短之长，读cháng。"
+        }
+      },
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE08",
+      "poem": "玉露初零秋夜永，扁舟泊在荻花边。\n征衫有淚歸無計，夜半鐘聲到客船。",
+      "author_notes": "P20由秋夜收至耳畔。各句本地记录（fp前12位）：①蔡伸《浣溪沙》267539557200；②王谌《渔父词・渔父》0a63872b3fa5；③吕南公《得乡信》0003fddf811f；④张继《枫桥夜泊》5e7e0b65e7ab。",
+      "readings": {
+        "2:6": {
+          "tone": "下平声",
+          "group": "六麻",
+          "evidence": "荻花之花，名词，读huā。"
+        }
+      },
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE09",
+      "poem": "拦君收火种，坐定莫轻捐。\n一榜纵无名，何曾废二年。\n错处须重辨，疑端尚可研。\n今宵灰尽后，何据改新篇。",
+      "author_notes": "八句五古，偶句押先韵。借P15杜牧以具体后果反驳成见、P19以证据撑住翻案：一次落选无权废除两年，焚稿更断订正依据。不用统计中的惯常悲景收尾，以反问作结。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE10",
+      "poem": "书楼铃响冷风收，屏暗方惊倦影浮。\n刷卡推门阶尚湿，雨余凉意上眉头。",
+      "author_notes": "借P16陆游以日常动作反衬疲倦，P17用暗、浮交代黑屏映面；P20收回眉头，让雨后凉意回应屏中倦容。将枢纽词线索落实为“方惊”的认知变化。",
+      "readings": {
+        "1:7": {
+          "tone": "下平声",
+          "group": "十一尤",
+          "evidence": "冷风收：冷气停收，读shōu。"
+        },
+        "2:2": {
+          "tone": "去声",
+          "group": "二十八勘",
+          "evidence": "屏幕暗去，明暗之暗，读àn。"
+        },
+        "2:7": {
+          "tone": "下平声",
+          "group": "十一尤",
+          "evidence": "浮现之浮，采用本地平水韵十一尤读。"
+        }
+      },
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2783 @@
+{
+  "engine": "wenxin-poetry-cloud/R7-W1",
+  "requested_form": "五律",
+  "blueprint": {
+    "engine": "wenxin-poetry-cloud/R7-W1",
+    "requested_form": "五律",
+    "form": "五律",
+    "variant": "仄起首句不入韵",
+    "variant_short": "仄起首句不入韵",
+    "book": "平水韵",
+    "kind": "poem",
+    "is_ci": false,
+    "is_gexing": false,
+    "mode": "cloud_compose",
+    "scene": null,
+    "emotion": null,
+    "cues": [
+      "春",
+      "雨",
+      "书",
+      "纸",
+      "叶",
+      "诗",
+      "旧",
+      "风"
+    ],
+    "style_author": null,
+    "forbidden_chars": [],
+    "forbidden_terms": [
+      "时光",
+      "岁月",
+      "缘分"
+    ],
+    "rhyme_group": null,
+    "inferred_rhyme_groups": {},
+    "effective_rhyme_groups": {
+      "1": []
+    },
+    "line_count": 8,
+    "user_seed_lines": [],
+    "slots": [
+      {
+        "slot": 1,
+        "unit_label": "首联上",
+        "char_len": 5,
+        "tone_pattern": "中仄中平仄",
+        "tone_alternatives": [
+          "中仄中平仄"
+        ],
+        "is_rhyme": false,
+        "rhyme_group_idx": null,
+        "repeat_of": null,
+        "locked_seed": null
+      },
+      {
+        "slot": 2,
+        "unit_label": "首联下",
+        "char_len": 5,
+        "tone_pattern": "平平仄仄平",
+        "tone_alternatives": [
+          "平平仄仄平",
+          "仄平平仄平"
+        ],
+        "is_rhyme": true,
+        "rhyme_group_idx": 1,
+        "repeat_of": null,
+        "locked_seed": null
+      },
+      {
+        "slot": 3,
+        "unit_label": "颔联上",
+        "char_len": 5,
+        "tone_pattern": "中平平仄仄",
+        "tone_alternatives": [
+          "中平平仄仄",
+          "平平仄平仄"
+        ],
+        "is_rhyme": false,
+        "rhyme_group_idx": null,
+        "repeat_of": null,
+        "locked_seed": null
+      },
+      {
+        "slot": 4,
+        "unit_label": "颔联下",
+        "char_len": 5,
+        "tone_pattern": "中仄仄平平",
+        "tone_alternatives": [
+          "中仄仄平平"
+        ],
+        "is_rhyme": true,
+        "rhyme_group_idx": 1,
+        "repeat_of": null,
+        "locked_seed": null
+      },
+      {
+        "slot": 5,
+        "unit_label": "颈联上",
+        "char_len": 5,
+        "tone_pattern": "中仄中平仄",
+        "tone_alternatives": [
+          "中仄中平仄"
+        ],
+        "is_rhyme": false,
+        "rhyme_group_idx": null,
+        "repeat_of": null,
+        "locked_seed": null
+      },
+      {
+        "slot": 6,
+        "unit_label": "颈联下",
+        "char_len": 5,
+        "tone_pattern": "平平仄仄平",
+        "tone_alternatives": [
+          "平平仄仄平",
+          "仄平平仄平"
+        ],
+        "is_rhyme": true,
+        "rhyme_group_idx": 1,
+        "repeat_of": null,
+        "locked_seed": null
+      },
+      {
+        "slot": 7,
+        "unit_label": "尾联上",
+        "char_len": 5,
+        "tone_pattern": "中平平仄仄",
+        "tone_alternatives": [
+          "中平平仄仄",
+          "平平仄平仄"
+        ],
+        "is_rhyme": false,
+        "rhyme_group_idx": null,
+        "repeat_of": null,
+        "locked_seed": null
+      },
+      {
+        "slot": 8,
+        "unit_label": "尾联下",
+        "char_len": 5,
+        "tone_pattern": "中仄仄平平",
+        "tone_alternatives": [
+          "中仄仄平平"
+        ],
+        "is_rhyme": true,
+        "rhyme_group_idx": 1,
+        "repeat_of": null,
+        "locked_seed": null
+      }
+    ]
+  },
+  "corpus_line_cloud": {
+    "provenance": "VERBATIM_CORPUS",
+    "lines_per_slot": 20,
+    "query_group_count": 2,
+    "total_lines": 160,
+    "groups": [
+      {
+        "char_len": 5,
+        "is_rhyme": false,
+        "rhyme_groups": [],
+        "polarities": [],
+        "slots": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "pool": 2500,
+        "rhyme_chars": 0
+      },
+      {
+        "char_len": 5,
+        "is_rhyme": true,
+        "rhyme_groups": [],
+        "polarities": [],
+        "slots": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "pool": 2500,
+        "rhyme_chars": 0
+      }
+    ],
+    "slots": {
+      "1": {
+        "slot": 1,
+        "unit_label": "首联上",
+        "char_len": 5,
+        "is_rhyme": false,
+        "rhyme_group_idx": null,
+        "rhyme_groups": [],
+        "locked": false,
+        "locked_seed": null,
+        "lines": [
+          {
+            "text": "淇上春風漲",
+            "author": "李嘉祐",
+            "title": "春日淇上作",
+            "line_id": 335,
+            "work_id": 36,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "自倚春風暖",
+            "author": "梅堯臣",
+            "title": "依韻和師直仲春雪中馬上",
+            "line_id": 4071,
+            "work_id": 458,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "故是春風起",
+            "author": "劉辰翁",
+            "title": "春景 風起春燈亂",
+            "line_id": 12738,
+            "work_id": 1439,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風雨寒垂點",
+            "author": "韓淲",
+            "title": "次韵昌甫九峰留詩  其二",
+            "line_id": 12782,
+            "work_id": 1444,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "剝落久風雨",
+            "author": "戴栩",
+            "title": "後園老梅爲園丁斧而薪之有所存者直幹危梢耳近亦放三四花吁嗟梅兮生非其地儻移在離騷園中肯作如是觀耶故詩以弔之",
+            "line_id": 13619,
+            "work_id": 1549,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "朝出被風雨",
+            "author": "沈遘",
+            "title": "和江鄰幾送文丞相還游普安院",
+            "line_id": 14636,
+            "work_id": 1669,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "未解吟風雨",
+            "author": "釋寶曇",
+            "title": "龍孫",
+            "line_id": 15623,
+            "work_id": 1767,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "十日學書紙",
+            "author": "方一夔",
+            "title": "寄友直借古書",
+            "line_id": 15628,
+            "work_id": 1768,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "陰靈吼風雨",
+            "author": "楊傑",
+            "title": "古鑑謠",
+            "line_id": 17584,
+            "work_id": 1981,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "不受春風吹",
+            "author": "于石",
+            "title": "擬古",
+            "line_id": 18466,
+            "work_id": 2062,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "徑雨喧風籜",
+            "author": "孫覿",
+            "title": "自崇仁趨新淦凡四夕乃至一寓道觀三止僧舍皆留一夕而去賦小詩記之 栖霞觀觀在麻嶺下",
+            "line_id": 23292,
+            "work_id": 2588,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "西風一紙書",
+            "author": "戴復古",
+            "title": "客中寄家書併簡季道姪",
+            "line_id": 23281,
+            "work_id": 2587,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春还",
+            "author": "吕本中",
+            "title": "朝中措",
+            "line_id": 63594,
+            "work_id": 7031,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春归",
+            "author": "蔡伸",
+            "title": "卜算子",
+            "line_id": 66416,
+            "work_id": 7358,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風幾日程",
+            "author": "林尚仁",
+            "title": "送友人別",
+            "line_id": 1920,
+            "work_id": 224,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "惟見雨和風",
+            "author": "蒲壽宬",
+            "title": "春陰偶成柬枯崖",
+            "line_id": 2194,
+            "work_id": 245,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "題書寄朋舊",
+            "author": "徐璣",
+            "title": "自覺",
+            "line_id": 2445,
+            "work_id": 272,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "他年風雨夜",
+            "author": "李呂",
+            "title": "止宿寮",
+            "line_id": 2797,
+            "work_id": 316,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風流兩晉舊",
+            "author": "釋居簡",
+            "title": "天台宋紫薇光祿挽章",
+            "line_id": 3050,
+            "work_id": 338,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風雨夜深來",
+            "author": "元礎",
+            "title": "逸句",
+            "line_id": 3836,
+            "work_id": 427,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          }
+        ]
+      },
+      "2": {
+        "slot": 2,
+        "unit_label": "首联下",
+        "char_len": 5,
+        "is_rhyme": true,
+        "rhyme_group_idx": 1,
+        "rhyme_groups": [],
+        "locked": false,
+        "locked_seed": null,
+        "lines": [
+          {
+            "text": "西風一紙書",
+            "author": "戴復古",
+            "title": "客中寄家書併簡季道姪",
+            "line_id": 23281,
+            "work_id": 2587,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風幾日程",
+            "author": "林尚仁",
+            "title": "送友人別",
+            "line_id": 1920,
+            "work_id": 224,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風合主盟",
+            "author": "韓淲",
+            "title": "次韵昌父梅花",
+            "line_id": 3947,
+            "work_id": 441,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "終傳喜雨詩",
+            "author": "趙蕃",
+            "title": "是夕雨大作復呈潘提舉",
+            "line_id": 7472,
+            "work_id": 855,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "秋風雨如酥",
+            "author": "羅公升",
+            "title": "種藥",
+            "line_id": 10724,
+            "work_id": 1215,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風自蹉跎",
+            "author": "唐庚",
+            "title": "春日雜言二首  其二",
+            "line_id": 11154,
+            "work_id": 1264,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "詩書聞過庭",
+            "author": "周必大",
+            "title": "次韻溧水令李彥平清賞圖",
+            "line_id": 12234,
+            "work_id": 1400,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "涵濡雨露春",
+            "author": "張栻",
+            "title": "李仁甫用東坡寄王定國韻賦新羅參見貽亦復繼作",
+            "line_id": 13574,
+            "work_id": 1548,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "兩通詩與書",
+            "author": "韓愈",
+            "title": "別趙子",
+            "line_id": 15323,
+            "work_id": 1744,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "豈無一紙書",
+            "author": "文天祥",
+            "title": "上塚吟",
+            "line_id": 17719,
+            "work_id": 1993,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "煩公素葉詩",
+            "author": "徐積",
+            "title": "呈次中",
+            "line_id": 17933,
+            "work_id": 2014,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "羣飛風雨聲",
+            "author": "元稹",
+            "title": "蟲豸詩  一",
+            "line_id": 19083,
+            "work_id": 2142,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "驅馳風雨情",
+            "author": "陳子昂",
+            "title": "夏日暉上人房別李參軍崇嗣",
+            "line_id": 20593,
+            "work_id": 2295,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "應無風雨驚",
+            "author": "李洪",
+            "title": "偶成律句十四韻",
+            "line_id": 22192,
+            "work_id": 2478,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風自往來",
+            "author": "王安石",
+            "title": "題齊安寺山亭",
+            "line_id": 24555,
+            "work_id": 2728,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春还",
+            "author": "吕本中",
+            "title": "朝中措",
+            "line_id": 63594,
+            "work_id": 7031,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春归",
+            "author": "蔡伸",
+            "title": "卜算子",
+            "line_id": 66416,
+            "work_id": 7358,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "淇上春風漲",
+            "author": "李嘉祐",
+            "title": "春日淇上作",
+            "line_id": 335,
+            "work_id": 36,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "惟見雨和風",
+            "author": "蒲壽宬",
+            "title": "春陰偶成柬枯崖",
+            "line_id": 2194,
+            "work_id": 245,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "題書寄朋舊",
+            "author": "徐璣",
+            "title": "自覺",
+            "line_id": 2445,
+            "work_id": 272,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          }
+        ]
+      },
+      "3": {
+        "slot": 3,
+        "unit_label": "颔联上",
+        "char_len": 5,
+        "is_rhyme": false,
+        "rhyme_group_idx": null,
+        "rhyme_groups": [],
+        "locked": false,
+        "locked_seed": null,
+        "lines": [
+          {
+            "text": "題書寄朋舊",
+            "author": "徐璣",
+            "title": "自覺",
+            "line_id": 2445,
+            "work_id": 272,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "他年風雨夜",
+            "author": "李呂",
+            "title": "止宿寮",
+            "line_id": 2797,
+            "work_id": 316,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風流兩晉舊",
+            "author": "釋居簡",
+            "title": "天台宋紫薇光祿挽章",
+            "line_id": 3050,
+            "work_id": 338,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "長江風雨急",
+            "author": "郭印",
+            "title": "過石門灘",
+            "line_id": 4709,
+            "work_id": 533,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風遍紅紫",
+            "author": "蘇泂",
+            "title": "有感",
+            "line_id": 9438,
+            "work_id": 1055,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風動芹藻",
+            "author": "方岳",
+            "title": "寄題朱塘晦翁亭",
+            "line_id": 10793,
+            "work_id": 1221,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "詩書能自立",
+            "author": "許景衡",
+            "title": "送從姪邦直丞長溪",
+            "line_id": 10905,
+            "work_id": 1240,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "好風隨過雨",
+            "author": "林觀過",
+            "title": "游寶相院",
+            "line_id": 10986,
+            "work_id": 1249,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "詩書聞過庭",
+            "author": "周必大",
+            "title": "次韻溧水令李彥平清賞圖",
+            "line_id": 12234,
+            "work_id": 1400,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "誰令風雨暴",
+            "author": "朱松",
+            "title": "牡丹酴醿各一首呈周宰  其二",
+            "line_id": 12376,
+            "work_id": 1416,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "輕風裊寒雨",
+            "author": "邵雍",
+            "title": "秋懷三十六首  其一二",
+            "line_id": 13764,
+            "work_id": 1565,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風近梅柳",
+            "author": "蘇堅",
+            "title": "題金相寺三首  其一",
+            "line_id": 17515,
+            "work_id": 1970,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "陰靈吼風雨",
+            "author": "楊傑",
+            "title": "古鑑謠",
+            "line_id": 17584,
+            "work_id": 1981,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "詩書宜自强",
+            "author": "晁公遡",
+            "title": "送李敞逆婦敘州乃予友悅夫之子也",
+            "line_id": 20296,
+            "work_id": 2256,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "西風裂窗紙",
+            "author": "董嗣杲",
+            "title": "雨凉",
+            "line_id": 23542,
+            "work_id": 2614,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "西風一紙書",
+            "author": "戴復古",
+            "title": "客中寄家書併簡季道姪",
+            "line_id": 23281,
+            "work_id": 2587,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春还",
+            "author": "吕本中",
+            "title": "朝中措",
+            "line_id": 63594,
+            "work_id": 7031,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春归",
+            "author": "蔡伸",
+            "title": "卜算子",
+            "line_id": 66416,
+            "work_id": 7358,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "淇上春風漲",
+            "author": "李嘉祐",
+            "title": "春日淇上作",
+            "line_id": 335,
+            "work_id": 36,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風幾日程",
+            "author": "林尚仁",
+            "title": "送友人別",
+            "line_id": 1920,
+            "work_id": 224,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          }
+        ]
+      },
+      "4": {
+        "slot": 4,
+        "unit_label": "颔联下",
+        "char_len": 5,
+        "is_rhyme": true,
+        "rhyme_group_idx": 1,
+        "rhyme_groups": [],
+        "locked": false,
+        "locked_seed": null,
+        "lines": [
+          {
+            "text": "风雨送春还",
+            "author": "吕本中",
+            "title": "朝中措",
+            "line_id": 63594,
+            "work_id": 7031,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春归",
+            "author": "蔡伸",
+            "title": "卜算子",
+            "line_id": 66416,
+            "work_id": 7358,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "惟見雨和風",
+            "author": "蒲壽宬",
+            "title": "春陰偶成柬枯崖",
+            "line_id": 2194,
+            "work_id": 245,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風雨夜深來",
+            "author": "元礎",
+            "title": "逸句",
+            "line_id": 3836,
+            "work_id": 427,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "各自占春風",
+            "author": "楊冠卿",
+            "title": "觀諸園接花果",
+            "line_id": 7324,
+            "work_id": 839,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "徒自諷詩書",
+            "author": "文同",
+            "title": "貧士行",
+            "line_id": 13070,
+            "work_id": 1478,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "將略亦詩書",
+            "author": "劉攽",
+            "title": "挽西京左藏使石太保二首  其一",
+            "line_id": 20095,
+            "work_id": 2238,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "西風一紙書",
+            "author": "戴復古",
+            "title": "客中寄家書併簡季道姪",
+            "line_id": 23281,
+            "work_id": 2587,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "淇上春風漲",
+            "author": "李嘉祐",
+            "title": "春日淇上作",
+            "line_id": 335,
+            "work_id": 36,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風幾日程",
+            "author": "林尚仁",
+            "title": "送友人別",
+            "line_id": 1920,
+            "work_id": 224,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "題書寄朋舊",
+            "author": "徐璣",
+            "title": "自覺",
+            "line_id": 2445,
+            "work_id": 272,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "他年風雨夜",
+            "author": "李呂",
+            "title": "止宿寮",
+            "line_id": 2797,
+            "work_id": 316,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風流兩晉舊",
+            "author": "釋居簡",
+            "title": "天台宋紫薇光祿挽章",
+            "line_id": 3050,
+            "work_id": 338,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風合主盟",
+            "author": "韓淲",
+            "title": "次韵昌父梅花",
+            "line_id": 3947,
+            "work_id": 441,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "自倚春風暖",
+            "author": "梅堯臣",
+            "title": "依韻和師直仲春雪中馬上",
+            "line_id": 4071,
+            "work_id": 458,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "長江風雨急",
+            "author": "郭印",
+            "title": "過石門灘",
+            "line_id": 4709,
+            "work_id": 533,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "申以春風芽",
+            "author": "范成大",
+            "title": "晁子西寄詩謝酒自言其家數有逝者詞意悲甚次韻解之且以建茶同往",
+            "line_id": 5344,
+            "work_id": 611,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "終傳喜雨詩",
+            "author": "趙蕃",
+            "title": "是夕雨大作復呈潘提舉",
+            "line_id": 7472,
+            "work_id": 855,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風遍紅紫",
+            "author": "蘇泂",
+            "title": "有感",
+            "line_id": 9438,
+            "work_id": 1055,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "葉葉新春筠",
+            "author": "姚合",
+            "title": "杏溪十首 渚上竹",
+            "line_id": 10300,
+            "work_id": 1162,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          }
+        ]
+      },
+      "5": {
+        "slot": 5,
+        "unit_label": "颈联上",
+        "char_len": 5,
+        "is_rhyme": false,
+        "rhyme_group_idx": null,
+        "rhyme_groups": [],
+        "locked": false,
+        "locked_seed": null,
+        "lines": [
+          {
+            "text": "淇上春風漲",
+            "author": "李嘉祐",
+            "title": "春日淇上作",
+            "line_id": 335,
+            "work_id": 36,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "自倚春風暖",
+            "author": "梅堯臣",
+            "title": "依韻和師直仲春雪中馬上",
+            "line_id": 4071,
+            "work_id": 458,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "故是春風起",
+            "author": "劉辰翁",
+            "title": "春景 風起春燈亂",
+            "line_id": 12738,
+            "work_id": 1439,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風雨寒垂點",
+            "author": "韓淲",
+            "title": "次韵昌甫九峰留詩  其二",
+            "line_id": 12782,
+            "work_id": 1444,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "剝落久風雨",
+            "author": "戴栩",
+            "title": "後園老梅爲園丁斧而薪之有所存者直幹危梢耳近亦放三四花吁嗟梅兮生非其地儻移在離騷園中肯作如是觀耶故詩以弔之",
+            "line_id": 13619,
+            "work_id": 1549,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "朝出被風雨",
+            "author": "沈遘",
+            "title": "和江鄰幾送文丞相還游普安院",
+            "line_id": 14636,
+            "work_id": 1669,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "未解吟風雨",
+            "author": "釋寶曇",
+            "title": "龍孫",
+            "line_id": 15623,
+            "work_id": 1767,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "十日學書紙",
+            "author": "方一夔",
+            "title": "寄友直借古書",
+            "line_id": 15628,
+            "work_id": 1768,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "陰靈吼風雨",
+            "author": "楊傑",
+            "title": "古鑑謠",
+            "line_id": 17584,
+            "work_id": 1981,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "不受春風吹",
+            "author": "于石",
+            "title": "擬古",
+            "line_id": 18466,
+            "work_id": 2062,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "徑雨喧風籜",
+            "author": "孫覿",
+            "title": "自崇仁趨新淦凡四夕乃至一寓道觀三止僧舍皆留一夕而去賦小詩記之 栖霞觀觀在麻嶺下",
+            "line_id": 23292,
+            "work_id": 2588,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "西風一紙書",
+            "author": "戴復古",
+            "title": "客中寄家書併簡季道姪",
+            "line_id": 23281,
+            "work_id": 2587,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春还",
+            "author": "吕本中",
+            "title": "朝中措",
+            "line_id": 63594,
+            "work_id": 7031,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春归",
+            "author": "蔡伸",
+            "title": "卜算子",
+            "line_id": 66416,
+            "work_id": 7358,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風幾日程",
+            "author": "林尚仁",
+            "title": "送友人別",
+            "line_id": 1920,
+            "work_id": 224,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "惟見雨和風",
+            "author": "蒲壽宬",
+            "title": "春陰偶成柬枯崖",
+            "line_id": 2194,
+            "work_id": 245,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "題書寄朋舊",
+            "author": "徐璣",
+            "title": "自覺",
+            "line_id": 2445,
+            "work_id": 272,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "他年風雨夜",
+            "author": "李呂",
+            "title": "止宿寮",
+            "line_id": 2797,
+            "work_id": 316,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風流兩晉舊",
+            "author": "釋居簡",
+            "title": "天台宋紫薇光祿挽章",
+            "line_id": 3050,
+            "work_id": 338,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風雨夜深來",
+            "author": "元礎",
+            "title": "逸句",
+            "line_id": 3836,
+            "work_id": 427,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          }
+        ]
+      },
+      "6": {
+        "slot": 6,
+        "unit_label": "颈联下",
+        "char_len": 5,
+        "is_rhyme": true,
+        "rhyme_group_idx": 1,
+        "rhyme_groups": [],
+        "locked": false,
+        "locked_seed": null,
+        "lines": [
+          {
+            "text": "西風一紙書",
+            "author": "戴復古",
+            "title": "客中寄家書併簡季道姪",
+            "line_id": 23281,
+            "work_id": 2587,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風幾日程",
+            "author": "林尚仁",
+            "title": "送友人別",
+            "line_id": 1920,
+            "work_id": 224,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風合主盟",
+            "author": "韓淲",
+            "title": "次韵昌父梅花",
+            "line_id": 3947,
+            "work_id": 441,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "終傳喜雨詩",
+            "author": "趙蕃",
+            "title": "是夕雨大作復呈潘提舉",
+            "line_id": 7472,
+            "work_id": 855,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "秋風雨如酥",
+            "author": "羅公升",
+            "title": "種藥",
+            "line_id": 10724,
+            "work_id": 1215,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風自蹉跎",
+            "author": "唐庚",
+            "title": "春日雜言二首  其二",
+            "line_id": 11154,
+            "work_id": 1264,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "詩書聞過庭",
+            "author": "周必大",
+            "title": "次韻溧水令李彥平清賞圖",
+            "line_id": 12234,
+            "work_id": 1400,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "涵濡雨露春",
+            "author": "張栻",
+            "title": "李仁甫用東坡寄王定國韻賦新羅參見貽亦復繼作",
+            "line_id": 13574,
+            "work_id": 1548,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "兩通詩與書",
+            "author": "韓愈",
+            "title": "別趙子",
+            "line_id": 15323,
+            "work_id": 1744,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "豈無一紙書",
+            "author": "文天祥",
+            "title": "上塚吟",
+            "line_id": 17719,
+            "work_id": 1993,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "煩公素葉詩",
+            "author": "徐積",
+            "title": "呈次中",
+            "line_id": 17933,
+            "work_id": 2014,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "羣飛風雨聲",
+            "author": "元稹",
+            "title": "蟲豸詩  一",
+            "line_id": 19083,
+            "work_id": 2142,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "驅馳風雨情",
+            "author": "陳子昂",
+            "title": "夏日暉上人房別李參軍崇嗣",
+            "line_id": 20593,
+            "work_id": 2295,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "應無風雨驚",
+            "author": "李洪",
+            "title": "偶成律句十四韻",
+            "line_id": 22192,
+            "work_id": 2478,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風自往來",
+            "author": "王安石",
+            "title": "題齊安寺山亭",
+            "line_id": 24555,
+            "work_id": 2728,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春还",
+            "author": "吕本中",
+            "title": "朝中措",
+            "line_id": 63594,
+            "work_id": 7031,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春归",
+            "author": "蔡伸",
+            "title": "卜算子",
+            "line_id": 66416,
+            "work_id": 7358,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "淇上春風漲",
+            "author": "李嘉祐",
+            "title": "春日淇上作",
+            "line_id": 335,
+            "work_id": 36,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "惟見雨和風",
+            "author": "蒲壽宬",
+            "title": "春陰偶成柬枯崖",
+            "line_id": 2194,
+            "work_id": 245,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "題書寄朋舊",
+            "author": "徐璣",
+            "title": "自覺",
+            "line_id": 2445,
+            "work_id": 272,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          }
+        ]
+      },
+      "7": {
+        "slot": 7,
+        "unit_label": "尾联上",
+        "char_len": 5,
+        "is_rhyme": false,
+        "rhyme_group_idx": null,
+        "rhyme_groups": [],
+        "locked": false,
+        "locked_seed": null,
+        "lines": [
+          {
+            "text": "題書寄朋舊",
+            "author": "徐璣",
+            "title": "自覺",
+            "line_id": 2445,
+            "work_id": 272,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "他年風雨夜",
+            "author": "李呂",
+            "title": "止宿寮",
+            "line_id": 2797,
+            "work_id": 316,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風流兩晉舊",
+            "author": "釋居簡",
+            "title": "天台宋紫薇光祿挽章",
+            "line_id": 3050,
+            "work_id": 338,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "長江風雨急",
+            "author": "郭印",
+            "title": "過石門灘",
+            "line_id": 4709,
+            "work_id": 533,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風遍紅紫",
+            "author": "蘇泂",
+            "title": "有感",
+            "line_id": 9438,
+            "work_id": 1055,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風動芹藻",
+            "author": "方岳",
+            "title": "寄題朱塘晦翁亭",
+            "line_id": 10793,
+            "work_id": 1221,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "詩書能自立",
+            "author": "許景衡",
+            "title": "送從姪邦直丞長溪",
+            "line_id": 10905,
+            "work_id": 1240,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "好風隨過雨",
+            "author": "林觀過",
+            "title": "游寶相院",
+            "line_id": 10986,
+            "work_id": 1249,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "詩書聞過庭",
+            "author": "周必大",
+            "title": "次韻溧水令李彥平清賞圖",
+            "line_id": 12234,
+            "work_id": 1400,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "誰令風雨暴",
+            "author": "朱松",
+            "title": "牡丹酴醿各一首呈周宰  其二",
+            "line_id": 12376,
+            "work_id": 1416,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "輕風裊寒雨",
+            "author": "邵雍",
+            "title": "秋懷三十六首  其一二",
+            "line_id": 13764,
+            "work_id": 1565,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風近梅柳",
+            "author": "蘇堅",
+            "title": "題金相寺三首  其一",
+            "line_id": 17515,
+            "work_id": 1970,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "陰靈吼風雨",
+            "author": "楊傑",
+            "title": "古鑑謠",
+            "line_id": 17584,
+            "work_id": 1981,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "詩書宜自强",
+            "author": "晁公遡",
+            "title": "送李敞逆婦敘州乃予友悅夫之子也",
+            "line_id": 20296,
+            "work_id": 2256,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "西風裂窗紙",
+            "author": "董嗣杲",
+            "title": "雨凉",
+            "line_id": 23542,
+            "work_id": 2614,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "西風一紙書",
+            "author": "戴復古",
+            "title": "客中寄家書併簡季道姪",
+            "line_id": 23281,
+            "work_id": 2587,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春还",
+            "author": "吕本中",
+            "title": "朝中措",
+            "line_id": 63594,
+            "work_id": 7031,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春归",
+            "author": "蔡伸",
+            "title": "卜算子",
+            "line_id": 66416,
+            "work_id": 7358,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "淇上春風漲",
+            "author": "李嘉祐",
+            "title": "春日淇上作",
+            "line_id": 335,
+            "work_id": 36,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風幾日程",
+            "author": "林尚仁",
+            "title": "送友人別",
+            "line_id": 1920,
+            "work_id": 224,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          }
+        ]
+      },
+      "8": {
+        "slot": 8,
+        "unit_label": "尾联下",
+        "char_len": 5,
+        "is_rhyme": true,
+        "rhyme_group_idx": 1,
+        "rhyme_groups": [],
+        "locked": false,
+        "locked_seed": null,
+        "lines": [
+          {
+            "text": "风雨送春还",
+            "author": "吕本中",
+            "title": "朝中措",
+            "line_id": 63594,
+            "work_id": 7031,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "风雨送春归",
+            "author": "蔡伸",
+            "title": "卜算子",
+            "line_id": 66416,
+            "work_id": 7358,
+            "dynasty": "宋",
+            "genre": "词",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "惟見雨和風",
+            "author": "蒲壽宬",
+            "title": "春陰偶成柬枯崖",
+            "line_id": 2194,
+            "work_id": 245,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風雨夜深來",
+            "author": "元礎",
+            "title": "逸句",
+            "line_id": 3836,
+            "work_id": 427,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "各自占春風",
+            "author": "楊冠卿",
+            "title": "觀諸園接花果",
+            "line_id": 7324,
+            "work_id": 839,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "徒自諷詩書",
+            "author": "文同",
+            "title": "貧士行",
+            "line_id": 13070,
+            "work_id": 1478,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "將略亦詩書",
+            "author": "劉攽",
+            "title": "挽西京左藏使石太保二首  其一",
+            "line_id": 20095,
+            "work_id": 2238,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": true,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "西風一紙書",
+            "author": "戴復古",
+            "title": "客中寄家書併簡季道姪",
+            "line_id": 23281,
+            "work_id": 2587,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 3,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "淇上春風漲",
+            "author": "李嘉祐",
+            "title": "春日淇上作",
+            "line_id": 335,
+            "work_id": 36,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風幾日程",
+            "author": "林尚仁",
+            "title": "送友人別",
+            "line_id": 1920,
+            "work_id": 224,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "題書寄朋舊",
+            "author": "徐璣",
+            "title": "自覺",
+            "line_id": 2445,
+            "work_id": 272,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "他年風雨夜",
+            "author": "李呂",
+            "title": "止宿寮",
+            "line_id": 2797,
+            "work_id": 316,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "風流兩晉舊",
+            "author": "釋居簡",
+            "title": "天台宋紫薇光祿挽章",
+            "line_id": 3050,
+            "work_id": 338,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風合主盟",
+            "author": "韓淲",
+            "title": "次韵昌父梅花",
+            "line_id": 3947,
+            "work_id": 441,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "自倚春風暖",
+            "author": "梅堯臣",
+            "title": "依韻和師直仲春雪中馬上",
+            "line_id": 4071,
+            "work_id": 458,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "長江風雨急",
+            "author": "郭印",
+            "title": "過石門灘",
+            "line_id": 4709,
+            "work_id": 533,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "申以春風芽",
+            "author": "范成大",
+            "title": "晁子西寄詩謝酒自言其家數有逝者詞意悲甚次韻解之且以建茶同往",
+            "line_id": 5344,
+            "work_id": 611,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "終傳喜雨詩",
+            "author": "趙蕃",
+            "title": "是夕雨大作復呈潘提舉",
+            "line_id": 7472,
+            "work_id": 855,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "春風遍紅紫",
+            "author": "蘇泂",
+            "title": "有感",
+            "line_id": 9438,
+            "work_id": 1055,
+            "dynasty": "宋",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          },
+          {
+            "text": "葉葉新春筠",
+            "author": "姚合",
+            "title": "杏溪十首 渚上竹",
+            "line_id": 10300,
+            "work_id": 1162,
+            "dynasty": "唐",
+            "genre": "诗",
+            "meter_fit": false,
+            "rhyme_match": null,
+            "cue_hits": 2,
+            "provenance": "VERBATIM_CORPUS"
+          }
+        ]
+      }
+    }
+  },
+  "mining_hints": {
+    "layer": "STATISTICAL_HINT",
+    "query_text": "春 雨 书 纸 叶 诗 旧 风",
+    "notice": "统计仅供熟套提醒与拓展线索；高频不等于错误，低频或高凝聚不等于艺术新颖。",
+    "source_db": "round4/mining/wenxin_knowledge.sqlite3",
+    "cliche": {
+      "text": "春 雨 书 纸 叶 诗 旧 风",
+      "matches": [
+        {
+          "kind": "verb",
+          "concept_id": 602,
+          "term": "書",
+          "surface": "书",
+          "start": 4,
+          "end": 5
+        }
+      ],
+      "warnings": [],
+      "recommendations": [],
+      "frequency_rule": {
+        "window": "clause",
+        "minimum_support": 100
+      },
+      "notice": "统计仅供熟套提醒与拓展线索；高频不等于错误，低频或高凝聚不等于艺术新颖。"
+    },
+    "pivot": {
+      "form": "五律",
+      "role": "pivot",
+      "requested_word": null,
+      "distributions": [
+        {
+          "word": "空",
+          "denominator": 6898,
+          "counts": {
+            "opening": 488,
+            "middle": 5380,
+            "ending": 1030
+          },
+          "proportions": {
+            "opening": 0.07074514351986083,
+            "middle": 0.779936213395187,
+            "ending": 0.14931864308495216
+          }
+        },
+        {
+          "word": "猶",
+          "denominator": 4425,
+          "counts": {
+            "opening": 382,
+            "middle": 3238,
+            "ending": 805
+          },
+          "proportions": {
+            "opening": 0.0863276836158192,
+            "middle": 0.7317514124293786,
+            "ending": 0.18192090395480226
+          }
+        },
+        {
+          "word": "獨",
+          "denominator": 4339,
+          "counts": {
+            "opening": 312,
+            "middle": 3252,
+            "ending": 775
+          },
+          "proportions": {
+            "opening": 0.07190596911730814,
+            "middle": 0.7494814473380963,
+            "ending": 0.17861258354459553
+          }
+        },
+        {
+          "word": "豈",
+          "denominator": 2464,
+          "counts": {
+            "opening": 122,
+            "middle": 1916,
+            "ending": 426
+          },
+          "proportions": {
+            "opening": 0.049512987012987016,
+            "middle": 0.7775974025974026,
+            "ending": 0.1728896103896104
+          }
+        },
+        {
+          "word": "忽",
+          "denominator": 2011,
+          "counts": {
+            "opening": 292,
+            "middle": 1587,
+            "ending": 132
+          },
+          "proportions": {
+            "opening": 0.14520139234211835,
+            "middle": 0.7891596220785678,
+            "ending": 0.06563898557931377
+          }
+        },
+        {
+          "word": "卻",
+          "denominator": 1471,
+          "counts": {
+            "opening": 68,
+            "middle": 1105,
+            "ending": 298
+          },
+          "proportions": {
+            "opening": 0.046227056424201225,
+            "middle": 0.7511896668932699,
+            "ending": 0.2025832766825289
+          }
+        },
+        {
+          "word": "唯",
+          "denominator": 1059,
+          "counts": {
+            "opening": 51,
+            "middle": 840,
+            "ending": 168
+          },
+          "proportions": {
+            "opening": 0.04815864022662889,
+            "middle": 0.7932011331444759,
+            "ending": 0.15864022662889518
+          }
+        },
+        {
+          "word": "不知",
+          "denominator": 879,
+          "counts": {
+            "opening": 59,
+            "middle": 724,
+            "ending": 96
+          },
+          "proportions": {
+            "opening": 0.0671217292377702,
+            "middle": 0.8236632536973834,
+            "ending": 0.10921501706484642
+          }
+        },
+        {
+          "word": "回首",
+          "denominator": 458,
+          "counts": {
+            "opening": 17,
+            "middle": 255,
+            "ending": 186
+          },
+          "proportions": {
+            "opening": 0.03711790393013101,
+            "middle": 0.5567685589519651,
+            "ending": 0.40611353711790393
+          }
+        },
+        {
+          "word": "何當",
+          "denominator": 298,
+          "counts": {
+            "opening": 5,
+            "middle": 272,
+            "ending": 21
+          },
+          "proportions": {
+            "opening": 0.016778523489932886,
+            "middle": 0.912751677852349,
+            "ending": 0.07046979865771812
+          }
+        },
+        {
+          "word": "莫道",
+          "denominator": 40,
+          "counts": {
+            "opening": 7,
+            "middle": 27,
+            "ending": 6
+          },
+          "proportions": {
+            "opening": 0.175,
+            "middle": 0.675,
+            "ending": 0.15
+          }
+        },
+        {
+          "word": "凝眸",
+          "denominator": 10,
+          "counts": {
+            "opening": 2,
+            "middle": 8,
+            "ending": 0
+          },
+          "proportions": {
+            "opening": 0.2,
+            "middle": 0.8,
+            "ending": 0.0
+          }
+        },
+        {
+          "word": "爭知",
+          "denominator": 5,
+          "counts": {
+            "opening": 0,
+            "middle": 4,
+            "ending": 1
+          },
+          "proportions": {
+            "opening": 0.0,
+            "middle": 0.8,
+            "ending": 0.2
+          }
+        },
+        {
+          "word": "休道",
+          "denominator": 4,
+          "counts": {
+            "opening": 0,
+            "middle": 4,
+            "ending": 0
+          },
+          "proportions": {
+            "opening": 0.0,
+            "middle": 1.0,
+            "ending": 0.0
+          }
+        }
+      ],
+      "examples": [
+        {
+          "id": 1761,
+          "approximate_form": "五律",
+          "role": "pivot",
+          "pivot": "唯",
+          "clause_index": 0,
+          "clause_count": 8,
+          "relative_position": 0.0,
+          "sentence": "唯求買藥價",
+          "author": "朱慶餘",
+          "title": "題寄王秘書",
+          "fingerprint": "67da2fd7e49fff146db08f29df36b0ae234ef3ca42c382fe2aa0cd82a5f14b98",
+          "dynasty": "唐",
+          "genre": "诗",
+          "layer": "CANDIDATE_EXTRACTION"
+        },
+        {
+          "id": 1762,
+          "approximate_form": "五律",
+          "role": "pivot",
+          "pivot": "豈",
+          "clause_index": 4,
+          "clause_count": 8,
+          "relative_position": 0.5714285714285714,
+          "sentence": "豈並遊韶石",
+          "author": "文同",
+          "title": "仁宗皇帝挽詩十首  其九",
+          "fingerprint": "2264faa9b1ece4b22a71bc8f75d4224e71dea7c8987e46642a0f0225ee54b4d9",
+          "dynasty": "宋",
+          "genre": "诗",
+          "layer": "CANDIDATE_EXTRACTION"
+        },
+        {
+          "id": 1763,
+          "approximate_form": "五律",
+          "role": "pivot",
+          "pivot": "回首",
+          "clause_index": 6,
+          "clause_count": 8,
+          "relative_position": 0.8571428571428571,
+          "sentence": "想思重回首",
+          "author": "李山甫",
+          "title": "寄太常王少卿",
+          "fingerprint": "76ddf05492c681314b615d32a5274c19610b28389c3cff23e80124213184042e",
+          "dynasty": "唐",
+          "genre": "诗",
+          "layer": "CANDIDATE_EXTRACTION"
+        },
+        {
+          "id": 1764,
+          "approximate_form": "五律",
+          "role": "pivot",
+          "pivot": "空",
+          "clause_index": 0,
+          "clause_count": 8,
+          "relative_position": 0.0,
+          "sentence": "何筯空圖貴",
+          "author": "宋庠",
+          "title": "蔬食",
+          "fingerprint": "8a6e6a365932aba7279f62641ff0c8123ebb752cad911267d1edfd7b0d69f64a",
+          "dynasty": "宋",
+          "genre": "诗",
+          "layer": "CANDIDATE_EXTRACTION"
+        },
+        {
+          "id": 1765,
+          "approximate_form": "五律",
+          "role": "pivot",
+          "pivot": "猶",
+          "clause_index": 5,
+          "clause_count": 8,
+          "relative_position": 0.7142857142857143,
+          "sentence": "身猶爵命遷",
+          "author": "韓淲",
+          "title": "江尉挽詩",
+          "fingerprint": "d2dc37bc07d5d4194b8c6ada9c8a0937b5118b1c2df94d121883c82bd167ee79",
+          "dynasty": "宋",
+          "genre": "诗",
+          "layer": "CANDIDATE_EXTRACTION"
+        }
+      ],
+      "denominator_unit": "pivot_token_occurrences",
+      "coverage_note": "统计为全库；句例为分体裁及角色蓄水池样本；枢纽词为字面线索，体裁未经声律核验。"
+    },
+    "author": null
+  },
+  "knowledge_cards": {
+    "query": "律诗 中二联 颔联 颈联 春 雨 书 纸 叶 诗 旧 风",
+    "gate": "CARD_TRIGGERED",
+    "task_mode": "compose",
+    "top_score": 13.28,
+    "struct_evidence_min": 2.4,
+    "selected": [
+      {
+        "id": "P13",
+        "title": "律诗中间两联怎样避免静态平行写景，让空间或时间真正动起来？",
+        "kind": "close-pair-r4",
+        "score": 13.28,
+        "struct_evidence": 6.55,
+        "direct_match": "",
+        "bridged_weight": 0.0,
+        "matched": [
+          "律诗中二联"
+        ],
+        "concept_hits": [
+          "中二联",
+          "律诗"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "id": "P13",
+        "title": "律诗中间两联怎样避免静态平行写景，让空间或时间真正动起来？",
+        "kind": "close-pair-r4",
+        "score": 13.28,
+        "struct_evidence": 6.55,
+        "direct_match": "",
+        "concept_hits": [
+          "中二联",
+          "律诗"
+        ],
+        "bridged_weight": 0.0,
+        "matched": [
+          "律诗中二联"
+        ],
+        "threshold_met": true
+      }
+    ],
+    "register_guard": "只借中二联的动静、虚实推进来破板滞，切忌为求工对堆砌与本题无关的古典套景。",
+    "card": {
+      "id": "P13",
+      "title": "律诗中间两联怎样避免静态平行写景，让空间或时间真正动起来？",
+      "kind": "close-pair-r4",
+      "cues": [
+        "律诗中二联",
+        "颔联颈联重复",
+        "静态写景",
+        "对仗推进",
+        "空间推近",
+        "时间推进",
+        "中间两联不动"
+      ],
+      "key_points": [
+        "选法：写行旅渡口、物候更替时，取王湾路数：颔联撑开空间方位，颈联接手时间流动，让读者感到人在途中、时在暗转。写独处自省、境遇反差时，取杜甫路数：颔联放开阔大外景，颈联立刻折回身世或心事，靠尺度骤缩生出张力。",
+        "迁移：写雨歇傍晚渡口等船：若取王湾，颔联写对岸渡船渐近、两岸灯影拉宽（空间移动），颈联写暮色沉入水纹、岸阶冷气渐生（时间暗转）；若取杜甫，颔联写秋江宽阔、烟水接天，颈联折回自身独候末班渡船的疲倦与牵挂。",
+        "陷阱：颔联写“山青水绿”，颈联继续写“风清云淡”，两联都是静态景物并置，虽字字工对，全诗却在中段停转。"
+      ],
+      "readings": [
+        {
+          "work_id": "P13a",
+          "author": "王灣",
+          "title": "次北固山下",
+          "reading": "首联交代客路与行舟。颔联“潮平兩岸闊，風正一帆懸”定格舟在江心、视野横向撑开的空间尺度。颈联“海日生殘夜，江春入舊年”不继续描山画水，而是突然切入时间推移——从黑夜到破晓、从残冬到新春在行船途中自然交替。两联一横（空间）一纵（时间），尾联的“歸雁”才顺势带出季节交替里的思乡。",
+          "experiment": "若将颈联换成“山明雙鳥度，水淨一鷗眠”，对仗依旧工稳，却把颈联降格为颔联的同层补景，行船的时间停滞在原处，尾联“歸雁”也失去了节候催促的依据。"
+        },
+        {
+          "work_id": "P13b",
+          "author": "杜甫",
+          "title": "旅夜書懷",
+          "reading": "首联把镜头缩到近处的细草、微风与独舟高樯。颔联猛然将空间推到极远处——星垂平野、月涌大江，天地之大反向压迫出舟身之小。颈联随即从外景转入身世自省：“名豈文章著，官因老病休”，以反诘与自嘲把前两联的辽阔夜色收进孤身老病的处境。颔联放极远之景，颈联切极近之身，尾联“天地一沙鷗”才把两层彻底合拢。",
+          "experiment": "若把颈联提前到颔联位置，先谈名官老病再写星垂月涌，身世叹息尚未借孤舟夜岸立住脚，后文的辽阔江天也容易显得与个人际遇脱节。"
+        }
+      ],
+      "quotations": [
+        {
+          "author": "王灣",
+          "title": "次北固山下",
+          "quote": "客路青山外，行舟綠水前。\n潮平兩岸闊，風正一帆懸。\n海日生殘夜，江春入舊年。\n鄉書何處達，歸雁洛陽邊。",
+          "source": "corpus/wenxin.sqlite3 -> 全唐诗/poet.tang.5000.json#564 (fp=26c49c42fc53)"
+        },
+        {
+          "author": "杜甫",
+          "title": "旅夜書懷",
+          "quote": "細草微風岸，危檣獨夜舟。\n星垂平野闊，月湧大江流。\n名豈文章著，官因老病休。\n飄飄何所似，天地一沙鷗。",
+          "source": "corpus/wenxin.sqlite3 -> 全唐诗/poet.tang.11000.json#508 (fp=a33f9d7ad254)"
+        }
+      ],
+      "sources": [],
+      "register_guard": "只借中二联的动静、虚实推进来破板滞，切忌为求工对堆砌与本题无关的古典套景。"
+    }
+  },
+  "provenance_policy": {
+    "corpus": "concordance/concordance.sqlite3 只读；召回原句逐字保留，provenance=VERBATIM_CORPUS，绝不改写字形或繁简。",
+    "mining": "round4/mining/wenxin_knowledge.sqlite3 只读；统计仅供熟套提醒与拓展线索，layer=STATISTICAL_HINT，高频不等于错误、低频不等于新颖。",
+    "knowledge": "poetics/route_gate.py v2 只读；知识卡正文与 register_guard 不改写。",
+    "no_write": "本模块不创建、迁移或更新任何数据库与语料文件；仅输出结构化 JSON。"
+  },
+  "elapsed_seconds": 0.154
+}

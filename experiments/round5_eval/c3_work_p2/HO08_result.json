@@ -1,0 +1,147 @@
+{
+  "schema": "wenxin-tournament-result/v1",
+  "task_id": "HO08",
+  "form": "七言或杂言歌行（12至18句，至少换韵一次）",
+  "winner_id": "R1_surgical",
+  "winner_role": "R1_surgical",
+  "winner_text": "夏末四更天未明\n单车独去听潮声\n云压东溟三万顷\n极目望断海云生\n谁知云阵连天暮\n久立沙头风卷雾\n一片溟濛迷远渡\n衣上潮痕疑是露\n忽回首\n灰蓝裂处漏金光\n烟涛尽处转苍茫\n几叶渔舟顶浪航\n橹声互答水风凉\n推车归去带潮香",
+  "winner_is_initial": false,
+  "revision_beat_initial": true,
+  "standings": [
+    {
+      "id": "R1_surgical",
+      "role": "R1_surgical",
+      "is_initial": false,
+      "wins": 3,
+      "losses": 0,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 3,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": 3,
+      "win_rate": 1.0,
+      "beat_all_initials": true
+    },
+    {
+      "id": "D1_clean",
+      "role": "D1_clean",
+      "is_initial": true,
+      "wins": 2,
+      "losses": 1,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 2,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": 1,
+      "win_rate": 0.666667,
+      "beat_all_initials": false
+    },
+    {
+      "id": "D2_gated",
+      "role": "D2_gated",
+      "is_initial": true,
+      "wins": 1,
+      "losses": 2,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 1,
+      "initial_losses": 1,
+      "initial_ties": 0,
+      "copeland": -1,
+      "win_rate": 0.333333,
+      "beat_all_initials": false
+    },
+    {
+      "id": "D3_alt",
+      "role": "D3_alt",
+      "is_initial": true,
+      "wins": 0,
+      "losses": 3,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 0,
+      "initial_losses": 2,
+      "initial_ties": 0,
+      "copeland": -3,
+      "win_rate": 0.0,
+      "beat_all_initials": false
+    }
+  ],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "D1_clean",
+      "beta_id": "D2_gated",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "D3_alt",
+      "beta_id": "D1_clean",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "D1_clean",
+      "beta_id": "R1_surgical",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "D3_alt",
+      "beta_id": "D2_gated",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "R1_surgical",
+      "beta_id": "D2_gated",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "R1_surgical",
+      "beta_id": "D3_alt",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    }
+  ],
+  "reviewers": [
+    "deepseek-v4.1-flash-internal-judge"
+  ],
+  "inter_reviewer_agreement": null,
+  "agreement_details": [],
+  "elite_guard": {
+    "policy": "所有通过硬校验的初稿永久保留；修改稿须在直接对决中击败全部初稿方可胜出。",
+    "initial_ids": [
+      "D1_clean",
+      "D2_gated",
+      "D3_alt"
+    ],
+    "qualified_revision_ids": [
+      "R1_surgical"
+    ],
+    "blocked_revisions": [],
+    "elite_fallback_used": false
+  },
+  "lineage": "C:\\Users\\HP\\Documents\\Codex\\2026-11-27\\new-chat-2\\wenxin\\poetry-cloud\\c3_lineage_holdout8.jsonl"
+}

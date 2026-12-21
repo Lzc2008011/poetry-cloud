@@ -1,0 +1,13 @@
+{
+  "reviewer": "antigravity-gemini",
+  "benchmark_id": "wenxin-holdout6b-r6-v1",
+  "blind_verified": true,
+  "judgements": [
+    {"match_id": "M01", "winner": "Alpha", "reason": "Alpha中二联「蒸颜巾雾白，贴耳剪声清。扶镜眉棱聚，停刀鬓脚成」工对精准、时间次序自然且传神；Beta颈联「推门/出户」略合掌。"},
+    {"match_id": "M02", "winner": "Alpha", "reason": "Alpha「祖院朱书拆字存」「试倚木门肩早越，无言掩户出荒园」极克制而力透纸背；Beta「今岁齐肩倍觉温」略显直说温情。"},
+    {"match_id": "M03", "winner": "Alpha", "reason": "Alpha「微潮木气翻书语」「巷口水洼浮饼户，橙灯暖影明归路」词韵雅洁圆融，精准写出积水倒影；Beta口语略多。"},
+    {"match_id": "M04", "winner": "Beta", "reason": "Beta「浑水啮锈桩根冷」「远眺货轮箱叠彩，长鸣低震苍烟笛」「旧缆沉沙苔已合，高虹影里销陈迹」声情激越、古今熔铸俱臻化境且无重字；Alpha略平且重「桥」。"},
+    {"match_id": "M05", "winner": "Beta", "reason": "Beta「野曠天低樹，寒星度水明。扁舟投夜泊，孤枕宿潮聲」四句如出一手，寒江夜泊孤舟听潮意象天衣无缝；Alpha「海潮音」微带佛典语感略隔。"},
+    {"match_id": "M06", "winner": "Alpha", "reason": "Alpha「竖领起长步」「才举足，远街拐角双灯黄」「微暖带尘融夜凉」在现代写实与古典歌行音律间平衡极佳；Beta「十一点」「一股微温略带尘」略偏白话散文。"}
+  ]
+}

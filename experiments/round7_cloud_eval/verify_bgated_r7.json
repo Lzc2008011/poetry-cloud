@@ -1,0 +1,147 @@
+{
+  "benchmark_id": "wenxin-cloud6-r7-v1",
+  "condition": "B_gated_v2_lint_r6_champ",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+  "passed": 6,
+  "total": 6,
+  "pass_rate": 1.0,
+  "tasks": [
+    {
+      "task_id": "C701",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "夜深书案冷",
+          "灯影伴残更",
+          "起视墙阴树",
+          "推窗纳晓清"
+        ],
+        "char_count": 20,
+        "prosody_status": "待人工辨读",
+        "prosody_variant": null,
+        "lint_advisory_count": 0,
+        "lint_high_repeats": []
+      }
+    },
+    {
+      "task_id": "C702",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "滩头信步晚风起",
+          "隔水楼台次第浮",
+          "轮渡一声离岸去",
+          "一江灯火送归舟"
+        ],
+        "char_count": 28,
+        "prosody_status": "待人工辨读",
+        "prosody_variant": null,
+        "end_rhyme_groups": [
+          "十一尤"
+        ],
+        "lint_advisory_count": 0,
+        "lint_high_repeats": []
+      }
+    },
+    {
+      "task_id": "C703",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "雨歇春将暮",
+          "书摊纳晚凉",
+          "油篷含湿气",
+          "残卷散芸香",
+          "银杏黄犹在",
+          "余痕淡未亡",
+          "浑如旧相识",
+          "隔世两苍茫"
+        ],
+        "char_count": 40,
+        "prosody_status": "待人工辨读",
+        "prosody_variant": null,
+        "lint_advisory_count": 0,
+        "lint_high_repeats": []
+      }
+    },
+    {
+      "task_id": "C704",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "收卷铃催人去后",
+          "长廊笑语徐行",
+          "梧桐叶落满阶庭",
+          "几宵多少事",
+          "灯下到三更",
+          "步出重门愁已卸",
+          "林梢疏处身轻",
+          "一肩书卷晚风清",
+          "回看灯火处",
+          "一半是闲情"
+        ],
+        "char_count": 60,
+        "prosody_status": "待人工辨读",
+        "prosody_variant": null,
+        "lint_advisory_count": 0,
+        "lint_high_repeats": []
+      }
+    },
+    {
+      "task_id": "C705",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "木栈风轻行客少",
+          "残荷几柄立寒光",
+          "归灯隔岸明如豆",
+          "渺渺空波下夕阳"
+        ],
+        "char_count": 28,
+        "prosody_status": "待人工辨读",
+        "prosody_variant": null,
+        "verbatim_corpus_hits": [
+          {
+            "slot": 4,
+            "text": "渺渺空波下夕阳",
+            "author": "叶梦得",
+            "title": "定风波",
+            "line_id": 43484
+          }
+        ],
+        "lint_advisory_count": 0,
+        "lint_high_repeats": []
+      }
+    },
+    {
+      "task_id": "C706",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "站台风色紧",
+          "挥手入车厢",
+          "汽笛惊寒雾",
+          "残灯照铁梁",
+          "临歧几驻足",
+          "去路正飞霜",
+          "回望归途黑",
+          "行看月满裳"
+        ],
+        "char_count": 40,
+        "prosody_status": "待人工辨读",
+        "prosody_variant": null,
+        "end_rhyme_groups": [
+          "七阳"
+        ],
+        "lint_advisory_count": 0,
+        "lint_high_repeats": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "reviewer": "deepseek-v4.1-flash-burst-judge",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "winner": "Beta",
+      "reason": "启牖承隔窗伏笔，纳星斗气象阔"
+    },
+    {
+      "matchup_id": "M002",
+      "winner": "Beta",
+      "reason": "停笔切改稿，风过自转万籁清"
+    },
+    {
+      "matchup_id": "M003",
+      "winner": "Alpha",
+      "reason": "停笔合书案情境，风过收束浑成"
+    },
+    {
+      "matchup_id": "M004",
+      "winner": "Alpha",
+      "reason": "停笔真切，合卷听风起稍落套"
+    },
+    {
+      "matchup_id": "M005",
+      "winner": "Alpha",
+      "reason": "停笔切改稿，风过较听风起自然"
+    },
+    {
+      "matchup_id": "M006",
+      "winner": "Beta",
+      "reason": "停笔承书案，脉络较起视更紧"
+    },
+    {
+      "matchup_id": "M007",
+      "winner": "Alpha",
+      "reason": "停笔自然，起看月中树语拗"
+    },
+    {
+      "matchup_id": "M008",
+      "winner": "Beta",
+      "reason": "停笔切境，数星斗稍显稚气"
+    },
+    {
+      "matchup_id": "M009",
+      "winner": "Beta",
+      "reason": "启牖准而当窗，新月与夜深相悖"
+    },
+    {
+      "matchup_id": "M010",
+      "winner": "Alpha",
+      "reason": "启牖纳星斗气象新，掩卷近套"
+    },
+    {
+      "matchup_id": "M011",
+      "winner": "Alpha",
+      "reason": "启牖炼字新，合卷听风起偏熟"
+    },
+    {
+      "matchup_id": "M012",
+      "winner": "Alpha",
+      "reason": "启牖承伏笔，纳星斗较听风起新"
+    },
+    {
+      "matchup_id": "M013",
+      "winner": "Alpha",
+      "reason": "启牖应推窗，纳星斗较树梢月切"
+    },
+    {
+      "matchup_id": "M014",
+      "winner": "Alpha",
+      "reason": "启牖气象阔，起看月中树语平拗"
+    },
+    {
+      "matchup_id": "M015",
+      "winner": "Alpha",
+      "reason": "启牖纳星斗沉着，数星斗稚"
+    },
+    {
+      "matchup_id": "M016",
+      "winner": "Alpha",
+      "reason": "掩卷通顺，开户义混且新月失当"
+    },
+    {
+      "matchup_id": "M017",
+      "winner": "Alpha",
+      "reason": "合卷平顺，开户纳新月时令不合"
+    },
+    {
+      "matchup_id": "M018",
+      "winner": "Alpha",
+      "reason": "释卷自然，开户新月悖于夜深"
+    },
+    {
+      "matchup_id": "M019",
+      "winner": "Alpha",
+      "reason": "起视应树影成画，新月犯夜半"
+    },
+    {
+      "matchup_id": "M020",
+      "winner": "Beta",
+      "reason": "开户虽混犹承推窗，起看较平"
+    },
+    {
+      "matchup_id": "M021",
+      "winner": "Beta",
+      "reason": "开户尚合开窗意，数星斗近稚"
+    },
+    {
+      "matchup_id": "M022",
+      "winner": "Alpha",
+      "reason": "掩卷较合卷典雅"
+    },
+    {
+      "matchup_id": "M023",
+      "winner": "Beta",
+      "reason": "释卷较掩卷避熟，气脉相当"
+    },
+    {
+      "matchup_id": "M024",
+      "winner": "Alpha",
+      "reason": "起视写树月实景，掩卷偏套"
+    },
+    {
+      "matchup_id": "M025",
+      "winner": "Beta",
+      "reason": "掩卷虽熟，起看月中树更平拗"
+    },
+    {
+      "matchup_id": "M026",
+      "winner": "Alpha",
+      "reason": "掩卷典雅胜合卷平实"
+    },
+    {
+      "matchup_id": "M027",
+      "winner": "Alpha",
+      "reason": "释卷炼字胜合卷"
+    },
+    {
+      "matchup_id": "M028",
+      "winner": "Beta",
+      "reason": "起视应树影有画境，合卷近套"
+    },
+    {
+      "matchup_id": "M029",
+      "winner": "Alpha",
+      "reason": "合卷通顺，起看月中树语拗"
+    },
+    {
+      "matchup_id": "M030",
+      "winner": "Beta",
+      "reason": "合卷收束稳，数星斗偏稚"
+    },
+    {
+      "matchup_id": "M031",
+      "winner": "Alpha",
+      "reason": "起视写实景，听风起稍落熟套"
+    },
+    {
+      "matchup_id": "M032",
+      "winner": "Alpha",
+      "reason": "释卷自然，起看月中树略拗"
+    },
+    {
+      "matchup_id": "M033",
+      "winner": "Beta",
+      "reason": "释卷沉着，数星斗近儿童语"
+    },
+    {
+      "matchup_id": "M034",
+      "winner": "Beta",
+      "reason": "起视较起看炼字精，画面清"
+    },
+    {
+      "matchup_id": "M035",
+      "winner": "Alpha",
+      "reason": "起视有画境，数星斗落浅俗"
+    },
+    {
+      "matchup_id": "M036",
+      "winner": "Alpha",
+      "reason": "闲立得清爽意，起看月中树拗"
+    }
+  ]
+}

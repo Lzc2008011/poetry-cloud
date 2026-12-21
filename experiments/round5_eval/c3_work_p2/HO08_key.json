@@ -1,0 +1,117 @@
+{
+  "schema": "wenxin-tournament-key/v1",
+  "task_id": "HO08",
+  "form": "七言或杂言歌行（12至18句，至少换韵一次）",
+  "rhyme_book": "平水韵",
+  "seed": "cea9b2068f2a6018d6bdfffb6897fd0477362f8f4e40d8daf646371dd9878fc4",
+  "seed_source": "sha256(task_id)",
+  "forbidden_chars": [],
+  "forbidden_terms": [],
+  "candidates": [
+    {
+      "id": "D1_clean",
+      "role": "D1_clean",
+      "text": "夏末四更天未明\n单车独去听潮声\n云压东溟三万顷\n极目望断海云生\n谁知云阵连天暮\n久立沙头风卷雾\n一片溟濛迷远渡\n衣上潮痕疑是露\n忽回首\n灰蓝裂处漏天光\n烟涛尽处转苍茫\n几叶渔舟顶浪航\n橹声互答水风凉\n推车归去带潮香",
+      "parent_id": null,
+      "note": "零卡直写。七言为主，庚—遇—阳三段换韵；久候落空后只写金缝与顶浪渔舟，不写红日升起。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "未校验（古风/歌行）",
+        "line_count": 14,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": null,
+        "prosody_review_count": null
+      }
+    },
+    {
+      "id": "D2_gated",
+      "role": "D2_gated",
+      "text": "四更骑出巷灯明\n一路潮风先有声\n大海乎\n汝亦知吾来太早\n云阵如山压海城\n久立沙头望潮生\n潮头不至天将暮\n万顷灰云遮去路\n吾且推车\n忽见金痕裂海雾\n长天一线漏晨光\n灰蓝深处起苍茫\n问船家\n几时顶浪出沧洋\n橹声遥答入青苍",
+      "parent_id": null,
+      "note": "route_gate 命中 wx-tech-song-line-shapes（歌行用长短与呼告划分声音层次）。以“大海乎”“问船家”“橹声遥答”分出独语、呼告、点名、答话，短句置于转折处。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "未校验（古风/歌行）",
+        "line_count": 15,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": null,
+        "prosody_review_count": null
+      }
+    },
+    {
+      "id": "D3_alt",
+      "role": "D3_alt",
+      "text": "四更潮气浮\n单车向海头\n云厚天如墨\n望断不见舟\n久立风吹面\n潮痕上沙路\n欲去还回首\n忽见金纹度\n灰蓝裂一缝\n漏出晓天光\n渔舟冲浪出\n帆影入苍茫",
+      "parent_id": null,
+      "note": "改作五言歌行，压缩节拍；尤—遇—阳三段换韵，十二句写足期待、落空、意外得见。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "未校验（古风/歌行）",
+        "line_count": 12,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": null,
+        "prosody_review_count": null
+      }
+    },
+    {
+      "id": "R1_surgical",
+      "role": "R1_surgical",
+      "text": "夏末四更天未明\n单车独去听潮声\n云压东溟三万顷\n极目望断海云生\n谁知云阵连天暮\n久立沙头风卷雾\n一片溟濛迷远渡\n衣上潮痕疑是露\n忽回首\n灰蓝裂处漏金光\n烟涛尽处转苍茫\n几叶渔舟顶浪航\n橹声互答水风凉\n推车归去带潮香",
+      "parent_id": "D1_clean",
+      "note": "单点外科：仅将“灰蓝裂处漏天光”改为“漏金光”，以金缝的具体色相替换泛写天光，其余逐字保留。",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "未校验（古风/歌行）",
+        "line_count": 14,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": null,
+        "prosody_review_count": null
+      }
+    }
+  ],
+  "rejected": [],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "D1_clean",
+      "beta_id": "D2_gated"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "D3_alt",
+      "beta_id": "D1_clean"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "D1_clean",
+      "beta_id": "R1_surgical"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "D3_alt",
+      "beta_id": "D2_gated"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "R1_surgical",
+      "beta_id": "D2_gated"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "R1_surgical",
+      "beta_id": "D3_alt"
+    }
+  ]
+}

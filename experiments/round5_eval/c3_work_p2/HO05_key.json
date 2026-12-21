@@ -1,0 +1,117 @@
+{
+  "schema": "wenxin-tournament-key/v1",
+  "task_id": "HO05",
+  "form": "临江仙/贺铸体",
+  "rhyme_book": "词林正韵",
+  "seed": "1e04f14f8a01cfc34447fe41c718bd0a7c0c2d2b30345578dd42f61c68383859",
+  "seed_source": "sha256(task_id)",
+  "forbidden_chars": [],
+  "forbidden_terms": [],
+  "candidates": [
+    {
+      "id": "D1_clean",
+      "role": "D1_clean",
+      "text": "长夜病床人不寐\n孤灯照壁微明\n听残药滴数寒声\n静聆余响落\n袖冷一灯青\n一线青白穿帘隙\n悄然帘外风清\n悬瓶见底漏初停\n回头眠已稳\n天外一痕星",
+      "parent_id": null,
+      "note": "零卡直写。以病床孤灯与药滴声起笔，上片守住长夜；过片借帘隙一线青白转入破晓，以瓶中滴停、回头眠稳收束，不作直抒。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "所检项符合",
+        "line_count": 10,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 0
+      }
+    },
+    {
+      "id": "D2_gated",
+      "role": "D2_gated",
+      "text": "滴沥闲听宵未半\n孤灯如豆荧荧\n药瓶点滴数寒声\n静窥垂处滴\n瓶尽一灯青\n忽有微光穿帘入\n晓风先到闲庭\n药痕垂尽晓天明\n回头人已睡\n天外落寒星",
+      "parent_id": null,
+      "note": "route_gate 判 NO_CARD_NEEDED，按无卡规则改换起笔结构：由滴沥声切入而非病床场景，上片数滴，过片以微光入帘完成夜尽。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "所检项符合",
+        "line_count": 10,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 0
+      }
+    },
+    {
+      "id": "D3_alt",
+      "role": "D3_alt",
+      "text": "手背针痕青欲暗\n床头一盏灯寒\n药流细细滴声残\n老翁眠已稳\n鼻息细如兰\n帘隙渐白侵人面\n晓光初上栏杆\n药瓶见底一身安\n回头天欲曙\n扶起对青山",
+      "parent_id": null,
+      "note": "换视点：从陪护者眼中老翁的手背针痕、鼻息与睡态落笔，改押词林第七部；过片以帘隙渐白、晓光上栏完成破晓。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "所检项符合",
+        "line_count": 10,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 0
+      }
+    },
+    {
+      "id": "R1_surgical",
+      "role": "R1_surgical",
+      "text": "长夜病床人不寐\n孤灯照壁微明\n听残药滴数寒声\n静聆余响落\n袖冷一灯青\n一线青白穿帘隙\n悄然帘外风清\n悬瓶见底漏初停\n回头呼吸稳\n天外一痕星",
+      "parent_id": "D1_clean",
+      "note": "单点外科：仅将“回头眠已稳”改为“回头呼吸稳”，以具体呼吸声承住整夜数滴后的克制情绪，其余逐字保留。",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "所检项符合",
+        "line_count": 10,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 0
+      }
+    }
+  ],
+  "rejected": [],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "D2_gated",
+      "beta_id": "D1_clean"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "D3_alt",
+      "beta_id": "D1_clean"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "R1_surgical",
+      "beta_id": "D1_clean"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "D3_alt",
+      "beta_id": "D2_gated"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "R1_surgical",
+      "beta_id": "D2_gated"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "D3_alt",
+      "beta_id": "R1_surgical"
+    }
+  ]
+}

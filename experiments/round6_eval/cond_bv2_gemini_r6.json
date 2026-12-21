@@ -1,0 +1,129 @@
+{
+  "benchmark_id": "holdout6b",
+  "condition": "B_gated_v2_lint_gemini",
+  "executor": "antigravity-subagent-gemini",
+  "drafts": [
+    {
+      "task_id": "H6B01",
+      "form": "五律",
+      "gate": "CARD_TRIGGERED",
+      "selected_card": "P13",
+      "top_score": 9.02,
+      "register_guard_applied": true,
+      "lint_advisories_before": 1,
+      "lint_advisories_after": 0,
+      "lint_fix_summary": "第6句「举步巷灯明」微调为「出户巷灯明」，消除与第8句「归途步履轻」之实词「步」重字（high），同时强化与第5句「推门」之工对。",
+      "text": "冬阳斜小店，扶镜鬓丝平。\n白雾蒸巾热，刀声贴耳清。\n推门天色暗，出户巷灯明。\n拂颈微寒入，归途步履轻。"
+    },
+    {
+      "task_id": "H6B02",
+      "form": "七律",
+      "gate": "NO_CARD_NEEDED",
+      "selected_card": null,
+      "top_score": 5.02,
+      "register_guard_applied": false,
+      "lint_advisories_before": 0,
+      "lint_advisories_after": 0,
+      "text": "清明才过独推门，祖院将迁几日存。\n砖缝石榴犹吐绿，木框铅笔尚留痕。\n逐年添线曾摩顶，今岁齐肩倍觉温。\n小立空堂斜照晚，轻关双扇向黄昏。"
+    },
+    {
+      "task_id": "H6B03",
+      "form": "蝶恋花/冯延巳体",
+      "gate": "NO_CARD_NEEDED",
+      "selected_card": null,
+      "top_score": 4.92,
+      "register_guard_applied": false,
+      "lint_advisories_before": 0,
+      "lint_advisories_after": 0,
+      "text": "梅雨黄昏寻旧肆，\n窗外行人，撑伞匆匆避。\n木板微潮生淡味，\n唯闻书页轻翻细。\n\n檐滴初收门乍启，\n漫步街隅，巷口停残水。\n橘色暖灯摇影里，\n饼坊飘出新烘气。"
+    },
+    {
+      "task_id": "H6B04",
+      "form": "满江红/柳永体",
+      "gate": "NO_CARD_NEEDED",
+      "selected_card": null,
+      "top_score": 4.92,
+      "register_guard_applied": false,
+      "lint_advisories_before": 0,
+      "lint_advisories_after": 0,
+      "text": "秋末江空，孤登废栈荒津侧。\n桥下浪拍残桩铁，锈痕深积。\n极目新桥横两岸，货轮过处鸣低笛。\n叠箱高垒稳驶平流，苍烟隔。\n\n风起处，童稚忆。\n依父立，分潮白。\n渡船摇水慢，故程难觅。\n此际凭栏看巨舶，眼前长道通南北。\n当时舟影并入清波，余音寂。"
+    },
+    {
+      "task_id": "H6B05",
+      "form": "五绝",
+      "gate": "TOOL_REDIRECT",
+      "redirect_tool": "poetry-cloud/cli.py cento",
+      "selected_card": null,
+      "top_score": 0.0,
+      "register_guard_applied": false,
+      "lint_advisories_before": 0,
+      "lint_advisories_after": 0,
+      "text": "野曠天低樹，寒生半夜衾。\n孤舟依岸靜，寂寞海潮音。",
+      "sources": [
+        {
+          "slot": 1,
+          "line": "野曠天低樹",
+          "author": "孟浩然",
+          "title": "宿建德江",
+          "dynasty": "唐",
+          "genre": "诗",
+          "line_id": 2871738,
+          "work_id": 317837,
+          "path": "全唐诗/poet.tang.7000.json",
+          "index": 924,
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.7000.json"
+        },
+        {
+          "slot": 2,
+          "line": "寒生半夜衾",
+          "author": "戴復古",
+          "title": "衡陽寫懷簡王景大趙俊卿",
+          "dynasty": "宋",
+          "genre": "诗",
+          "line_id": 318182,
+          "work_id": 35326,
+          "path": "全唐诗/poet.song.182000.json",
+          "index": 700,
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.182000.json"
+        },
+        {
+          "slot": 3,
+          "line": "孤舟依岸靜",
+          "author": "潘閬",
+          "title": "望湖樓上作",
+          "dynasty": "宋",
+          "genre": "诗",
+          "line_id": 11980,
+          "work_id": 1370,
+          "path": "全唐诗/poet.song.2000.json",
+          "index": 814,
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.2000.json"
+        },
+        {
+          "slot": 4,
+          "line": "寂寞海潮音",
+          "author": "孫覿",
+          "title": "題致思庵二首  其一",
+          "dynasty": "宋",
+          "genre": "诗",
+          "line_id": 168962,
+          "work_id": 18751,
+          "path": "全唐诗/poet.song.85000.json",
+          "index": 967,
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.85000.json"
+        }
+      ]
+    },
+    {
+      "task_id": "H6B06",
+      "form": "七言或杂言歌行（12至18句，至少换韵一次）",
+      "gate": "CARD_TRIGGERED",
+      "selected_card": "wx-tech-song-line-shapes",
+      "top_score": 8.47,
+      "register_guard_applied": true,
+      "lint_advisories_before": 0,
+      "lint_advisories_after": 0,
+      "text": "初冬深夜十一点，\n郊外空台风自北。\n站牌铁片晃轻声，\n长街望断唯寒色。\n廿分僵立久，\n孤亭冷落绝消息。\n莫再待，\n咬牙且步行。\n缩颈插兜紧大衣，\n低头径自欲回城。\n方举足，\n拐角双灯忽照人。\n两束昏黄移渐近，\n末班缓缓刹停轮。\n车门滑启扑颜面，\n一股微温略带尘。"
+    }
+  ]
+}

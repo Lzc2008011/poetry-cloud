@@ -1,0 +1,117 @@
+{
+  "seed": 20261211,
+  "conditions": [
+    "A2_frozen_r3_baseline",
+    "C2_multi_turn_evolution"
+  ],
+  "mapping": [
+    {
+      "task_id": "OE04",
+      "Alpha": "A2_frozen_r3_baseline",
+      "Beta": "C2_multi_turn_evolution",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      },
+      "Beta_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    },
+    {
+      "task_id": "OE05",
+      "Alpha": "C2_multi_turn_evolution",
+      "Beta": "A2_frozen_r3_baseline",
+      "Alpha_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      }
+    },
+    {
+      "task_id": "OE06",
+      "Alpha": "C2_multi_turn_evolution",
+      "Beta": "A2_frozen_r3_baseline",
+      "Alpha_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      }
+    },
+    {
+      "task_id": "OE07",
+      "Alpha": "A2_frozen_r3_baseline",
+      "Beta": "C2_multi_turn_evolution",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      },
+      "Beta_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    },
+    {
+      "task_id": "OE11",
+      "Alpha": "A2_frozen_r3_baseline",
+      "Beta": "C2_multi_turn_evolution",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      },
+      "Beta_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    },
+    {
+      "task_id": "OE12",
+      "Alpha": "A2_frozen_r3_baseline",
+      "Beta": "C2_multi_turn_evolution",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      },
+      "Beta_budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    }
+  ]
+}

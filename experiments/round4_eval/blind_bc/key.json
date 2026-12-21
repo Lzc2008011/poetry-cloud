@@ -1,0 +1,111 @@
+{
+  "seed": 20261202,
+  "conditions": [
+    "B_r4_knowledge_enhanced",
+    "C_poetry_cloud"
+  ],
+  "mapping": [
+    {
+      "task_id": "OE01",
+      "Alpha": "C_poetry_cloud",
+      "Beta": "B_r4_knowledge_enhanced",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "conceptions_explored": 3,
+        "revision_rounds": 1,
+        "local_poetry_cloud_calls": 3,
+        "successful_local_poetry_cloud_calls": 2,
+        "method": "poetry_cloud_3layer"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE02",
+      "Alpha": "B_r4_knowledge_enhanced",
+      "Beta": "C_poetry_cloud",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "conceptions_explored": 3,
+        "revision_rounds": 1,
+        "local_poetry_cloud_calls": 2,
+        "successful_local_poetry_cloud_calls": 1,
+        "method": "poetry_cloud_3layer"
+      }
+    },
+    {
+      "task_id": "OE03",
+      "Alpha": "C_poetry_cloud",
+      "Beta": "B_r4_knowledge_enhanced",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "conceptions_explored": 3,
+        "revision_rounds": 1,
+        "local_poetry_cloud_calls": 3,
+        "successful_local_poetry_cloud_calls": 2,
+        "method": "poetry_cloud_3layer"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE08",
+      "Alpha": "C_poetry_cloud",
+      "Beta": "B_r4_knowledge_enhanced",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "conceptions_explored": 0,
+        "revision_rounds": 3,
+        "local_poetry_cloud_calls": 8,
+        "successful_local_poetry_cloud_calls": 4,
+        "method": "poetry_cloud_3layer"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE09",
+      "Alpha": "C_poetry_cloud",
+      "Beta": "B_r4_knowledge_enhanced",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "conceptions_explored": 3,
+        "revision_rounds": 0,
+        "local_poetry_cloud_calls": 0,
+        "successful_local_poetry_cloud_calls": 0,
+        "method": "poetry_cloud_3layer"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE10",
+      "Alpha": "C_poetry_cloud",
+      "Beta": "B_r4_knowledge_enhanced",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "conceptions_explored": 3,
+        "revision_rounds": 1,
+        "local_poetry_cloud_calls": 1,
+        "successful_local_poetry_cloud_calls": 1,
+        "method": "poetry_cloud_3layer"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    }
+  ]
+}

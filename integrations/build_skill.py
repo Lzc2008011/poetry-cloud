@@ -14,6 +14,9 @@ FILES = {
     "poetics/route-index.jsonl": "route-index.jsonl",
     "poetics/pair-originals.jsonl": "pair-originals.jsonl",
     "poetics/close-pairs.jsonl": "close-pairs.jsonl",
+    "poetics/route_gate.py": "route_gate.py",
+    "round4/studies/route-index-r4.jsonl": "route-index-r4.jsonl",
+    "round4/studies/close-pairs-r4.jsonl": "close-pairs-r4.jsonl",
 
     "research/anthologies.sqlite3": "anthologies.sqlite3",
     "research/README.md": "research.md",
@@ -32,6 +35,7 @@ FILES = {
     "poetics/comparative.jsonl": "comparative.jsonl",
     "poetics/theory.jsonl": "theory.jsonl",
     "form/check.py": "form/check.py",
+    "form/lint.py": "form/lint.py",
     "form/patterns.json": "form/patterns.json",
     "form/rhyme.tsv": "form/rhyme.tsv",
     "form/README.md": "form-guide.md",

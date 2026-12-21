@@ -1,0 +1,965 @@
+{
+  "task_id": "C703",
+  "form": "五律",
+  "resolved_form": "五律",
+  "requested_variant": "仄起首句不入韵",
+  "variant": "仄起首句不入韵",
+  "rhyme_book": "平水韵",
+  "rhyme_group": null,
+  "theme": {
+    "domains": [
+      "春景芳菲"
+    ],
+    "seasons": [
+      "春"
+    ],
+    "times": []
+  },
+  "locked_slots": [],
+  "feasible": true,
+  "lint_relaxed": false,
+  "lint_threshold_used": 0,
+  "theoretical_combinations": 2073600,
+  "available_combinations": 2073600,
+  "evaluated_combinations": 64,
+  "hard_passed_count": 64,
+  "strict_hard_passed_count": 64,
+  "beam_width": 64,
+  "top_k": 3,
+  "trajectories": [
+    {
+      "text": "雨歇檐声断\n摊书拂旧尘\n纸香微带湿\n帙气暗生春\n叶染前年露\n诗题隔世人\n长街风乍起\n一树绿痕新",
+      "lines": [
+        {
+          "slot": 1,
+          "text": "雨歇檐声断",
+          "id": "S1-5",
+          "candidate_id": "S1-5",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "视角反转",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 2,
+          "text": "摊书拂旧尘",
+          "id": "S2-1",
+          "candidate_id": "S2-1",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 3,
+          "text": "纸香微带湿",
+          "id": "C34-2",
+          "candidate_id": "C34-2",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 4,
+          "text": "帙气暗生春",
+          "id": "C34-2",
+          "candidate_id": "C34-2",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 5,
+          "text": "叶染前年露",
+          "id": "C56-3",
+          "candidate_id": "C56-3",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 6,
+          "text": "诗题隔世人",
+          "id": "C56-3",
+          "candidate_id": "C56-3",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 7,
+          "text": "长街风乍起",
+          "id": "S7-12",
+          "candidate_id": "S7-12",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 8,
+          "text": "一树绿痕新",
+          "id": "S8-1",
+          "candidate_id": "S8-1",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        }
+      ],
+      "variant": "仄起首句不入韵",
+      "status": "待人工辨读",
+      "review_count": 3,
+      "features": {
+        "lint_advisory_count": 0,
+        "lexical_diversity": 1.0,
+        "theme_coherence": -0.04375,
+        "axis_signature": [
+          "视角反转",
+          "写实白描",
+          "意象通感",
+          "意象通感",
+          "意象通感",
+          "意象通感",
+          "写实白描",
+          "意象通感"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 0,
+          "VERBATIM_CORPUS": 0,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 8
+        },
+        "cue_coverage": 0.125
+      },
+      "lint": {
+        "advisory_count": 0,
+        "high_content_repeats": 0,
+        "same_couplet_repeats": 0,
+        "rhyme_repeats": 0,
+        "high_total": 0,
+        "lexical_diversity": 1.0,
+        "repeat_threshold": 2
+      },
+      "rhyme_groups": [
+        {
+          "lines": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "shared": [
+            "十一真"
+          ]
+        }
+      ],
+      "pair_units": [
+        {
+          "slots": [
+            3,
+            4
+          ],
+          "candidate_id": "C34-2"
+        },
+        {
+          "slots": [
+            5,
+            6
+          ],
+          "candidate_id": "C56-3"
+        }
+      ],
+      "locked_slots": [],
+      "open_slots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "id": "T1",
+      "line_texts": [
+        "雨歇檐声断",
+        "摊书拂旧尘",
+        "纸香微带湿",
+        "帙气暗生春",
+        "叶染前年露",
+        "诗题隔世人",
+        "长街风乍起",
+        "一树绿痕新"
+      ],
+      "provenance_mix": {
+        "USER_SEED": 0,
+        "VERBATIM_CORPUS": 0,
+        "ADAPTED_SYNTAX": 0,
+        "DERIVED_ORIGINAL": 8
+      },
+      "axis_signature": [
+        "视角反转",
+        "写实白描",
+        "意象通感",
+        "意象通感",
+        "意象通感",
+        "意象通感",
+        "写实白描",
+        "意象通感"
+      ]
+    },
+    {
+      "text": "雨歇檐声断\n摊书拂旧尘\n纸香微带湿\n帙气暗生春\n叶渍前年露\n诗成隔世人\n长街风又起\n一路绿痕新",
+      "lines": [
+        {
+          "slot": 1,
+          "text": "雨歇檐声断",
+          "id": "S1-5",
+          "candidate_id": "S1-5",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "视角反转",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 2,
+          "text": "摊书拂旧尘",
+          "id": "S2-1",
+          "candidate_id": "S2-1",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 3,
+          "text": "纸香微带湿",
+          "id": "C34-2",
+          "candidate_id": "C34-2",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 4,
+          "text": "帙气暗生春",
+          "id": "C34-2",
+          "candidate_id": "C34-2",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 5,
+          "text": "叶渍前年露",
+          "id": "C56-1",
+          "candidate_id": "C56-1",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "视角反转",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 6,
+          "text": "诗成隔世人",
+          "id": "C56-1",
+          "candidate_id": "C56-1",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "视角反转",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 7,
+          "text": "长街风又起",
+          "id": "S7-1",
+          "candidate_id": "S7-1",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 8,
+          "text": "一路绿痕新",
+          "id": "S8-10",
+          "candidate_id": "S8-10",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        }
+      ],
+      "variant": "仄起首句不入韵",
+      "status": "待人工辨读",
+      "review_count": 2,
+      "features": {
+        "lint_advisory_count": 0,
+        "lexical_diversity": 1.0,
+        "theme_coherence": -0.04375,
+        "axis_signature": [
+          "视角反转",
+          "写实白描",
+          "意象通感",
+          "意象通感",
+          "视角反转",
+          "视角反转",
+          "写实白描",
+          "写实白描"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 0,
+          "VERBATIM_CORPUS": 0,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 8
+        },
+        "cue_coverage": 0.125
+      },
+      "lint": {
+        "advisory_count": 0,
+        "high_content_repeats": 0,
+        "same_couplet_repeats": 0,
+        "rhyme_repeats": 0,
+        "high_total": 0,
+        "lexical_diversity": 1.0,
+        "repeat_threshold": 2
+      },
+      "rhyme_groups": [
+        {
+          "lines": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "shared": [
+            "十一真"
+          ]
+        }
+      ],
+      "pair_units": [
+        {
+          "slots": [
+            3,
+            4
+          ],
+          "candidate_id": "C34-2"
+        },
+        {
+          "slots": [
+            5,
+            6
+          ],
+          "candidate_id": "C56-1"
+        }
+      ],
+      "locked_slots": [],
+      "open_slots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "id": "T2",
+      "line_texts": [
+        "雨歇檐声断",
+        "摊书拂旧尘",
+        "纸香微带湿",
+        "帙气暗生春",
+        "叶渍前年露",
+        "诗成隔世人",
+        "长街风又起",
+        "一路绿痕新"
+      ],
+      "provenance_mix": {
+        "USER_SEED": 0,
+        "VERBATIM_CORPUS": 0,
+        "ADAPTED_SYNTAX": 0,
+        "DERIVED_ORIGINAL": 8
+      },
+      "axis_signature": [
+        "视角反转",
+        "写实白描",
+        "意象通感",
+        "意象通感",
+        "视角反转",
+        "视角反转",
+        "写实白描",
+        "写实白描"
+      ]
+    },
+    {
+      "text": "雨歇檐声断\n摊书拂旧尘\n纸香微带湿\n帙气暗生春\n叶褪前年碧\n诗成隔世人\n长街风乍起\n夹页绿痕新",
+      "lines": [
+        {
+          "slot": 1,
+          "text": "雨歇檐声断",
+          "id": "S1-5",
+          "candidate_id": "S1-5",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "视角反转",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 2,
+          "text": "摊书拂旧尘",
+          "id": "S2-1",
+          "candidate_id": "S2-1",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 3,
+          "text": "纸香微带湿",
+          "id": "C34-2",
+          "candidate_id": "C34-2",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 4,
+          "text": "帙气暗生春",
+          "id": "C34-2",
+          "candidate_id": "C34-2",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 5,
+          "text": "叶褪前年碧",
+          "id": "C56-4",
+          "candidate_id": "C56-4",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 6,
+          "text": "诗成隔世人",
+          "id": "C56-4",
+          "candidate_id": "C56-4",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 7,
+          "text": "长街风乍起",
+          "id": "S7-12",
+          "candidate_id": "S7-12",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 8,
+          "text": "夹页绿痕新",
+          "id": "S8-3",
+          "candidate_id": "S8-3",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        }
+      ],
+      "variant": "仄起首句不入韵",
+      "status": "待人工辨读",
+      "review_count": 2,
+      "features": {
+        "lint_advisory_count": 0,
+        "lexical_diversity": 1.0,
+        "theme_coherence": -0.04375,
+        "axis_signature": [
+          "视角反转",
+          "写实白描",
+          "意象通感",
+          "意象通感",
+          "意象通感",
+          "意象通感",
+          "写实白描",
+          "意象通感"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 0,
+          "VERBATIM_CORPUS": 0,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 8
+        },
+        "cue_coverage": 0.125
+      },
+      "lint": {
+        "advisory_count": 0,
+        "high_content_repeats": 0,
+        "same_couplet_repeats": 0,
+        "rhyme_repeats": 0,
+        "high_total": 0,
+        "lexical_diversity": 1.0,
+        "repeat_threshold": 2
+      },
+      "rhyme_groups": [
+        {
+          "lines": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "shared": [
+            "十一真"
+          ]
+        }
+      ],
+      "pair_units": [
+        {
+          "slots": [
+            3,
+            4
+          ],
+          "candidate_id": "C34-2"
+        },
+        {
+          "slots": [
+            5,
+            6
+          ],
+          "candidate_id": "C56-4"
+        }
+      ],
+      "locked_slots": [],
+      "open_slots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "id": "T3",
+      "line_texts": [
+        "雨歇檐声断",
+        "摊书拂旧尘",
+        "纸香微带湿",
+        "帙气暗生春",
+        "叶褪前年碧",
+        "诗成隔世人",
+        "长街风乍起",
+        "夹页绿痕新"
+      ],
+      "provenance_mix": {
+        "USER_SEED": 0,
+        "VERBATIM_CORPUS": 0,
+        "ADAPTED_SYNTAX": 0,
+        "DERIVED_ORIGINAL": 8
+      },
+      "axis_signature": [
+        "视角反转",
+        "写实白描",
+        "意象通感",
+        "意象通感",
+        "意象通感",
+        "意象通感",
+        "写实白描",
+        "意象通感"
+      ]
+    }
+  ],
+  "slot_drawers": {
+    "1": [
+      {
+        "id": "S1-5",
+        "candidate_id": "S1-5",
+        "text": "雨歇檐声断",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 64,
+        "selected_in": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "count": 64
+      }
+    ],
+    "2": [
+      {
+        "id": "S2-1",
+        "candidate_id": "S2-1",
+        "text": "摊书拂旧尘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 64,
+        "selected_in": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "count": 64
+      }
+    ],
+    "3": [
+      {
+        "id": "C34-2",
+        "candidate_id": "C34-2",
+        "text": "纸香微带湿",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 64,
+        "selected_in": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "count": 64
+      }
+    ],
+    "4": [
+      {
+        "id": "C34-2",
+        "candidate_id": "C34-2",
+        "text": "帙气暗生春",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 64,
+        "selected_in": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "count": 64
+      }
+    ],
+    "5": [
+      {
+        "id": "C56-1",
+        "candidate_id": "C56-1",
+        "text": "叶渍前年露",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 24,
+        "selected_in": [
+          "T2"
+        ],
+        "count": 24
+      },
+      {
+        "id": "C56-3",
+        "candidate_id": "C56-3",
+        "text": "叶染前年露",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 24,
+        "selected_in": [
+          "T1"
+        ],
+        "count": 24
+      },
+      {
+        "id": "C56-4",
+        "candidate_id": "C56-4",
+        "text": "叶褪前年碧",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 16,
+        "selected_in": [
+          "T3"
+        ],
+        "count": 16
+      }
+    ],
+    "6": [
+      {
+        "id": "C56-1",
+        "candidate_id": "C56-1",
+        "text": "诗成隔世人",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 24,
+        "selected_in": [
+          "T2"
+        ],
+        "count": 24
+      },
+      {
+        "id": "C56-3",
+        "candidate_id": "C56-3",
+        "text": "诗题隔世人",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 24,
+        "selected_in": [
+          "T1"
+        ],
+        "count": 24
+      },
+      {
+        "id": "C56-4",
+        "candidate_id": "C56-4",
+        "text": "诗成隔世人",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 16,
+        "selected_in": [
+          "T3"
+        ],
+        "count": 16
+      }
+    ],
+    "7": [
+      {
+        "id": "S7-1",
+        "candidate_id": "S7-1",
+        "text": "长街风又起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 36,
+        "selected_in": [
+          "T2"
+        ],
+        "count": 36
+      },
+      {
+        "id": "S7-12",
+        "candidate_id": "S7-12",
+        "text": "长街风乍起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 28,
+        "selected_in": [
+          "T1",
+          "T3"
+        ],
+        "count": 28
+      }
+    ],
+    "8": [
+      {
+        "id": "S8-1",
+        "candidate_id": "S8-1",
+        "text": "一树绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 6,
+        "selected_in": [
+          "T1"
+        ],
+        "count": 6
+      },
+      {
+        "id": "S8-2",
+        "candidate_id": "S8-2",
+        "text": "满眼绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 6,
+        "selected_in": [],
+        "count": 6
+      },
+      {
+        "id": "S8-3",
+        "candidate_id": "S8-3",
+        "text": "夹页绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 6,
+        "selected_in": [
+          "T3"
+        ],
+        "count": 6
+      },
+      {
+        "id": "S8-4",
+        "candidate_id": "S8-4",
+        "text": "深巷绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 6,
+        "selected_in": [],
+        "count": 6
+      },
+      {
+        "id": "S8-10",
+        "candidate_id": "S8-10",
+        "text": "一路绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 5,
+        "selected_in": [
+          "T2"
+        ],
+        "count": 5
+      }
+    ]
+  },
+  "diversity": {
+    "open_slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pairwise": [
+      {
+        "pair": "T1-T2",
+        "different_open_slots": 4,
+        "open_slots": 8,
+        "ratio": 0.5
+      },
+      {
+        "pair": "T1-T3",
+        "different_open_slots": 3,
+        "open_slots": 8,
+        "ratio": 0.375
+      },
+      {
+        "pair": "T2-T3",
+        "different_open_slots": 3,
+        "open_slots": 8,
+        "ratio": 0.375
+      }
+    ],
+    "min_open_slot_difference": 0.375,
+    "threshold": 0.5,
+    "diversity_satisfied": false,
+    "relaxed": true,
+    "axes_covered": [
+      "写实白描",
+      "意象通感",
+      "视角反转"
+    ]
+  },
+  "filter_stats": {
+    "candidates_line": 48,
+    "candidates_pair": 20,
+    "forbidden_rejected": 0,
+    "width_rejected": 0,
+    "prosody_line_rejected": 0,
+    "season_time_pruned": 0,
+    "theme_domain_pruned": 0,
+    "variant_rhyme_pruned": 460,
+    "beam_pruned": 2180,
+    "final_prosody_rejected": 0,
+    "lint_strict_rejected": 0
+  },
+  "warnings": [],
+  "search_scope": "有界束搜索：理论组合按句位/联位候选数相乘；束宽内逐层剪枝，空轨迹不代表全空间无解。所有过滤规则均为确定性编辑启发式。",
+  "elapsed_seconds": 0.092,
+  "forbidden_chars": [],
+  "forbidden_terms": [
+    "时光",
+    "岁月",
+    "缘分"
+  ],
+  "cues": [
+    "春",
+    "雨",
+    "书",
+    "纸",
+    "叶",
+    "诗",
+    "旧",
+    "风"
+  ],
+  "user_seed_lines": []
+}

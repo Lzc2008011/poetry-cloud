@@ -1,0 +1,146 @@
+{
+  "schema": "wenxin-tournament-result/v1",
+  "task_id": "HO07",
+  "form": "五绝",
+  "winner_id": "D1_cento",
+  "winner_role": "D1_cento",
+  "winner_text": "明月松間照\n秋山起暮鐘\n寒泉初夜後\n晚水獨芙蓉",
+  "winner_is_initial": true,
+  "revision_beat_initial": false,
+  "standings": [
+    {
+      "id": "D1_cento",
+      "role": "D1_cento",
+      "is_initial": true,
+      "wins": 3,
+      "losses": 0,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 3,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": 3,
+      "win_rate": 1.0,
+      "beat_all_initials": false
+    },
+    {
+      "id": "D2_cento",
+      "role": "D2_cento",
+      "is_initial": true,
+      "wins": 2,
+      "losses": 1,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 2,
+      "initial_losses": 1,
+      "initial_ties": 0,
+      "copeland": 1,
+      "win_rate": 0.666667,
+      "beat_all_initials": false
+    },
+    {
+      "id": "D3_cento",
+      "role": "D3_cento",
+      "is_initial": true,
+      "wins": 1,
+      "losses": 2,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 1,
+      "initial_losses": 2,
+      "initial_ties": 0,
+      "copeland": -1,
+      "win_rate": 0.333333,
+      "beat_all_initials": false
+    },
+    {
+      "id": "D4_cento",
+      "role": "D4_cento",
+      "is_initial": true,
+      "wins": 0,
+      "losses": 3,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 0,
+      "initial_losses": 3,
+      "initial_ties": 0,
+      "copeland": -3,
+      "win_rate": 0.0,
+      "beat_all_initials": false
+    }
+  ],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "D2_cento",
+      "beta_id": "D1_cento",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "D3_cento",
+      "beta_id": "D1_cento",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "D1_cento",
+      "beta_id": "D4_cento",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "D2_cento",
+      "beta_id": "D3_cento",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "D2_cento",
+      "beta_id": "D4_cento",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "D3_cento",
+      "beta_id": "D4_cento",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    }
+  ],
+  "reviewers": [
+    "deepseek-v4.1-flash-internal-judge"
+  ],
+  "inter_reviewer_agreement": null,
+  "agreement_details": [],
+  "elite_guard": {
+    "policy": "所有通过硬校验的初稿永久保留；修改稿须在直接对决中击败全部初稿方可胜出。",
+    "initial_ids": [
+      "D1_cento",
+      "D2_cento",
+      "D3_cento",
+      "D4_cento"
+    ],
+    "qualified_revision_ids": [],
+    "blocked_revisions": [],
+    "elite_fallback_used": false
+  },
+  "lineage": "C:\\Users\\HP\\Documents\\Codex\\2026-11-27\\new-chat-2\\wenxin\\poetry-cloud\\c3_lineage_holdout8.jsonl"
+}

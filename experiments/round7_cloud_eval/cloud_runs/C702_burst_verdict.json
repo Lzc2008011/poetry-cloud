@@ -1,0 +1,185 @@
+{
+  "reviewer": "deepseek-v4.1-flash-burst-judge",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "winner": "Alpha",
+      "reason": "数过雁寄思归，远胜四野陈套"
+    },
+    {
+      "matchup_id": "M002",
+      "winner": "Beta",
+      "reason": "独上看月出真切，四野不谐江滩"
+    },
+    {
+      "matchup_id": "M003",
+      "winner": "Alpha",
+      "reason": "缓步合散步意，四野景隔"
+    },
+    {
+      "matchup_id": "M004",
+      "winner": "Alpha",
+      "reason": "久立看落照合微怅，四野陈套"
+    },
+    {
+      "matchup_id": "M005",
+      "winner": "Beta",
+      "reason": "看落照平顺，四野与楼灯不谐"
+    },
+    {
+      "matchup_id": "M006",
+      "winner": "Beta",
+      "reason": "立尽黄昏绵密，四野陈套隔景"
+    },
+    {
+      "matchup_id": "M007",
+      "winner": "Beta",
+      "reason": "立尽黄昏数雁，寄怅最深"
+    },
+    {
+      "matchup_id": "M008",
+      "winner": "Beta",
+      "reason": "拾残叶虽纤，犹胜四野陈套"
+    },
+    {
+      "matchup_id": "M009",
+      "winner": "Beta",
+      "reason": "独步应散步，数雁较看月更切"
+    },
+    {
+      "matchup_id": "M010",
+      "winner": "Alpha",
+      "reason": "数雁寄归思，看月出偏熟"
+    },
+    {
+      "matchup_id": "M011",
+      "winner": "Alpha",
+      "reason": "数雁接归舟有寄，落照稍常"
+    },
+    {
+      "matchup_id": "M012",
+      "winner": "Beta",
+      "reason": "独步数雁切题，落照意象平"
+    },
+    {
+      "matchup_id": "M013",
+      "winner": "Beta",
+      "reason": "数雁寓思归，立尽看月稍熟"
+    },
+    {
+      "matchup_id": "M014",
+      "winner": "Beta",
+      "reason": "同用数雁，独步应散步胜立尽"
+    },
+    {
+      "matchup_id": "M015",
+      "winner": "Beta",
+      "reason": "数雁寄怅深，拾残叶纤巧"
+    },
+    {
+      "matchup_id": "M016",
+      "winner": "Alpha",
+      "reason": "独上合独游，缓步无独意"
+    },
+    {
+      "matchup_id": "M017",
+      "winner": "Beta",
+      "reason": "独上长堤点独游，落照稍平"
+    },
+    {
+      "matchup_id": "M018",
+      "winner": "Alpha",
+      "reason": "独上点明独游，胜缓步看落照"
+    },
+    {
+      "matchup_id": "M019",
+      "winner": "Beta",
+      "reason": "独上长堤切独游，立尽无独"
+    },
+    {
+      "matchup_id": "M020",
+      "winner": "Beta",
+      "reason": "数雁寓归思，立尽绵长胜看月"
+    },
+    {
+      "matchup_id": "M021",
+      "winner": "Alpha",
+      "reason": "看月出气象较阔，拾叶纤"
+    },
+    {
+      "matchup_id": "M022",
+      "winner": "Alpha",
+      "reason": "久立看落照合微怅，月出稍常"
+    },
+    {
+      "matchup_id": "M023",
+      "winner": "Beta",
+      "reason": "同为缓步，月出较落照醒"
+    },
+    {
+      "matchup_id": "M024",
+      "winner": "Beta",
+      "reason": "立尽黄昏绵长，缓步稍平"
+    },
+    {
+      "matchup_id": "M025",
+      "winner": "Beta",
+      "reason": "数雁寄怅，立尽胜缓步看月"
+    },
+    {
+      "matchup_id": "M026",
+      "winner": "Alpha",
+      "reason": "缓步看月尚顺，拾残叶造作"
+    },
+    {
+      "matchup_id": "M027",
+      "winner": "Alpha",
+      "reason": "久立看落照，较缓步更沉"
+    },
+    {
+      "matchup_id": "M028",
+      "winner": "Alpha",
+      "reason": "立尽黄昏积势，久立稍弱"
+    },
+    {
+      "matchup_id": "M029",
+      "winner": "Alpha",
+      "reason": "数雁寓思归，气象较落照深"
+    },
+    {
+      "matchup_id": "M030",
+      "winner": "Beta",
+      "reason": "看落照合微怅，拾残叶纤"
+    },
+    {
+      "matchup_id": "M031",
+      "winner": "Alpha",
+      "reason": "立尽黄昏绵密，缓步落照平"
+    },
+    {
+      "matchup_id": "M032",
+      "winner": "Alpha",
+      "reason": "数雁寄归思，胜缓步落照"
+    },
+    {
+      "matchup_id": "M033",
+      "winner": "Beta",
+      "reason": "看落照尚顺，拾残叶偏造"
+    },
+    {
+      "matchup_id": "M034",
+      "winner": "Beta",
+      "reason": "同立尽，数雁寄怅胜看月"
+    },
+    {
+      "matchup_id": "M035",
+      "winner": "Beta",
+      "reason": "立尽黄昏有致，拾叶纤巧"
+    },
+    {
+      "matchup_id": "M036",
+      "winner": "Beta",
+      "reason": "数雁寓归思，拾残叶琐碎"
+    }
+  ]
+}

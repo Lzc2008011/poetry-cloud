@@ -1,0 +1,107 @@
+{
+  "condition": "C4_branch2_alt_lint",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+  "benchmark_id": "wenxin-holdout6b-r6-v1",
+  "drafts": [
+    {
+      "task_id": "H6B01",
+      "form": "五律",
+      "text": "剪声才贴耳，白雾绕巾生。镜里鬓丝细，梳边雪屑轻。门开天已暮，巷暗一灯明。领口薄寒入，长街树影清。"
+    },
+    {
+      "task_id": "H6B02",
+      "form": "七律",
+      "text": "重到推扉寻往迹，末痕才及客腰身。残墙缝口榴初坼，朽木框中字尚真。久立摩挲沟自暖，将行又止刻前尘。掌宽恰覆数纹小，指下高低是旧春。"
+    },
+    {
+      "task_id": "H6B03",
+      "form": "蝶恋花/冯延巳体",
+      "text": "雨脚斜穿街角树，花伞匆匆，湿透橱窗路。旧架潮生书页语，低头忽觉檐声住。雨歇推门随步去，积水浮晖，橘晕灯临户。巷口一洼灯影聚，麦香和影浮将暮。"
+    },
+    {
+      "task_id": "H6B04",
+      "form": "满江红/柳永体",
+      "text": "霜落长洲，潮打锈桩声未息。临废埠上西风急，晚天寒色。巨舶拖烟云欲暮，新桥跨浪秋空窄。听汽笛声乍散空濛，无人迹。记年少，渔火出，风乍起，芦花白。父携儿手立，渡轮吹笛。慢渡摇波江面阔，父言对岸灯如织。认旧码头已没寒汀，烟波寂。"
+    },
+    {
+      "task_id": "H6B05",
+      "form": "五绝",
+      "text": "野曠天低樹，寒沙聚夜鷗。泊舟亭下水，万弩落潮头。",
+      "sources": [
+        {
+          "slot": 1,
+          "line": "野曠天低樹",
+          "author": "孟浩然",
+          "title": "宿建德江",
+          "dynasty": "唐",
+          "genre": "诗",
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.7000.json",
+          "sources": [
+            {
+              "path": "全唐诗/poet.tang.7000.json",
+              "blob": "89c1bf58a8678dd89ecb10f1a5857dda77e71f19",
+              "url": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.7000.json",
+              "index": 924
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "line": "寒沙聚夜鷗",
+          "author": "張均",
+          "title": "和尹懋秋夜遊㴩湖二首 一",
+          "dynasty": "唐",
+          "genre": "诗",
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.4000.json",
+          "sources": [
+            {
+              "path": "全唐诗/poet.tang.4000.json",
+              "blob": "10f40b81d9aad88adfc94443a7a5cd114de6b8a7",
+              "url": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.4000.json",
+              "index": 854
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "line": "泊舟亭下水",
+          "author": "孔平仲",
+          "title": "招常父承君舟中觀雪",
+          "dynasty": "宋",
+          "genre": "诗",
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.53000.json",
+          "sources": [
+            {
+              "path": "全唐诗/poet.song.53000.json",
+              "blob": "ce41df0b2c691266f8fb6545531c034ab0700d88",
+              "url": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.song.53000.json",
+              "index": 281
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "line": "万弩落潮头",
+          "author": "刘辰翁",
+          "title": "唐多令",
+          "dynasty": "宋",
+          "genre": "词",
+          "source": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.17000.json",
+          "sources": [
+            {
+              "path": "宋词/ci.song.17000.json",
+              "blob": "d5a986bce25ad77b6899b4f7ca84e6ce47e65d15",
+              "url": "https://raw.githubusercontent.com/chinese-poetry/chinese-poetry/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%AE%8B%E8%AF%8D/ci.song.17000.json",
+              "index": 448
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "H6B06",
+      "form": "歌行",
+      "text": "十一点钟郊外站，铁牌摇响入寒更。长椅一条霜气重，二十分钟未见灯。裹衣欲作徒步计，风透衣缝粟暗生。回望来路无人影，咬牙欲步向城行。忽有微明浮拐角，两束昏黄破夜长。公交缓缓靠牌停，门滑开时泄暖光。扑面微温尘味起，上车投币坐空厢。呵气窗边生薄雾，车动街灯过眼凉。"
+    }
+  ]
+}

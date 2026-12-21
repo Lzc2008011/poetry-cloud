@@ -1,0 +1,35 @@
+{
+  "reviewer": "deepseek-v4.1-flash-internal-judge",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "winner": "Alpha",
+      "reason": "Alpha 以露珠之清压过遥灯照水之白，末句翻出比较，收束有思致；Beta 前二句摹悬滴生动，第四句另起灯影，少一层转折。"
+    },
+    {
+      "matchup_id": "M002",
+      "winner": "Alpha",
+      "reason": "Alpha 残溜、悬影、乱水光纯用古典语汇，气脉一贯；Beta 的『操场』『镜面』语近现代，且『灯』字两见，二十字中见窘。"
+    },
+    {
+      "matchup_id": "M003",
+      "winner": "Alpha",
+      "reason": "『恋』字使残溜有情，恰能托住下句『欲坠犹悬』的迟疑；『系』只写物理牵系，少一层情味。"
+    },
+    {
+      "matchup_id": "M004",
+      "winner": "Beta",
+      "reason": "Beta 由启户、坠露到灯影相较，二十字意脉完整；Alpha 现代词与重字并见，明显逊色。"
+    },
+    {
+      "matchup_id": "M005",
+      "winner": "Alpha",
+      "reason": "Alpha 起句『启户』『初霁』自然，结以一滴之清胜水面浮灯，思致含蓄；Beta 意象平实，收束无余味。"
+    },
+    {
+      "matchup_id": "M006",
+      "winner": "Alpha",
+      "reason": "Alpha 纯以残溜悬影写静夜，语感统一；Beta 『操场』『镜面』生硬，又『灯』字两出，伤其简净。"
+    }
+  ]
+}

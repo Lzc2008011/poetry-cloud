@@ -1,0 +1,691 @@
+{
+  "state": {
+    "task_id": "C702",
+    "form": "七绝",
+    "resolved_form": "七绝",
+    "requested_variant": "平起首句不入韵",
+    "variant": "平起首句不入韵",
+    "rhyme_book": "平水韵",
+    "rhyme_group": null,
+    "theme": {
+      "domains": [
+        "夜月",
+        "江河水域",
+        "獨行羈旅",
+        "秋令",
+        "送別離情"
+      ],
+      "seasons": [
+        "秋"
+      ],
+      "times": []
+    },
+    "locked_slots": [
+      4
+    ],
+    "feasible": true,
+    "lint_relaxed": false,
+    "lint_threshold_used": 0,
+    "theoretical_combinations": 1728,
+    "available_combinations": 1728,
+    "evaluated_combinations": 64,
+    "hard_passed_count": 22,
+    "strict_hard_passed_count": 22,
+    "beam_width": 64,
+    "top_k": 3,
+    "trajectories": [
+      {
+        "text": "晚风微冷客衣薄\n万户楼光次第浮\n四野碧云秋日暮\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风微冷客衣薄",
+            "id": "S1-4",
+            "candidate_id": "S1-4",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "万户楼光次第浮",
+            "id": "S2-10",
+            "candidate_id": "S2-10",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "视角反转",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "四野碧云秋日暮",
+            "id": "S3-12",
+            "candidate_id": "S3-12",
+            "provenance": "VERBATIM_CORPUS",
+            "axis": "意象通感",
+            "source_ref": "吴潜《青玉案》",
+            "note": "逐字原引",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 2,
+        "features": {
+          "lint_advisory_count": 0,
+          "lexical_diversity": 1.0,
+          "theme_coherence": 0.5375,
+          "axis_signature": [
+            "写实白描",
+            "视角反转",
+            "意象通感",
+            "用户锁定"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 1,
+            "ADAPTED_SYNTAX": 0,
+            "DERIVED_ORIGINAL": 2
+          },
+          "cue_coverage": 0.1875
+        },
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "rhyme_groups": [
+          {
+            "lines": [
+              2,
+              4
+            ],
+            "shared": [
+              "十一尤"
+            ]
+          }
+        ],
+        "pair_units": [],
+        "locked_slots": [
+          4
+        ],
+        "open_slots": [
+          1,
+          2,
+          3
+        ],
+        "id": "T1",
+        "line_texts": [
+          "晚风微冷客衣薄",
+          "万户楼光次第浮",
+          "四野碧云秋日暮",
+          "一江灯火送归舟"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 1,
+          "VERBATIM_CORPUS": 1,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 2
+        },
+        "axis_signature": [
+          "写实白描",
+          "视角反转",
+          "意象通感",
+          "用户锁定"
+        ]
+      },
+      {
+        "text": "晚风渐紧客衣薄\n对岸星窗次第浮\n四野碧云秋日暮\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "晚风渐紧客衣薄",
+            "id": "S1-3",
+            "candidate_id": "S1-3",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "对岸星窗次第浮",
+            "id": "S2-7",
+            "candidate_id": "S2-7",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "意象通感",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "四野碧云秋日暮",
+            "id": "S3-12",
+            "candidate_id": "S3-12",
+            "provenance": "VERBATIM_CORPUS",
+            "axis": "意象通感",
+            "source_ref": "吴潜《青玉案》",
+            "note": "逐字原引",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 2,
+        "features": {
+          "lint_advisory_count": 0,
+          "lexical_diversity": 1.0,
+          "theme_coherence": 0.65,
+          "axis_signature": [
+            "写实白描",
+            "意象通感",
+            "意象通感",
+            "用户锁定"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 1,
+            "ADAPTED_SYNTAX": 0,
+            "DERIVED_ORIGINAL": 2
+          },
+          "cue_coverage": 0.1875
+        },
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "rhyme_groups": [
+          {
+            "lines": [
+              2,
+              4
+            ],
+            "shared": [
+              "十一尤"
+            ]
+          }
+        ],
+        "pair_units": [],
+        "locked_slots": [
+          4
+        ],
+        "open_slots": [
+          1,
+          2,
+          3
+        ],
+        "id": "T2",
+        "line_texts": [
+          "晚风渐紧客衣薄",
+          "对岸星窗次第浮",
+          "四野碧云秋日暮",
+          "一江灯火送归舟"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 1,
+          "VERBATIM_CORPUS": 1,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 2
+        },
+        "axis_signature": [
+          "写实白描",
+          "意象通感",
+          "意象通感",
+          "用户锁定"
+        ]
+      },
+      {
+        "text": "滩头风急客衣薄\n隔岸星窗次第浮\n四野碧云秋日暮\n一江灯火送归舟",
+        "lines": [
+          {
+            "slot": 1,
+            "text": "滩头风急客衣薄",
+            "id": "S1-8",
+            "candidate_id": "S1-8",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "写实白描",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 2,
+            "text": "隔岸星窗次第浮",
+            "id": "S2-8",
+            "candidate_id": "S2-8",
+            "provenance": "DERIVED_ORIGINAL",
+            "axis": "意象通感",
+            "source_ref": "",
+            "note": "",
+            "locked": false
+          },
+          {
+            "slot": 3,
+            "text": "四野碧云秋日暮",
+            "id": "S3-12",
+            "candidate_id": "S3-12",
+            "provenance": "VERBATIM_CORPUS",
+            "axis": "意象通感",
+            "source_ref": "吴潜《青玉案》",
+            "note": "逐字原引",
+            "locked": false
+          },
+          {
+            "slot": 4,
+            "text": "一江灯火送归舟",
+            "id": "SEED-4",
+            "candidate_id": "SEED-4",
+            "provenance": "USER_SEED",
+            "axis": "用户锁定",
+            "source_ref": "user_seed_lines",
+            "note": "lock_mode=exact",
+            "locked": true
+          }
+        ],
+        "variant": "平起首句不入韵",
+        "status": "待人工辨读",
+        "review_count": 2,
+        "features": {
+          "lint_advisory_count": 0,
+          "lexical_diversity": 1.0,
+          "theme_coherence": 0.65,
+          "axis_signature": [
+            "写实白描",
+            "意象通感",
+            "意象通感",
+            "用户锁定"
+          ],
+          "provenance_mix": {
+            "USER_SEED": 1,
+            "VERBATIM_CORPUS": 1,
+            "ADAPTED_SYNTAX": 0,
+            "DERIVED_ORIGINAL": 2
+          },
+          "cue_coverage": 0.1875
+        },
+        "lint": {
+          "advisory_count": 0,
+          "high_content_repeats": 0,
+          "same_couplet_repeats": 0,
+          "rhyme_repeats": 0,
+          "high_total": 0,
+          "lexical_diversity": 1.0,
+          "repeat_threshold": 2
+        },
+        "rhyme_groups": [
+          {
+            "lines": [
+              2,
+              4
+            ],
+            "shared": [
+              "十一尤"
+            ]
+          }
+        ],
+        "pair_units": [],
+        "locked_slots": [
+          4
+        ],
+        "open_slots": [
+          1,
+          2,
+          3
+        ],
+        "id": "T3",
+        "line_texts": [
+          "滩头风急客衣薄",
+          "隔岸星窗次第浮",
+          "四野碧云秋日暮",
+          "一江灯火送归舟"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 1,
+          "VERBATIM_CORPUS": 1,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 2
+        },
+        "axis_signature": [
+          "写实白描",
+          "意象通感",
+          "意象通感",
+          "用户锁定"
+        ]
+      }
+    ],
+    "slot_drawers": {
+      "1": [
+        {
+          "id": "S1-3",
+          "candidate_id": "S1-3",
+          "text": "晚风渐紧客衣薄",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 4,
+          "selected_in": [
+            "T2"
+          ],
+          "count": 4
+        },
+        {
+          "id": "S1-4",
+          "candidate_id": "S1-4",
+          "text": "晚风微冷客衣薄",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 4,
+          "selected_in": [
+            "T1"
+          ],
+          "count": 4
+        },
+        {
+          "id": "S1-5",
+          "candidate_id": "S1-5",
+          "text": "霜风渐紧客衣薄",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 4,
+          "selected_in": [],
+          "count": 4
+        },
+        {
+          "id": "S1-8",
+          "candidate_id": "S1-8",
+          "text": "滩头风急客衣薄",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 4,
+          "selected_in": [
+            "T3"
+          ],
+          "count": 4
+        },
+        {
+          "id": "S1-9",
+          "candidate_id": "S1-9",
+          "text": "芦花风起客衣薄",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 4,
+          "selected_in": [],
+          "count": 4
+        }
+      ],
+      "2": [
+        {
+          "id": "S2-10",
+          "candidate_id": "S2-10",
+          "text": "万户楼光次第浮",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "视角反转",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 6,
+          "selected_in": [
+            "T1"
+          ],
+          "count": 6
+        },
+        {
+          "id": "S2-5",
+          "candidate_id": "S2-5",
+          "text": "十里楼台次第浮",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "视角反转",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 6,
+          "selected_in": [],
+          "count": 6
+        },
+        {
+          "id": "S2-7",
+          "candidate_id": "S2-7",
+          "text": "对岸星窗次第浮",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 5,
+          "selected_in": [
+            "T2"
+          ],
+          "count": 5
+        },
+        {
+          "id": "S2-8",
+          "candidate_id": "S2-8",
+          "text": "隔岸星窗次第浮",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象通感",
+          "source_ref": "",
+          "note": "",
+          "locked": false,
+          "poems": 5,
+          "selected_in": [
+            "T3"
+          ],
+          "count": 5
+        }
+      ],
+      "3": [
+        {
+          "id": "S3-12",
+          "candidate_id": "S3-12",
+          "text": "四野碧云秋日暮",
+          "provenance": "VERBATIM_CORPUS",
+          "axis": "意象通感",
+          "source_ref": "吴潜《青玉案》",
+          "note": "逐字原引",
+          "locked": false,
+          "poems": 22,
+          "selected_in": [
+            "T1",
+            "T2",
+            "T3"
+          ],
+          "count": 22
+        }
+      ],
+      "4": [
+        {
+          "id": "SEED-4",
+          "candidate_id": "SEED-4",
+          "text": "一江灯火送归舟",
+          "provenance": "USER_SEED",
+          "axis": "用户锁定",
+          "source_ref": "user_seed_lines",
+          "note": "lock_mode=exact",
+          "locked": true,
+          "poems": 22,
+          "selected_in": [
+            "T1",
+            "T2",
+            "T3"
+          ],
+          "count": 22
+        }
+      ]
+    },
+    "diversity": {
+      "open_slots": [
+        1,
+        2,
+        3
+      ],
+      "pairwise": [
+        {
+          "pair": "T1-T2",
+          "different_open_slots": 2,
+          "open_slots": 3,
+          "ratio": 0.6667
+        },
+        {
+          "pair": "T1-T3",
+          "different_open_slots": 2,
+          "open_slots": 3,
+          "ratio": 0.6667
+        },
+        {
+          "pair": "T2-T3",
+          "different_open_slots": 2,
+          "open_slots": 3,
+          "ratio": 0.6667
+        }
+      ],
+      "min_open_slot_difference": 0.6667,
+      "threshold": 0.5,
+      "diversity_satisfied": true,
+      "relaxed": false,
+      "axes_covered": [
+        "写实白描",
+        "意象通感",
+        "用户锁定",
+        "视角反转"
+      ]
+    },
+    "filter_stats": {
+      "candidates_line": 36,
+      "candidates_pair": 0,
+      "forbidden_rejected": 0,
+      "width_rejected": 0,
+      "prosody_line_rejected": 0,
+      "season_time_pruned": 0,
+      "theme_domain_pruned": 0,
+      "variant_rhyme_pruned": 0,
+      "beam_pruned": 784,
+      "final_prosody_rejected": 0,
+      "lint_strict_rejected": 42
+    },
+    "warnings": [],
+    "search_scope": "有界束搜索：理论组合按句位/联位候选数相乘；束宽内逐层剪枝，空轨迹不代表全空间无解。所有过滤规则均为确定性编辑启发式。",
+    "elapsed_seconds": 0.0411,
+    "forbidden_chars": [],
+    "forbidden_terms": [],
+    "cues": [
+      "秋",
+      "江",
+      "灯",
+      "舟",
+      "渡",
+      "暮",
+      "客",
+      "水"
+    ],
+    "user_seed_lines": [
+      {
+        "slot": 4,
+        "text": "一江灯火送归舟",
+        "lock_mode": "exact"
+      }
+    ]
+  },
+  "target_slots": [
+    3
+  ],
+  "replacement_candidates": [
+    {
+      "text": "独步长堤数过雁",
+      "provenance": "DERIVED_ORIGINAL",
+      "axis": "写实白描",
+      "note": "独步数雁的现场动作"
+    },
+    {
+      "text": "独上长堤看月出",
+      "provenance": "DERIVED_ORIGINAL",
+      "axis": "视角反转",
+      "note": "登堤看月的抬升"
+    },
+    {
+      "text": "缓步长堤看月出",
+      "provenance": "DERIVED_ORIGINAL",
+      "axis": "视角反转",
+      "note": "缓步看月的从容"
+    },
+    {
+      "text": "久立滩头看落照",
+      "provenance": "DERIVED_ORIGINAL",
+      "axis": "写实白描",
+      "note": "久立看落照的凝望"
+    },
+    {
+      "text": "缓步长堤看落照",
+      "provenance": "DERIVED_ORIGINAL",
+      "axis": "写实白描",
+      "note": "缓步看落照的晚景"
+    },
+    {
+      "text": "立尽黄昏看月出",
+      "provenance": "DERIVED_ORIGINAL",
+      "axis": "视角反转",
+      "note": "立尽黄昏的时间推进"
+    },
+    {
+      "text": "立尽黄昏数过雁",
+      "provenance": "DERIVED_ORIGINAL",
+      "axis": "写实白描",
+      "note": "黄昏数雁的羁旅感"
+    },
+    {
+      "text": "缓步长堤拾残叶",
+      "provenance": "DERIVED_ORIGINAL",
+      "axis": "意象通感",
+      "note": "拾叶的触觉细节"
+    }
+  ]
+}

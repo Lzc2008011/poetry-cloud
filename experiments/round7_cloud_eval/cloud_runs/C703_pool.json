@@ -1,0 +1,703 @@
+{
+  "task_id": "C703",
+  "form": "五律",
+  "variant": "仄起首句不入韵",
+  "rhyme_book": "平水韵",
+  "cues": [
+    "春",
+    "雨",
+    "书",
+    "纸",
+    "叶",
+    "诗",
+    "旧",
+    "风"
+  ],
+  "forbidden_chars": [],
+  "forbidden_terms": [
+    "时光",
+    "岁月",
+    "缘分"
+  ],
+  "user_seed_lines": [],
+  "slot_candidates": {
+    "1": [
+      {
+        "id": "S1-1",
+        "text": "雨歇檐犹滴",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-2",
+        "text": "雨歇云初散",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-3",
+        "text": "雨霁云犹湿",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-4",
+        "text": "雨过苔犹湿",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-5",
+        "text": "雨歇檐声断",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-6",
+        "text": "雨歇阶犹湿",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-7",
+        "text": "雨过阶犹湿",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-8",
+        "text": "雨止檐犹滴",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-9",
+        "text": "雨歇庭初静",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-10",
+        "text": "雨歇帘初卷",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-11",
+        "text": "雨过苔初润",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S1-12",
+        "text": "雨歇阶初静",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "2": [
+      {
+        "id": "S2-1",
+        "text": "摊书拂旧尘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-2",
+        "text": "翻书拂旧尘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-3",
+        "text": "摊书见旧人",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-4",
+        "text": "翻书认旧人",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-5",
+        "text": "题书寄旧人",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-6",
+        "text": "微潮浥旧尘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-7",
+        "text": "书摊乍拂尘",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "写实白描",
+        "source_ref": "徐積《代人進太皇輓詞 其四》「窗留舊簡書」陈设骨架",
+        "note": "书摊拂尘的现场骨架"
+      },
+      {
+        "id": "S2-8",
+        "text": "低眉嗅旧尘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-9",
+        "text": "低眉忆旧人",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-10",
+        "text": "翻书似见人",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-11",
+        "text": "开编见旧人",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-12",
+        "text": "开函见旧人",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "7": [
+      {
+        "id": "S7-1",
+        "text": "长街风又起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S7-2",
+        "text": "回身街渐暝",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S7-3",
+        "text": "抬头天转碧",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S7-4",
+        "text": "抬头云破处",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S7-5",
+        "text": "长街人渐散",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S7-6",
+        "text": "回身灯已上",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S7-7",
+        "text": "长街灯渐上",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S7-8",
+        "text": "回眸街已湿",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S7-9",
+        "text": "长街烟未散",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S7-10",
+        "text": "街灯初上处",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S7-11",
+        "text": "回身烟正起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S7-12",
+        "text": "长街风乍起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "8": [
+      {
+        "id": "S8-1",
+        "text": "一树绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S8-2",
+        "text": "满眼绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S8-3",
+        "text": "夹页绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S8-4",
+        "text": "深巷绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S8-5",
+        "text": "小径绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S8-6",
+        "text": "满路绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S8-7",
+        "text": "字里绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S8-8",
+        "text": "满院绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S8-9",
+        "text": "半巷绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S8-10",
+        "text": "一路绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S8-11",
+        "text": "小院绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S8-12",
+        "text": "绕巷绿痕新",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      }
+    ]
+  },
+  "couplet_candidates": {
+    "3-4": [
+      {
+        "id": "C34-1",
+        "lines": [
+          "纸痕微带湿",
+          "帙气暗生春"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C34-2",
+        "lines": [
+          "纸香微带湿",
+          "帙气暗生春"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C34-3",
+        "lines": [
+          "纸光微带湿",
+          "编润暗生春"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C34-4",
+        "lines": [
+          "纸黄微带湿",
+          "卷润暗生春"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C34-5",
+        "lines": [
+          "纸边微带湿",
+          "页暖暗生春"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C34-6",
+        "lines": [
+          "纸间微带湿",
+          "帙润暗生春"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C34-7",
+        "lines": [
+          "纸声轻带湿",
+          "帙暖暗生春"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C34-8",
+        "lines": [
+          "纸轻翻带湿",
+          "编暖暗生春"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C34-9",
+        "lines": [
+          "纸香浮浅湿",
+          "帙气暖生春"
+        ],
+        "provenance": [
+          "ADAPTED_SYNTAX",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "意象通感",
+        "source_ref": "徐積《代人進太皇輓詞 其四》「窗留舊簡書」留字骨架",
+        "note": "纸香与帙气相对"
+      },
+      {
+        "id": "C34-10",
+        "lines": [
+          "纸光浮浅湿",
+          "卷暖暗生春"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "5-6": [
+      {
+        "id": "C56-1",
+        "lines": [
+          "叶渍前年露",
+          "诗成隔世人"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C56-2",
+        "lines": [
+          "叶带前年露",
+          "诗成异代人"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C56-3",
+        "lines": [
+          "叶染前年露",
+          "诗题隔世人"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C56-4",
+        "lines": [
+          "叶褪前年碧",
+          "诗成隔世人"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C56-5",
+        "lines": [
+          "叶渍前年露",
+          "诗传异代人"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C56-6",
+        "lines": [
+          "叶带前年露",
+          "诗留隔世人"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C56-7",
+        "lines": [
+          "叶染前年露",
+          "诗成别世人"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C56-8",
+        "lines": [
+          "叶压残编里",
+          "诗成隔世人"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C56-9",
+        "lines": [
+          "叶卧残编里",
+          "诗题隔世人"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "C56-10",
+        "lines": [
+          "叶渍前年露",
+          "诗成异代人"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      }
+    ]
+  }
+}

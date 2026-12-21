@@ -1,0 +1,35 @@
+{
+  "reviewer": "deepseek-v4.1-flash-internal-judge",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "winner": "Beta",
+      "reason": "Beta 四句同处一夕，暮钟、寒泉、芙蓉递入夜深，浑然如一手；Alpha '心清白露秋'语意生隔，三、四句亦稍脱。"
+    },
+    {
+      "matchup_id": "M002",
+      "winner": "Beta",
+      "reason": "Beta 一境到底、声息相衔；Alpha 泉石与云海之间景断情隔，'獨言歸'造语亦硬。"
+    },
+    {
+      "matchup_id": "M003",
+      "winner": "Alpha",
+      "reason": "Alpha 暮、夜、晚三景递进，收于孤芙蓉，得五绝含蓄之致；Beta '山清即是秋'近说理、'行旅本同愁'直露。"
+    },
+    {
+      "matchup_id": "M004",
+      "winner": "Alpha",
+      "reason": "Alpha 由月松、白露而引泉、雾洲，意脉可通，结有隐逸之致；Beta 白鸟、堂石、云海跳跃不贯。"
+    },
+    {
+      "matchup_id": "M005",
+      "winner": "Alpha",
+      "reason": "Alpha 景中有事，'霧下失滄洲'余味悠然；Beta 以'行旅本同愁'议论作结，与前三句不相属。"
+    },
+    {
+      "matchup_id": "M006",
+      "winner": "Alpha",
+      "reason": "Alpha 四句尚能缀成秋江云海一幅，虽结语稍弱犹有远神；Beta 说理压景，通篇最散。"
+    }
+  ]
+}

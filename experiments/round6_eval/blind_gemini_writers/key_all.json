@@ -1,0 +1,52 @@
+{
+  "benchmark_id": "wenxin-holdout6b-r6-v1",
+  "seed": 2026120199,
+  "arms": [
+    "A_gemini",
+    "B_v2_gemini"
+  ],
+  "keys": [
+    {
+      "match_id": "M01",
+      "task_id": "H6B01",
+      "pair": "A_gemini_vs_B_v2_gemini",
+      "alpha_arm": "A_gemini",
+      "beta_arm": "B_v2_gemini"
+    },
+    {
+      "match_id": "M02",
+      "task_id": "H6B02",
+      "pair": "A_gemini_vs_B_v2_gemini",
+      "alpha_arm": "A_gemini",
+      "beta_arm": "B_v2_gemini"
+    },
+    {
+      "match_id": "M03",
+      "task_id": "H6B03",
+      "pair": "A_gemini_vs_B_v2_gemini",
+      "alpha_arm": "A_gemini",
+      "beta_arm": "B_v2_gemini"
+    },
+    {
+      "match_id": "M04",
+      "task_id": "H6B04",
+      "pair": "A_gemini_vs_B_v2_gemini",
+      "alpha_arm": "B_v2_gemini",
+      "beta_arm": "A_gemini"
+    },
+    {
+      "match_id": "M05",
+      "task_id": "H6B05",
+      "pair": "A_gemini_vs_B_v2_gemini",
+      "alpha_arm": "B_v2_gemini",
+      "beta_arm": "A_gemini"
+    },
+    {
+      "match_id": "M06",
+      "task_id": "H6B06",
+      "pair": "A_gemini_vs_B_v2_gemini",
+      "alpha_arm": "A_gemini",
+      "beta_arm": "B_v2_gemini"
+    }
+  ]
+}

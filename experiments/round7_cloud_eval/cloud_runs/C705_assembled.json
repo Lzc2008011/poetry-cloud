@@ -1,0 +1,645 @@
+{
+  "task_id": "C705",
+  "form": "七绝",
+  "resolved_form": "七绝",
+  "requested_variant": "平起首句不入韵",
+  "variant": "平起首句不入韵",
+  "rhyme_book": "平水韵",
+  "rhyme_group": "七阳",
+  "theme": {
+    "domains": [
+      "夜月",
+      "水鄉荷塘",
+      "江河水域",
+      "獨行羈旅",
+      "秋令"
+    ],
+    "seasons": [
+      "夏",
+      "秋"
+    ],
+    "times": []
+  },
+  "locked_slots": [],
+  "feasible": true,
+  "lint_relaxed": false,
+  "lint_threshold_used": 0,
+  "theoretical_combinations": 8000,
+  "available_combinations": 8000,
+  "evaluated_combinations": 64,
+  "hard_passed_count": 40,
+  "strict_hard_passed_count": 40,
+  "beam_width": 64,
+  "top_k": 3,
+  "trajectories": [
+    {
+      "text": "独凭木栈听风起\n水浅残茎半已黄\n荷葉無多秋事晚\n一灯初上认归航",
+      "lines": [
+        {
+          "slot": 1,
+          "text": "独凭木栈听风起",
+          "id": "S1-10",
+          "candidate_id": "S1-10",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 2,
+          "text": "水浅残茎半已黄",
+          "id": "S2-5",
+          "candidate_id": "S2-5",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 3,
+          "text": "荷葉無多秋事晚",
+          "id": "S3-1",
+          "candidate_id": "S3-1",
+          "provenance": "VERBATIM_CORPUS",
+          "axis": "古句原引",
+          "source_ref": "宋·葉紹翁《西湖秋晚》 line_id=2124531",
+          "note": "SQL 核验：SELECT l.text,w.author,w.title FROM lines l JOIN works w ON l.work=w.id WHERE l.text='荷葉無多秋事晚'",
+          "locked": false
+        },
+        {
+          "slot": 4,
+          "text": "一灯初上认归航",
+          "id": "S4-4",
+          "candidate_id": "S4-4",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象收束",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        }
+      ],
+      "variant": "平起首句不入韵",
+      "status": "所检项符合",
+      "review_count": 0,
+      "features": {
+        "lint_advisory_count": 0,
+        "lexical_diversity": 1.0,
+        "theme_coherence": 0.65,
+        "axis_signature": [
+          "写实白描",
+          "写实白描",
+          "古句原引",
+          "意象收束"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 0,
+          "VERBATIM_CORPUS": 1,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 3
+        },
+        "cue_coverage": 0.178571
+      },
+      "lint": {
+        "advisory_count": 0,
+        "high_content_repeats": 0,
+        "same_couplet_repeats": 0,
+        "rhyme_repeats": 0,
+        "high_total": 0,
+        "lexical_diversity": 1.0,
+        "repeat_threshold": 2
+      },
+      "rhyme_groups": [
+        {
+          "lines": [
+            2,
+            4
+          ],
+          "shared": [
+            "七阳"
+          ]
+        }
+      ],
+      "pair_units": [],
+      "locked_slots": [],
+      "open_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "id": "T1",
+      "line_texts": [
+        "独凭木栈听风起",
+        "水浅残茎半已黄",
+        "荷葉無多秋事晚",
+        "一灯初上认归航"
+      ],
+      "provenance_mix": {
+        "USER_SEED": 0,
+        "VERBATIM_CORPUS": 1,
+        "ADAPTED_SYNTAX": 0,
+        "DERIVED_ORIGINAL": 3
+      },
+      "axis_signature": [
+        "写实白描",
+        "写实白描",
+        "古句原引",
+        "意象收束"
+      ]
+    },
+    {
+      "text": "独凭木栈看波起\n水浅残茎半已黄\n湖上秋高風月會\n一灯初上认归航",
+      "lines": [
+        {
+          "slot": 1,
+          "text": "独凭木栈看波起",
+          "id": "S1-2",
+          "candidate_id": "S1-2",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 2,
+          "text": "水浅残茎半已黄",
+          "id": "S2-5",
+          "candidate_id": "S2-5",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 3,
+          "text": "湖上秋高風月會",
+          "id": "S3-7",
+          "candidate_id": "S3-7",
+          "provenance": "VERBATIM_CORPUS",
+          "axis": "古句原引",
+          "source_ref": "宋·蘇軾《復次放魚韵答趙承議陳教授》 line_id=1031507",
+          "note": "concordance 原句逐字保留",
+          "locked": false
+        },
+        {
+          "slot": 4,
+          "text": "一灯初上认归航",
+          "id": "S4-4",
+          "candidate_id": "S4-4",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "意象收束",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        }
+      ],
+      "variant": "平起首句不入韵",
+      "status": "待人工辨读",
+      "review_count": 1,
+      "features": {
+        "lint_advisory_count": 0,
+        "lexical_diversity": 0.9643,
+        "theme_coherence": 0.776389,
+        "axis_signature": [
+          "写实白描",
+          "写实白描",
+          "古句原引",
+          "意象收束"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 0,
+          "VERBATIM_CORPUS": 1,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 3
+        },
+        "cue_coverage": 0.178571
+      },
+      "lint": {
+        "advisory_count": 0,
+        "high_content_repeats": 0,
+        "same_couplet_repeats": 0,
+        "rhyme_repeats": 0,
+        "high_total": 0,
+        "lexical_diversity": 0.9643,
+        "repeat_threshold": 2
+      },
+      "rhyme_groups": [
+        {
+          "lines": [
+            2,
+            4
+          ],
+          "shared": [
+            "七阳"
+          ]
+        }
+      ],
+      "pair_units": [],
+      "locked_slots": [],
+      "open_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "id": "T2",
+      "line_texts": [
+        "独凭木栈看波起",
+        "水浅残茎半已黄",
+        "湖上秋高風月會",
+        "一灯初上认归航"
+      ],
+      "provenance_mix": {
+        "USER_SEED": 0,
+        "VERBATIM_CORPUS": 1,
+        "ADAPTED_SYNTAX": 0,
+        "DERIVED_ORIGINAL": 3
+      },
+      "axis_signature": [
+        "写实白描",
+        "写实白描",
+        "古句原引",
+        "意象收束"
+      ]
+    },
+    {
+      "text": "独凭木栈听风起\n隔水残茎半已黄\n荷葉無多秋事晚\n归灯初上照寒塘",
+      "lines": [
+        {
+          "slot": 1,
+          "text": "独凭木栈听风起",
+          "id": "S1-10",
+          "candidate_id": "S1-10",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 2,
+          "text": "隔水残茎半已黄",
+          "id": "S2-2",
+          "candidate_id": "S2-2",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实白描",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        },
+        {
+          "slot": 3,
+          "text": "荷葉無多秋事晚",
+          "id": "S3-1",
+          "candidate_id": "S3-1",
+          "provenance": "VERBATIM_CORPUS",
+          "axis": "古句原引",
+          "source_ref": "宋·葉紹翁《西湖秋晚》 line_id=2124531",
+          "note": "SQL 核验：SELECT l.text,w.author,w.title FROM lines l JOIN works w ON l.work=w.id WHERE l.text='荷葉無多秋事晚'",
+          "locked": false
+        },
+        {
+          "slot": 4,
+          "text": "归灯初上照寒塘",
+          "id": "S4-3",
+          "candidate_id": "S4-3",
+          "provenance": "DERIVED_ORIGINAL",
+          "axis": "写实收束",
+          "source_ref": "",
+          "note": "",
+          "locked": false
+        }
+      ],
+      "variant": "平起首句不入韵",
+      "status": "所检项符合",
+      "review_count": 0,
+      "features": {
+        "lint_advisory_count": 0,
+        "lexical_diversity": 1.0,
+        "theme_coherence": 0.65,
+        "axis_signature": [
+          "写实白描",
+          "写实白描",
+          "古句原引",
+          "写实收束"
+        ],
+        "provenance_mix": {
+          "USER_SEED": 0,
+          "VERBATIM_CORPUS": 1,
+          "ADAPTED_SYNTAX": 0,
+          "DERIVED_ORIGINAL": 3
+        },
+        "cue_coverage": 0.178571
+      },
+      "lint": {
+        "advisory_count": 0,
+        "high_content_repeats": 0,
+        "same_couplet_repeats": 0,
+        "rhyme_repeats": 0,
+        "high_total": 0,
+        "lexical_diversity": 1.0,
+        "repeat_threshold": 2
+      },
+      "rhyme_groups": [
+        {
+          "lines": [
+            2,
+            4
+          ],
+          "shared": [
+            "七阳"
+          ]
+        }
+      ],
+      "pair_units": [],
+      "locked_slots": [],
+      "open_slots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "id": "T3",
+      "line_texts": [
+        "独凭木栈听风起",
+        "隔水残茎半已黄",
+        "荷葉無多秋事晚",
+        "归灯初上照寒塘"
+      ],
+      "provenance_mix": {
+        "USER_SEED": 0,
+        "VERBATIM_CORPUS": 1,
+        "ADAPTED_SYNTAX": 0,
+        "DERIVED_ORIGINAL": 3
+      },
+      "axis_signature": [
+        "写实白描",
+        "写实白描",
+        "古句原引",
+        "写实收束"
+      ]
+    }
+  ],
+  "slot_drawers": {
+    "1": [
+      {
+        "id": "S1-2",
+        "candidate_id": "S1-2",
+        "text": "独凭木栈看波起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 16,
+        "selected_in": [
+          "T2"
+        ],
+        "count": 16
+      },
+      {
+        "id": "S1-1",
+        "candidate_id": "S1-1",
+        "text": "风回木栈波初起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 8,
+        "selected_in": [],
+        "count": 8
+      },
+      {
+        "id": "S1-10",
+        "candidate_id": "S1-10",
+        "text": "独凭木栈听风起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 8,
+        "selected_in": [
+          "T1",
+          "T3"
+        ],
+        "count": 8
+      },
+      {
+        "id": "S1-3",
+        "candidate_id": "S1-3",
+        "text": "独行木栈听风起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 8,
+        "selected_in": [],
+        "count": 8
+      }
+    ],
+    "2": [
+      {
+        "id": "S2-2",
+        "candidate_id": "S2-2",
+        "text": "隔水残茎半已黄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 20,
+        "selected_in": [
+          "T3"
+        ],
+        "count": 20
+      },
+      {
+        "id": "S2-5",
+        "candidate_id": "S2-5",
+        "text": "水浅残茎半已黄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 20,
+        "selected_in": [
+          "T1",
+          "T2"
+        ],
+        "count": 20
+      }
+    ],
+    "3": [
+      {
+        "id": "S3-1",
+        "candidate_id": "S3-1",
+        "text": "荷葉無多秋事晚",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "古句原引",
+        "source_ref": "宋·葉紹翁《西湖秋晚》 line_id=2124531",
+        "note": "SQL 核验：SELECT l.text,w.author,w.title FROM lines l JOIN works w ON l.work=w.id WHERE l.text='荷葉無多秋事晚'",
+        "locked": false,
+        "poems": 32,
+        "selected_in": [
+          "T1",
+          "T3"
+        ],
+        "count": 32
+      },
+      {
+        "id": "S3-7",
+        "candidate_id": "S3-7",
+        "text": "湖上秋高風月會",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "古句原引",
+        "source_ref": "宋·蘇軾《復次放魚韵答趙承議陳教授》 line_id=1031507",
+        "note": "concordance 原句逐字保留",
+        "locked": false,
+        "poems": 8,
+        "selected_in": [
+          "T2"
+        ],
+        "count": 8
+      }
+    ],
+    "4": [
+      {
+        "id": "S4-10",
+        "candidate_id": "S4-10",
+        "text": "归灯次第照寒塘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实收束",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 10,
+        "selected_in": [],
+        "count": 10
+      },
+      {
+        "id": "S4-2",
+        "candidate_id": "S4-2",
+        "text": "归灯数点入寒塘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象收束",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 10,
+        "selected_in": [],
+        "count": 10
+      },
+      {
+        "id": "S4-3",
+        "candidate_id": "S4-3",
+        "text": "归灯初上照寒塘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实收束",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 10,
+        "selected_in": [
+          "T3"
+        ],
+        "count": 10
+      },
+      {
+        "id": "S4-4",
+        "candidate_id": "S4-4",
+        "text": "一灯初上认归航",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象收束",
+        "source_ref": "",
+        "note": "",
+        "locked": false,
+        "poems": 10,
+        "selected_in": [
+          "T1",
+          "T2"
+        ],
+        "count": 10
+      }
+    ]
+  },
+  "diversity": {
+    "open_slots": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pairwise": [
+      {
+        "pair": "T1-T2",
+        "different_open_slots": 2,
+        "open_slots": 4,
+        "ratio": 0.5
+      },
+      {
+        "pair": "T1-T3",
+        "different_open_slots": 2,
+        "open_slots": 4,
+        "ratio": 0.5
+      },
+      {
+        "pair": "T2-T3",
+        "different_open_slots": 4,
+        "open_slots": 4,
+        "ratio": 1.0
+      }
+    ],
+    "min_open_slot_difference": 0.5,
+    "threshold": 0.5,
+    "diversity_satisfied": true,
+    "relaxed": false,
+    "axes_covered": [
+      "写实收束",
+      "写实白描",
+      "古句原引",
+      "意象收束"
+    ]
+  },
+  "filter_stats": {
+    "candidates_line": 38,
+    "candidates_pair": 0,
+    "forbidden_rejected": 0,
+    "width_rejected": 0,
+    "prosody_line_rejected": 0,
+    "season_time_pruned": 10,
+    "theme_domain_pruned": 0,
+    "variant_rhyme_pruned": 63,
+    "beam_pruned": 987,
+    "final_prosody_rejected": 0,
+    "lint_strict_rejected": 24
+  },
+  "warnings": [],
+  "search_scope": "有界束搜索：理论组合按句位/联位候选数相乘；束宽内逐层剪枝，空轨迹不代表全空间无解。所有过滤规则均为确定性编辑启发式。",
+  "elapsed_seconds": 0.0646,
+  "forbidden_chars": [],
+  "forbidden_terms": [],
+  "cues": [
+    "秋",
+    "湖",
+    "荷",
+    "风",
+    "晚",
+    "灯",
+    "水",
+    "波",
+    "木栈",
+    "独",
+    "残",
+    "归",
+    "残荷",
+    "晚风"
+  ]
+}

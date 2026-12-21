@@ -1,0 +1,33 @@
+{
+  "reviewer": "deepseek-v4.1-flash-burst-judge",
+  "matchups": [
+    {"matchup_id": "M001", "winner": "Alpha", "reason": "高棚远轨切实景，疏钟隔"},
+    {"matchup_id": "M002", "winner": "Alpha", "reason": "檐冰轨云工对，疏钟非站景"},
+    {"matchup_id": "M003", "winner": "Alpha", "reason": "孤轨穿雪较钟声连雪自然"},
+    {"matchup_id": "M004", "winner": "Tie", "reason": "两联全同，无从分高下"},
+    {"matchup_id": "M005", "winner": "Alpha", "reason": "隔窗人影写别情最切"},
+    {"matchup_id": "M006", "winner": "Beta", "reason": "低眉举目泛写，孤轨切实"},
+    {"matchup_id": "M007", "winner": "Beta", "reason": "空阶见空寂，胜疏钟隔景"},
+    {"matchup_id": "M008", "winner": "Beta", "reason": "檐冰暮云更工且承回望"},
+    {"matchup_id": "M009", "winner": "Alpha", "reason": "高棚远轨切实，钟影牵强"},
+    {"matchup_id": "M010", "winner": "Beta", "reason": "高棚远轨扣站台更稳"},
+    {"matchup_id": "M011", "winner": "Beta", "reason": "隔窗人影别情最切"},
+    {"matchup_id": "M012", "winner": "Beta", "reason": "低眉泛写，高棚远轨切实"},
+    {"matchup_id": "M013", "winner": "Beta", "reason": "高棚远轨稍胜空阶之平"},
+    {"matchup_id": "M014", "winner": "Alpha", "reason": "檐冰暮云工对，钟影意隔"},
+    {"matchup_id": "M015", "winner": "Alpha", "reason": "檐接暮云承回望更顺"},
+    {"matchup_id": "M016", "winner": "Beta", "reason": "隔窗人影写别最生动"},
+    {"matchup_id": "M017", "winner": "Alpha", "reason": "低眉举目脱站台实景"},
+    {"matchup_id": "M018", "winner": "Alpha", "reason": "暮云工对承月，空阶句平"},
+    {"matchup_id": "M019", "winner": "Alpha", "reason": "孤轨穿雪较轨影入云自然"},
+    {"matchup_id": "M020", "winner": "Alpha", "reason": "隔窗人影真切，钟声牵强"},
+    {"matchup_id": "M021", "winner": "Alpha", "reason": "钟影虽隔，犹胜脱景陈套"},
+    {"matchup_id": "M022", "winner": "Beta", "reason": "空阶空寂真切，钟影牵强"},
+    {"matchup_id": "M023", "winner": "Alpha", "reason": "隔窗人影写别最切"},
+    {"matchup_id": "M024", "winner": "Alpha", "reason": "低眉脱景，孤轨尚切"},
+    {"matchup_id": "M025", "winner": "Alpha", "reason": "空阶胜疏钟隔景"},
+    {"matchup_id": "M026", "winner": "Beta", "reason": "隔窗别情真切，低眉空泛"},
+    {"matchup_id": "M027", "winner": "Alpha", "reason": "隔窗人影胜空阶之平"},
+    {"matchup_id": "M028", "winner": "Beta", "reason": "空阶尚切景，低眉陈套"}
+  ]
+}

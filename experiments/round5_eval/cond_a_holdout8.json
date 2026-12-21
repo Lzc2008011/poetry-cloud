@@ -1,0 +1,72 @@
+{
+  "condition": "A_frozen_r3",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+  "drafts": [
+    {
+      "task_id": "HO01",
+      "text": "推户云犹压，栏边滴沥声。竿头悬欲落，积水一灯明。"
+    },
+    {
+      "task_id": "HO02",
+      "text": "春分前夜渡江行，窗镜同人梦未成。窗外江深渔火小，微光斜掠睡颜明。"
+    },
+    {
+      "task_id": "HO03",
+      "text": "冬晨来早市，人语沸难听。老叟呵云白，铁盘称笋青。霜桥篮影重，石径履声停。叩户闻羹熟，厨烟一缕馨。"
+    },
+    {
+      "task_id": "HO04",
+      "text": "深秋重到旧黉舍，空室推门起暗声。槽底粉灰犹有味，台边板擦缺犹横。手栽银杏过楼顶，叶落仍铺一院明。指腹扪来凹处合，摩挲一晌旧时轻。"
+    },
+    {
+      "task_id": "HO05",
+      "text": "病房深夜灯如豆，听残滴沥无眠。一瓶悬处夜如年。眼酸数点落，滴尽五更天。帘缝忽浮青白色，微光斜到床边。药瓶见底剩空悬。回看眉渐展，一枕晓窗前。"
+    },
+    {
+      "task_id": "HO06",
+      "text": "独上后山脊，春色满晴天。今朝恰是清明，远望一川烟。高架横穿绿野，铁轨长连云际，一线入青田。忽见白车过，驶向远城边。记儿时，田埂上，线牵鸢。祖孙前后，长丝高放忆当年。旧垄新铺铁轨，白影才辞山畔，一去向平川。山送飞车远，天地共澄鲜。"
+    },
+    {
+      "task_id": "HO07",
+      "text": "明月松間照，疏鐘隔水鳴。泉聲咽危石，獨向野橋行。",
+      "sources": [
+        {
+          "slot": 1,
+          "line": "明月松間照",
+          "author": "王維",
+          "title": "山居秋暝",
+          "dynasty": "唐",
+          "source": "concordance.sqlite3，lines.text 逐字命中；全唐诗 poet.tang.6000.json（锁定句）"
+        },
+        {
+          "slot": 2,
+          "line": "疏鐘隔水鳴",
+          "author": "馮去非",
+          "title": "懷頤山老",
+          "dynasty": "宋",
+          "source": "concordance.sqlite3，lines.text 逐字命中；全唐诗 poet.song.220000.json"
+        },
+        {
+          "slot": 3,
+          "line": "泉聲咽危石",
+          "author": "王維",
+          "title": "過香積寺",
+          "dynasty": "唐",
+          "source": "concordance.sqlite3，lines.text 逐字命中；全唐诗 poet.tang.6000.json"
+        },
+        {
+          "slot": 4,
+          "line": "獨向野橋行",
+          "author": "王石室",
+          "title": "梅",
+          "dynasty": "宋",
+          "source": "concordance.sqlite3，lines.text 逐字命中；全唐诗 poet.song.253000.json"
+        }
+      ]
+    },
+    {
+      "task_id": "HO08",
+      "text": "残夏骑车向海头，满耳风涛逐夜流。云低压野星垂地，海气吹衣疑有鸥。残夜未明天似暮，厚云叠叠封来路。一线微芒何处寻，空听潮声撼古渡。久立沙头潮渐落，东方渐白泛微寒。推车欲返频回望，几点残灯没远滩。将行忽见云开裂，一道金痕透海空。数点渔舟顶浪出，樯灯明灭剪长风。"
+    }
+  ]
+}

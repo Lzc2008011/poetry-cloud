@@ -1,0 +1,35 @@
+{
+  "reviewer": "deepseek-v4.1-flash-internal-judge",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "winner": "Beta",
+      "reason": "Beta 由微明一灯写到篮中笋香，生活气与诗味兼得，收束尤佳；Alpha 起句虽奇警，后半趋平，『莫嫌』一转近套。"
+    },
+    {
+      "matchup_id": "M002",
+      "winner": "Beta",
+      "reason": "Beta 白气成雾、青蔬压秤，句句着实，结以笋甲之香回照归途之冷；Alpha 『一声响』近口语，中二联一对稍欠圆稳。"
+    },
+    {
+      "matchup_id": "M003",
+      "winner": "Alpha",
+      "reason": "Alpha 通体自然，菜市一灯与笋甲香前后照映；Beta 结句虽清绝，『手指秤星圆』语涉生涩，起句亦欠锤炼。"
+    },
+    {
+      "matchup_id": "M004",
+      "winner": "Alpha",
+      "reason": "Alpha 以秤响起、履声收，市声归于清寂，结构完整；Beta 『归路入清幽』意尽言中，不及 Alpha 含蓄。"
+    },
+    {
+      "matchup_id": "M005",
+      "winner": "Alpha",
+      "reason": "Alpha 以月下清光与独行履声收束，空灵有余味；Beta 起句奇警而中二联稍觉堆叠，结语『入清幽』近套。"
+    },
+    {
+      "matchup_id": "M006",
+      "winner": "Alpha",
+      "reason": "『霜初重』写霜华渐积、压于满担，较『霜初落』的习见语更见锤炼，且与『担满』相承，Alpha 略胜。"
+    }
+  ]
+}

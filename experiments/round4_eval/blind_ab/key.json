@@ -1,0 +1,87 @@
+{
+  "seed": 20261130,
+  "conditions": [
+    "A_frozen_r3_baseline",
+    "B_r4_knowledge_enhanced"
+  ],
+  "mapping": [
+    {
+      "task_id": "OE01",
+      "Alpha": "B_r4_knowledge_enhanced",
+      "Beta": "A_frozen_r3_baseline",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      }
+    },
+    {
+      "task_id": "OE02",
+      "Alpha": "B_r4_knowledge_enhanced",
+      "Beta": "A_frozen_r3_baseline",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      }
+    },
+    {
+      "task_id": "OE03",
+      "Alpha": "A_frozen_r3_baseline",
+      "Beta": "B_r4_knowledge_enhanced",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE08",
+      "Alpha": "A_frozen_r3_baseline",
+      "Beta": "B_r4_knowledge_enhanced",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE09",
+      "Alpha": "A_frozen_r3_baseline",
+      "Beta": "B_r4_knowledge_enhanced",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      }
+    },
+    {
+      "task_id": "OE10",
+      "Alpha": "B_r4_knowledge_enhanced",
+      "Beta": "A_frozen_r3_baseline",
+      "Alpha_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r4_knowledge"
+      },
+      "Beta_budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      }
+    }
+  ]
+}

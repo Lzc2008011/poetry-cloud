@@ -1,0 +1,67 @@
+{
+  "condition": "A_frozen_r3_baseline",
+  "model": "gpt-6.1-sol",
+  "baseline_commit": "4f6fc40",
+  "submissions": [
+    {
+      "task_id": "OE01",
+      "poem": "冻夜书灯灭，\n长廊一线青。\n梯隅人驻足，\n袖上绿光停。",
+      "author_notes": "五绝，平水九青；从全楼熄灯转到袖上绿光，驻足处为楼梯转角。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      }
+    },
+    {
+      "task_id": "OE02",
+      "poem": "末箱抬罢上楼迟，\n欲锁空房手却垂。\n课表新除墙露白，\n一圈杯印未曾移。",
+      "author_notes": "七绝，平水四支；以垂手暂缓锁门，让墙面新白与杯印相接。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      }
+    },
+    {
+      "task_id": "OE03",
+      "poem": "雨收秋渡晚，\n江暗候归舟。\n远火离沙岸，\n微波到渡头。\n灯光移石级，\n桨影落江流。\n末渡催人上，\n江风满袖秋。",
+      "author_notes": "五律，平水十一尤；远岸离船、此岸波至，继写灯到石级与桨影入水，中二联由远及近。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      }
+    },
+    {
+      "task_id": "OE08",
+      "poem": "鄉夢不隨秋夜永，\n月光如水水如天。\n不知何處吹蘆管，\n夜半鐘聲到客船。",
+      "author_notes": "熊禾《客裏書事》S245000#625；趙嘏《江樓舊感》T30000#476；李益《夜上受降城聞笛》T15000#234；張繼《楓橋夜泊》T12000#735。T/S指唐/宋源片，#为零基记录。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      }
+    },
+    {
+      "task_id": "OE09",
+      "poem": "我夺君手火，\n不许焚此纸。\n两载穷一问，\n一榜安能止。\n名次从人定，\n真伪须穷理。\n未必篇篇精，\n删存还在尔。",
+      "author_notes": "八句五言古诗，偶句押上声四纸；拦火后直辨名次与真伪，不许把落选当作焚稿理由，也不虚称篇篇皆好。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      }
+    },
+    {
+      "task_id": "OE10",
+      "poem": "闭馆铃催倦眼抬，\n屏光忽灭见眉颓。\n风停刷卡推门出，\n细雨初收湿石台。",
+      "author_notes": "七绝，平水十灰；冷气渐停落实为风停，熄屏映眉，刷卡出门见雨后湿阶。",
+      "readings": {},
+      "budget": {
+        "model_calls": 1,
+        "method": "single_pass_r3_skill"
+      }
+    }
+  ]
+}

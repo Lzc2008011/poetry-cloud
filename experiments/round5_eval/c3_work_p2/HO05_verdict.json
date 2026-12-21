@@ -1,0 +1,35 @@
+{
+  "reviewer": "deepseek-v4.1-flash-internal-judge",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "winner": "Beta",
+      "reason": "两本同为输液守夜，Beta 字面干净、'悬瓶见底漏初停'一句最准；Alpha 滴、垂、药、闲多重出，'静窥垂处滴'亦失之生涩。"
+    },
+    {
+      "matchup_id": "M002",
+      "winner": "Beta",
+      "reason": "Beta 意象节制、过片与结句浑然；Alpha 针痕、鼻息细节虽真切，然三写晓色、'一身安'直露，工拙相抵而让一筹。"
+    },
+    {
+      "matchup_id": "M003",
+      "winner": "Beta",
+      "reason": "两本仅末句一字之别，'回头眠已稳'与起句不寐相呼应、更合词体语感，'呼吸稳'偏于质实。"
+    },
+    {
+      "matchup_id": "M004",
+      "winner": "Alpha",
+      "reason": "Alpha 以针痕、鼻息、扶起对青山写尽守夜情味，收束有余温；Beta 重字较多而'静窥垂处滴'拙。"
+    },
+    {
+      "matchup_id": "M005",
+      "winner": "Alpha",
+      "reason": "Alpha 通体匀净，'袖冷一灯青''天外一痕星'皆耐味；Beta 意境不俗，而滴、垂、药、尽叠见伤整。"
+    },
+    {
+      "matchup_id": "M006",
+      "winner": "Beta",
+      "reason": "Beta 气脉一贯、以'一痕星'淡收；Alpha 晓色三见、'药流'语感近今、'一身安'欠含蓄。"
+    }
+  ]
+}

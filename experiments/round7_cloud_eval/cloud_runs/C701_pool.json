@@ -1,0 +1,325 @@
+{
+  "task_id": "C701",
+  "form": "五绝",
+  "variant": "平起首句不入韵",
+  "rhyme_book": "平水韵",
+  "cues": [
+    "冬",
+    "夜",
+    "灯",
+    "窗",
+    "寒",
+    "树",
+    "风",
+    "书"
+  ],
+  "forbidden_chars": [
+    "孤",
+    "苦",
+    "泪"
+  ],
+  "forbidden_terms": [],
+  "user_seed_lines": [
+    {
+      "slot": 1,
+      "text": "夜深书案冷",
+      "lock_mode": "exact"
+    }
+  ],
+  "slot_candidates": {
+    "2": [
+      {
+        "id": "S2-1",
+        "text": "灯晕隔窗明",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "意象通感",
+        "source_ref": "谢薖《悼亡三首 其一》「燈寒對夜窗」句法骨架",
+        "note": "化用灯窗相映的骨架"
+      },
+      {
+        "id": "S2-2",
+        "text": "树影压窗横",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-3",
+        "text": "人静一灯明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-4",
+        "text": "室静一灯明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-5",
+        "text": "灯影淡还明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-6",
+        "text": "寒气隔窗生",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-7",
+        "text": "月影上窗明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-8",
+        "text": "霜气上窗横",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-9",
+        "text": "风过纸窗鸣",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "意象通感",
+        "source_ref": "李處權《孝感堂》「風樹有烏鳴」句法骨架",
+        "note": "风声入窗的听觉骨架"
+      },
+      {
+        "id": "S2-10",
+        "text": "灯暖一窗明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-11",
+        "text": "风定一窗明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S2-12",
+        "text": "風樹有烏鳴",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "意象通感",
+        "source_ref": "李處權《孝感堂》",
+        "note": "逐字原引"
+      }
+    ],
+    "3": [
+      {
+        "id": "S3-1",
+        "text": "启牖纳星斗",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-2",
+        "text": "开户纳新月",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-3",
+        "text": "推牖纳霜气",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-4",
+        "text": "推牖受寒月",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-5",
+        "text": "窗启纳清气",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-6",
+        "text": "掩卷听风起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-7",
+        "text": "合卷听风起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-8",
+        "text": "释卷听风起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-9",
+        "text": "停笔听风过",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-10",
+        "text": "移坐近窗月",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-11",
+        "text": "起视树梢月",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S3-12",
+        "text": "闲立数星斗",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "4": [
+      {
+        "id": "S4-1",
+        "text": "风生两袖清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S4-2",
+        "text": "风回一室清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S4-3",
+        "text": "窗涵一室清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S4-4",
+        "text": "披襟受月明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S4-5",
+        "text": "庭空月气清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S4-6",
+        "text": "心随月色清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S4-7",
+        "text": "人间此夕清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S4-8",
+        "text": "满襟风露清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S4-9",
+        "text": "灯前万籁清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S4-10",
+        "text": "诗成万籁清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S4-11",
+        "text": "临风百虑清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "id": "S4-12",
+        "text": "临风得句清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      }
+    ]
+  }
+}

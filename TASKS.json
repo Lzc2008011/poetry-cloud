@@ -1,0 +1,57 @@
+{
+  "project_id": "ENG-27",
+  "skill_id": "SKL-30",
+  "round": 4,
+  "baseline_commit": "4f6fc40",
+  "handoff_date": "2026-11-30",
+  "coordinator": "Antigravity (Gemini 4 Neon)",
+  "primary_executor": "Codex CLI (codex-cli 0.171.0-alpha.13.2, gpt-6.1-sol via Magpie gateway)",
+  "notion_architecture_decision": "Option 3 approved: local SQLite full-corpus + non-destructive reuse of Notion 04 Atomic Knowledge & ENG-27",
+  "tasks": [
+    {
+      "id": "R01-R05",
+      "title": "接管核验、Codex CLI Sol连通性验证与第四轮任务树建立",
+      "owner": "Antigravity",
+      "status": "done"
+    },
+    {
+      "id": "R06-R09",
+      "title": "WP-A: 332,867篇全量唐宋语料文学挖掘引擎（W01/W02/W03-04/W06）",
+      "owner": "Codex CLI Sol (gpt-6.1-sol)",
+      "status": "done",
+      "verification": "13/13 unittest OK; 20.011s full scan; 19,490 co-occurrence pairs, 537 imagery, 50 poet profiles"
+    },
+    {
+      "id": "R15-R17",
+      "title": "WP-B + WP-F1: 文心·诗云实验模块 v0.2（PC01-PC04 + 556组繁简炼字退避 + 0重字集句硬约束）",
+      "owner": "Codex CLI Sol (gpt-6.1-sol)",
+      "status": "done",
+      "verification": "17/17 unittest OK; 12 cento + 5 lianzi live demos verified"
+    },
+    {
+      "id": "R10-R14",
+      "title": "WP-C: 12题高区分度开放基准、P13-P20双篇深度对读、全库四专题报告与Notion架构方案",
+      "owner": "Antigravity",
+      "status": "done"
+    },
+    {
+      "id": "R18-R19",
+      "title": "WP-D + WP-F2: 全12题开放创作三组对照（A冻结基线 vs B第四轮知识 vs C诗云/C2多轮进化）与36场独立匿名盲评",
+      "owner": "Antigravity + Codex CLI Sol (gpt-6.1-sol)",
+      "status": "done",
+      "verification": "36/36 hard_pass; 36 blind matches (0 ties): A=15 (62.5%), B=12 (50.0%), C=9 (37.5%); proved OE08 Cento C 2-0, OE04 C2 2-0, OE03/10/12 B 2-0, and falsified blanket rule/critic bloat"
+    },
+    {
+      "id": "R11-R23",
+      "title": "WP-E + WP-F3: Notion ENG-27全量同步、跨客户端检查点归档与P13-P20导库清单落盘",
+      "owner": "Antigravity",
+      "status": "done"
+    },
+    {
+      "id": "NEXT-C3",
+      "title": "下阶段可选：诗云C3（初稿保留+匿名锦标赛终选防防御性修平）及注入NOTION_TOKEN一键导入P13-P20",
+      "owner": "Pending next round",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "condition": "B_gated_top1",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+  "drafts": [
+    {
+      "task_id": "HO01",
+      "text": "云收雷歇处，竿末一珠悬。欲落还留照，遥灯入潦圆。",
+      "gate_result": {
+        "gate": "CARD_TRIGGERED",
+        "selected_id": "P20"
+      }
+    },
+    {
+      "task_id": "HO02",
+      "text": "春半夜车天未晓，窗光如镜纳眠人。遥看黑水浮星影，几点渔灯落满身。",
+      "gate_result": {
+        "gate": "NO_CARD_NEEDED",
+        "selected_id": ""
+      }
+    },
+    {
+      "task_id": "HO03",
+      "text": "侵晨买冬笋，呵气满街坊。秤尾低还举，盘心定复量。霜桥篮影重，寒巷履声长。行到家门暖，呼儿看满筐。",
+      "gate_result": {
+        "gate": "CARD_TRIGGERED",
+        "selected_id": "P13"
+      }
+    },
+    {
+      "task_id": "HO04",
+      "text": "深秋又到旧楼边，入室犹闻粉笔烟。槽底灰深埋断字，台边板擦伴颓砖。檐牙银杏参天起，窗下青苔积叶钱。拾起还凭残角认，微尘一拍似当年。",
+      "gate_result": {
+        "gate": "NO_CARD_NEEDED",
+        "selected_id": ""
+      }
+    },
+    {
+      "task_id": "HO05",
+      "text": "长夜病房灯未灭，床前只守瓶悬。滴声默计似经年。困眠还复醒，坐觉夜更残。帘缝忽透青白色，微光移上眉间。滴声数尽漏将阑。望瓶初见底，掖被护轻寒。",
+      "gate_result": {
+        "gate": "NO_CARD_NEEDED",
+        "selected_id": ""
+      }
+    },
+    {
+      "task_id": "HO06",
+      "text": "独上故山望，草色旧田塘。清明绿满平野，高架接天光。桥柱排成雁阵，梁影划开春浪，鸣笛一声扬。惊起垄头鹭，飞入白云乡。忆田埂，随翁后，趁风长。纸鸢直上，风牵丝线掠平冈。转眼人成远客，谁识当年阡陌，山脚白梭忙。车向远城去，一路入青苍。",
+      "gate_result": {
+        "gate": "NO_CARD_NEEDED",
+        "selected_id": ""
+      }
+    },
+    {
+      "task_id": "HO07",
+      "text": "明月松間照，泉聲出翠微。山中秋已半，獨向白雲歸。",
+      "gate_result": {
+        "gate": "CARD_TRIGGERED",
+        "selected_id": "P12"
+      },
+      "sources": [
+        {
+          "slot": 1,
+          "line": "明月松間照",
+          "author": "王維",
+          "title": "山居秋暝",
+          "dynasty": "唐",
+          "source": "全唐诗/poet.tang.6000.json#11（concordance work_id=208659）"
+        },
+        {
+          "slot": 2,
+          "line": "泉聲出翠微",
+          "author": "錢起",
+          "title": "送友人入蜀",
+          "dynasty": "唐",
+          "source": "全唐诗/poet.tang.52000.json#988（concordance work_id=215027）"
+        },
+        {
+          "slot": 3,
+          "line": "山中秋已半",
+          "author": "劉一止",
+          "title": "次韻子我秋分一首",
+          "dynasty": "宋",
+          "source": "全唐诗/poet.song.84000.json#469（concordance work_id=283972）"
+        },
+        {
+          "slot": 4,
+          "line": "獨向白雲歸",
+          "author": "王維",
+          "title": "歸輞川作",
+          "dynasty": "唐",
+          "source": "全唐诗/poet.tang.6000.json#14（concordance work_id=100148）"
+        }
+      ]
+    },
+    {
+      "task_id": "HO08",
+      "text": "五更单车出巷东，夜气濛濛星未空。长堤与谁同？独坐静听涛与风。天垂远水雾朦胧，只盼晴光出海穹。云阵如山压渺茫，晓色迟迟隐大荒。露重衣角凉，久立沙头浪打裳。阳乌不跃海云长，正欲推车返路旁。忽裂金芒，灰蓝合处透天光。渔舟数点顶潮头，回望金痕海际浮。",
+      "gate_result": {
+        "gate": "CARD_TRIGGERED",
+        "selected_id": "wx-tech-song-line-shapes"
+      }
+    }
+  ]
+}

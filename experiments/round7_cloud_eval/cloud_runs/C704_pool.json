@@ -1,0 +1,526 @@
+{
+  "task_id": "C704",
+  "form": "临江仙/贺铸体",
+  "rhyme_book": "词林正韵",
+  "rhyme_group": "第十一部",
+  "cues": [
+    "暮",
+    "叶",
+    "秋",
+    "风",
+    "轻",
+    "归",
+    "灯",
+    "晚",
+    "梧桐",
+    "书",
+    "铃",
+    "长廊",
+    "归路"
+  ],
+  "slot_candidates": {
+    "1": [
+      {
+        "text": "散场铃响长廊静",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "末场铃歇人初散",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "叙事推进",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "走廊语散人声静",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "钟声一落人潮散",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "叙事推进",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "收卷铃催人散尽",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "最后一铃惊暮色",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "铃歇人空廊自静",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "2": [
+      {
+        "text": "梧桐叶落无声",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "书翻半页秋声",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "钟敲一院秋声",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "听觉通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "钟残一院秋声",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "听觉通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "人潮散尽无声",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "余音散作秋声",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "听觉通感",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "3": [
+      {
+        "text": "回看灯火已微明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "时空切换",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "长廊尽处夕阳明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "半年心事渐澄明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "心境转折",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "回眸灯火渐分明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "时空切换",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "梧桐影里月华明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "半年灯火彻宵明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "回眸尽处远山明",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "时空切换",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "4": [
+      {
+        "text": "走廊人渐少",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "晚风翻试卷",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "暮光斜入袖",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "夕阳收试卷",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "晚钟催客散",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "墨香犹在指",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "嗅觉通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "不知归路远",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "心境隐喻",
+        "source_ref": "徐璣《同友人乘舟》「不知歸路杳」化用",
+        "note": "改「杳」为「远」，保留原句骨架"
+      },
+      {
+        "text": "暮云催客散",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "5": [
+      {
+        "text": "一路晚风清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "晚色入衣清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "凉意入衣清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "叶响满庭清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "听觉通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "风定一庭清",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "6": [
+      {
+        "text": "忽觉背包轻一半",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "忽觉肩头轻几许",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "莫问半年忙底事",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "反问宕开",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "却笑半年灯下影",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "反讽自嘲",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "回望半年灯下影",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "回望转折",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "一笑半年忙乱事",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "反讽自嘲",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "卸下肩头书一卷",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "动作转折",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "旧日匆忙浑不记",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "心境转折",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "7": [
+      {
+        "text": "此时肩上云轻",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "此时心事轻轻",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "心境转折",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "此时肩上风轻",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "此时眉上风轻",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "抬头云影轻轻",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "天边云影轻轻",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "行来步履轻轻",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "动作转折",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "8": [
+      {
+        "text": "归途暮色渐凉生",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "归途灯火一时生",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "庭前月色一时生",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "归途凉意一时生",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "庭前树色一时生",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "庭前夜色一时生",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "长街暮色一时生",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "9": [
+      {
+        "text": "仰头星一颗",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "视角反转",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "满肩黄叶落",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "满身黄叶响",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "听觉通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "天边云一抹",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "一庭黄叶响",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "听觉通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "满庭黄叶落",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "10": [
+      {
+        "text": "缓步赴归程",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "动作收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "一笑赴归程",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "心境收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "前路是归程",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "缓步入归程",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "动作收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "一笑踏归程",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "心境收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "星子伴归程",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "前路启归程",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "斜照赴归程",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象收束",
+        "source_ref": "",
+        "note": ""
+      }
+    ]
+  }
+}

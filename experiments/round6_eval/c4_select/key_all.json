@@ -1,0 +1,52 @@
+{
+  "benchmark_id": "wenxin-holdout6b-r6-v1",
+  "seed": 2026120164,
+  "arms": [
+    "B1",
+    "B2"
+  ],
+  "keys": [
+    {
+      "match_id": "M01",
+      "task_id": "H6B01",
+      "pair": "B1_vs_B2",
+      "alpha_arm": "B2",
+      "beta_arm": "B1"
+    },
+    {
+      "match_id": "M02",
+      "task_id": "H6B02",
+      "pair": "B1_vs_B2",
+      "alpha_arm": "B1",
+      "beta_arm": "B2"
+    },
+    {
+      "match_id": "M03",
+      "task_id": "H6B03",
+      "pair": "B1_vs_B2",
+      "alpha_arm": "B1",
+      "beta_arm": "B2"
+    },
+    {
+      "match_id": "M04",
+      "task_id": "H6B04",
+      "pair": "B1_vs_B2",
+      "alpha_arm": "B1",
+      "beta_arm": "B2"
+    },
+    {
+      "match_id": "M05",
+      "task_id": "H6B05",
+      "pair": "B1_vs_B2",
+      "alpha_arm": "B1",
+      "beta_arm": "B2"
+    },
+    {
+      "match_id": "M06",
+      "task_id": "H6B06",
+      "pair": "B1_vs_B2",
+      "alpha_arm": "B2",
+      "beta_arm": "B1"
+    }
+  ]
+}

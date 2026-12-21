@@ -1,0 +1,117 @@
+{
+  "schema": "wenxin-tournament-key/v1",
+  "task_id": "HO07",
+  "form": "五绝",
+  "rhyme_book": "平水韵",
+  "seed": "035495a3b15d8fdb1c6cac1c0a4696456e5e3a67f5735d785565b88caf0ebcbc",
+  "seed_source": "sha256(task_id)",
+  "forbidden_chars": [],
+  "forbidden_terms": [],
+  "candidates": [
+    {
+      "id": "D1_cento",
+      "role": "D1_cento",
+      "text": "明月松間照\n秋山起暮鐘\n寒泉初夜後\n晚水獨芙蓉",
+      "parent_id": null,
+      "note": "秋山暮钟、寒泉夜后、晚水独芙蓉，四句均逐字集自语料库，锁定句外零跨句重字。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    },
+    {
+      "id": "D2_cento",
+      "role": "D2_cento",
+      "text": "明月松間照\n心清白露秋\n引泉移岸石\n霧下失滄洲",
+      "parent_id": null,
+      "note": "白露清秋、引泉移石、雾失沧洲，写秋山夜行所见；押平水韵下平十一尤，一韵到底。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    },
+    {
+      "id": "D3_cento",
+      "role": "D3_cento",
+      "text": "明月松間照\n秋風白鳥飛\n泉鳴堂下石\n雲海獨言歸",
+      "parent_id": null,
+      "note": "秋风白鸟、泉鸣石上、云海独归，末句“獨”字点出独行，四句逐字有据。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    },
+    {
+      "id": "D4_cento",
+      "role": "D4_cento",
+      "text": "明月松間照\n山清即是秋\n玉泉生白石\n行旅本同愁",
+      "parent_id": null,
+      "note": "山清即秋、玉泉白石、行旅同愁，由景入情，保持集句原句不动。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    }
+  ],
+  "rejected": [],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "D2_cento",
+      "beta_id": "D1_cento"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "D3_cento",
+      "beta_id": "D1_cento"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "D1_cento",
+      "beta_id": "D4_cento"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "D2_cento",
+      "beta_id": "D3_cento"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "D2_cento",
+      "beta_id": "D4_cento"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "D3_cento",
+      "beta_id": "D4_cento"
+    }
+  ]
+}

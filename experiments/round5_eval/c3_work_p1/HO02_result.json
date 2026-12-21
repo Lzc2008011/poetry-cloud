@@ -1,0 +1,147 @@
+{
+  "schema": "wenxin-tournament-result/v1",
+  "task_id": "HO02",
+  "form": "七绝",
+  "winner_id": "HO02-R1",
+  "winner_role": "R1_surgical",
+  "winner_text": "倦客欹头入梦长，车窗如镜纳江光。不知灯在波心动，几点渔灯上鬓旁。",
+  "winner_is_initial": false,
+  "revision_beat_initial": true,
+  "standings": [
+    {
+      "id": "HO02-R1",
+      "role": "R1_surgical",
+      "is_initial": false,
+      "wins": 3,
+      "losses": 0,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 3,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": 3,
+      "win_rate": 1.0,
+      "beat_all_initials": true
+    },
+    {
+      "id": "HO02-D2",
+      "role": "D2_gated",
+      "is_initial": true,
+      "wins": 2,
+      "losses": 1,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 2,
+      "initial_losses": 0,
+      "initial_ties": 0,
+      "copeland": 1,
+      "win_rate": 0.666667,
+      "beat_all_initials": false
+    },
+    {
+      "id": "HO02-D3",
+      "role": "D3_alt",
+      "is_initial": true,
+      "wins": 1,
+      "losses": 2,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 1,
+      "initial_losses": 1,
+      "initial_ties": 0,
+      "copeland": -1,
+      "win_rate": 0.333333,
+      "beat_all_initials": false
+    },
+    {
+      "id": "HO02-D1",
+      "role": "D1_clean",
+      "is_initial": true,
+      "wins": 0,
+      "losses": 3,
+      "ties": 0,
+      "matches": 3,
+      "initial_wins": 0,
+      "initial_losses": 2,
+      "initial_ties": 0,
+      "copeland": -3,
+      "win_rate": 0.0,
+      "beat_all_initials": false
+    }
+  ],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "HO02-D2",
+      "beta_id": "HO02-D1",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "HO02-D3",
+      "beta_id": "HO02-D1",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "HO02-D1",
+      "beta_id": "HO02-R1",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "HO02-D2",
+      "beta_id": "HO02-D3",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Alpha"
+      },
+      "result": "Alpha"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "HO02-D2",
+      "beta_id": "HO02-R1",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "HO02-D3",
+      "beta_id": "HO02-R1",
+      "votes": {
+        "deepseek-v4.1-flash-internal-judge": "Beta"
+      },
+      "result": "Beta"
+    }
+  ],
+  "reviewers": [
+    "deepseek-v4.1-flash-internal-judge"
+  ],
+  "inter_reviewer_agreement": null,
+  "agreement_details": [],
+  "elite_guard": {
+    "policy": "所有通过硬校验的初稿永久保留；修改稿须在直接对决中击败全部初稿方可胜出。",
+    "initial_ids": [
+      "HO02-D1",
+      "HO02-D2",
+      "HO02-D3"
+    ],
+    "qualified_revision_ids": [
+      "HO02-R1"
+    ],
+    "blocked_revisions": [],
+    "elite_fallback_used": false
+  },
+  "lineage": "C:\\Users\\HP\\Documents\\Codex\\2026-11-27\\new-chat-2\\wenxin\\poetry-cloud\\c3_lineage_holdout8.jsonl"
+}

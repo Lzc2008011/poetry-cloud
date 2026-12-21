@@ -1,0 +1,299 @@
+{
+  "task_id": "C705",
+  "form": "七绝",
+  "variant": "平起首句不入韵",
+  "rhyme_book": "平水韵",
+  "rhyme_group": "七阳",
+  "cues": [
+    "秋",
+    "湖",
+    "荷",
+    "风",
+    "晚",
+    "灯",
+    "水",
+    "波",
+    "木栈",
+    "独",
+    "残",
+    "归",
+    "残荷",
+    "晚风"
+  ],
+  "slot_candidates": {
+    "1": [
+      {
+        "text": "风回木栈波初起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "独凭木栈看波起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "独行木栈听风起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "人稀木栈风初起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "微茫木栈风初起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "木桥风过波初起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "沿堤木栈风初紧",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "风回木栈水初皱",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "闲凭木栈看波起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "独凭木栈听风起",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "2": [
+      {
+        "text": "数柄残茎半已黄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "隔水残茎半已黄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "近岸残茎半已黄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "几柄残茎半已霜",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "水浅残茎半已黄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "绕岸残茎半已黄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "风定寒塘月一方",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "露冷残茎半已黄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "雨歇残茎半已黄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实白描",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "影瘦残枝半已黄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象通感",
+        "source_ref": "",
+        "note": ""
+      }
+    ],
+    "3": [
+      {
+        "text": "荷葉無多秋事晚",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "古句原引",
+        "source_ref": "宋·葉紹翁《西湖秋晚》 line_id=2124531",
+        "note": "SQL 核验：SELECT l.text,w.author,w.title FROM lines l JOIN works w ON l.work=w.id WHERE l.text='荷葉無多秋事晚'"
+      },
+      {
+        "text": "萬里平湖秋色冷",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "古句原引",
+        "source_ref": "唐·牛希濟《臨江仙 七》 line_id=1373412",
+        "note": "concordance 原句逐字保留"
+      },
+      {
+        "text": "江上敗荷無限柄",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "古句原引",
+        "source_ref": "宋·胡宿《霜野》 line_id=2378674",
+        "note": "concordance 原句逐字保留"
+      },
+      {
+        "text": "秋館池亭荷葉歇",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "古句原引",
+        "source_ref": "唐·趙嘏《江亭晚望》 line_id=2887325",
+        "note": "concordance 原句逐字保留"
+      },
+      {
+        "text": "殘菊敗荷渾似我",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "古句原引",
+        "source_ref": "宋·吳芾《久欲乞歸未得一日蒙恩放歸不勝欣喜塗中得十五首 其七》 line_id=304649",
+        "note": "concordance 原句逐字保留"
+      },
+      {
+        "text": "百本敗荷魚不動",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "古句原引",
+        "source_ref": "唐·張賁《奉和襲美題褚家林亭》 line_id=2759841",
+        "note": "concordance 原句逐字保留"
+      },
+      {
+        "text": "湖上秋高風月會",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "古句原引",
+        "source_ref": "宋·蘇軾《復次放魚韵答趙承議陳教授》 line_id=1031507",
+        "note": "concordance 原句逐字保留"
+      },
+      {
+        "text": "荷浦珠聯秋露溢",
+        "provenance": "VERBATIM_CORPUS",
+        "axis": "古句原引",
+        "source_ref": "宋·王之道《次彦時兄苦旱韵》 line_id=2820190",
+        "note": "concordance 原句逐字保留"
+      }
+    ],
+    "4": [
+      {
+        "text": "归灯渐起照寒塘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "归灯数点入寒塘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "归灯初上照寒塘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "一灯初上认归航",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "隔堤灯火渐成行",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "一星渔火照寒塘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "一星渔火认归航",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "隔堤灯火渐昏黄",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "意象收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "隔林灯火渐成行",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实收束",
+        "source_ref": "",
+        "note": ""
+      },
+      {
+        "text": "归灯次第照寒塘",
+        "provenance": "DERIVED_ORIGINAL",
+        "axis": "写实收束",
+        "source_ref": "",
+        "note": ""
+      }
+    ]
+  }
+}

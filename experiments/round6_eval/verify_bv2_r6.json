@@ -1,0 +1,209 @@
+{
+  "benchmark_id": "wenxin-holdout6b-r6-v1",
+  "condition": "B_gated_v2_lint",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+  "passed": 6,
+  "total": 6,
+  "pass_rate": 1.0,
+  "tasks": [
+    {
+      "task_id": "H6B01",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "午日斜当户",
+          "推扉影自移",
+          "剪声偏贴耳",
+          "巾雾暗蒸眉",
+          "扶镜修双鬓",
+          "开门纳晚吹",
+          "长街风转急",
+          "巷口上灯时"
+        ],
+        "char_count": 40,
+        "prosody": {
+          "status": "待人工辨读",
+          "matched_variant": null,
+          "book": "平水韵"
+        }
+      }
+    },
+    {
+      "task_id": "H6B02",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "独趁清明回故宅",
+          "荒苔没径认颓垣",
+          "梁间蛛网悬空屋",
+          "砖缝榴枝守废园",
+          "指腹轻摩残墨浅",
+          "高低几道尚留痕",
+          "迁期已报浑无绪",
+          "临去还扃一院门"
+        ],
+        "char_count": 56,
+        "prosody": {
+          "status": "待人工辨读",
+          "matched_variant": null,
+          "book": "平水韵"
+        }
+      }
+    },
+    {
+      "task_id": "H6B03",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "梅雨初来天欲暮",
+          "伞影匆匆",
+          "满架潮香聚",
+          "四壁惟闻翻页语",
+          "渐收窗外潇潇住",
+          "掩卷推门风一路",
+          "积水初平",
+          "镜底涵橙处",
+          "隔巷饼炉灯已吐",
+          "一团暖晕遥相顾"
+        ],
+        "char_count": 60,
+        "prosody": {
+          "status": "待人工辨读",
+          "matched_variant": null,
+          "book": "词林正韵"
+        }
+      }
+    },
+    {
+      "task_id": "H6B04",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "霜信江皋",
+          "寒潮暗拍空桩脚",
+          "船笛乍响辞城郭",
+          "旧桥残索",
+          "隔岸灯如星渐上",
+          "巨轮低吼穿寒幕",
+          "独立矶头数尽归舟",
+          "潮初落",
+          "忆年少",
+          "秋色薄",
+          "随父去",
+          "船离泊",
+          "渡轮烟一缕",
+          "父言犹昨",
+          "今日重来风满袖",
+          "新桥灯火连空廓",
+          "旧渡难寻剩有江流",
+          "风涛作"
+        ],
+        "char_count": 93,
+        "prosody": {
+          "status": "待人工辨读",
+          "matched_variant": null,
+          "book": "词林正韵"
+        },
+        "repeated_rhyme_chars": []
+      }
+    },
+    {
+      "task_id": "H6B05",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "野曠天低樹",
+          "依稀荻岸舟",
+          "夜寒江水黑",
+          "万弩落潮头"
+        ],
+        "char_count": 20,
+        "prosody": {
+          "status": "所检项符合",
+          "matched_variant": null,
+          "book": "平水韵"
+        },
+        "cento": {
+          "slots": [
+            {
+              "slot": 1,
+              "text": "野曠天低樹",
+              "valid_count": 1,
+              "sample": {
+                "id": 2871738,
+                "author": "孟浩然",
+                "title": "宿建德江"
+              }
+            },
+            {
+              "slot": 2,
+              "text": "依稀荻岸舟",
+              "valid_count": 1,
+              "sample": {
+                "id": 232954,
+                "author": "薛季宣",
+                "title": "袁口舟行值雨"
+              }
+            },
+            {
+              "slot": 3,
+              "text": "夜寒江水黑",
+              "valid_count": 1,
+              "sample": {
+                "id": 142072,
+                "author": "范成大",
+                "title": "湘江怨"
+              }
+            },
+            {
+              "slot": 4,
+              "text": "万弩落潮头",
+              "valid_count": 1,
+              "sample": {
+                "id": 37959,
+                "author": "刘辰翁",
+                "title": "唐多令"
+              }
+            }
+          ],
+          "cross_line_repeats": 0
+        },
+        "cross_line_repeats": 0
+      }
+    },
+    {
+      "task_id": "H6B06",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "初冬深夜十一时",
+          "铁皮风里寒",
+          "站牌轻晃影孤单",
+          "二十分钟步盘桓",
+          "末班犹未见",
+          "欲舍空台徒步去",
+          "回城知几许",
+          "咬牙踏霜寻归路",
+          "忽见拐角明",
+          "两束昏黄破夜长",
+          "灯渐近身旁",
+          "车门滑处暖尘扬",
+          "落座向前厢",
+          "满城灯火入车窗"
+        ],
+        "char_count": 86,
+        "gexing": {
+          "line_count": 14,
+          "common_even_rhyme": [],
+          "rhyme_change_detected": true
+        }
+      }
+    }
+  ]
+}

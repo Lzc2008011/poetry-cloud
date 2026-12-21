@@ -1,0 +1,35 @@
+{
+  "reviewer": "deepseek-v4.1-flash-internal-judge",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "winner": "Alpha",
+      "reason": "Alpha 以车窗镜影收于鬓旁渔灯，虚实相生，收束新警；Beta 起句近乎报时，仅末句『摇碎一窗凉』可诵，通篇不匀。"
+    },
+    {
+      "matchup_id": "M002",
+      "winner": "Alpha",
+      "reason": "Alpha 以『碾梦』『一晌流』写夜行短暂，末句众人低头收得沉静；Beta 起句平板，唯末句见巧。"
+    },
+    {
+      "matchup_id": "M003",
+      "winner": "Beta",
+      "reason": "Beta 镜影渔灯落到鬓旁，转合完整；Alpha 『春分』为无谓之时报，通篇不称。"
+    },
+    {
+      "matchup_id": "M004",
+      "winner": "Alpha",
+      "reason": "Alpha 『不知灯在波心动』翻出梦境与倒影，结得轻妙；Beta 意象虽雄，『碾梦』近现代诗语，收句稍散。"
+    },
+    {
+      "matchup_id": "M005",
+      "winner": "Beta",
+      "reason": "『欹头』较『垂头』更切倚窗而寐之态，且与末句灯影上鬓相应，一字之别 Beta 略胜。"
+    },
+    {
+      "matchup_id": "M006",
+      "winner": "Beta",
+      "reason": "Beta 镜中江光映鬓旁渔灯，意境清远；Alpha 写众人共影，末句虽真而少余韵。"
+    }
+  ]
+}

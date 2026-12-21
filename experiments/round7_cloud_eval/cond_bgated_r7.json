@@ -1,0 +1,40 @@
+{
+  "benchmark_id": "wenxin-cloud6-r7-v1",
+  "condition": "B_gated_v2_lint_r6_champ",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+  "drafts": [
+    {
+      "task_id": "C701",
+      "text": "夜深书案冷，灯影伴残更。起视墙阴树，推窗纳晓清。"
+    },
+    {
+      "task_id": "C702",
+      "text": "滩头信步晚风起，隔水楼台次第浮。轮渡一声离岸去，一江灯火送归舟。"
+    },
+    {
+      "task_id": "C703",
+      "text": "雨歇春将暮，书摊纳晚凉。油篷含湿气，残卷散芸香。银杏黄犹在，余痕淡未亡。浑如旧相识，隔世两苍茫。"
+    },
+    {
+      "task_id": "C704",
+      "text": "收卷铃催人去后，长廊笑语徐行。梧桐叶落满阶庭。几宵多少事，灯下到三更。步出重门愁已卸，林梢疏处身轻。一肩书卷晚风清。回看灯火处，一半是闲情。"
+    },
+    {
+      "task_id": "C705",
+      "text": "木栈风轻行客少，残荷几柄立寒光。归灯隔岸明如豆，渺渺空波下夕阳。",
+      "sources": [
+        {
+          "slot": 4,
+          "line": "渺渺空波下夕阳",
+          "author": "叶梦得",
+          "title": "定风波",
+          "source": "concordance/concordance.sqlite3 lines.id=43484"
+        }
+      ]
+    },
+    {
+      "task_id": "C706",
+      "text": "站台风色紧，挥手入车厢。汽笛惊寒雾，残灯照铁梁。临歧几驻足，去路正飞霜。回望归途黑，行看月满裳。"
+    }
+  ]
+}

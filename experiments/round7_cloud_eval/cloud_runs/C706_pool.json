@@ -1,0 +1,293 @@
+{
+  "task_id": "C706",
+  "form": "五律",
+  "variant": "平起首句不入韵",
+  "rhyme_book": "平水韵",
+  "rhyme_group": "七阳",
+  "cues": [
+    "冬",
+    "夜",
+    "风",
+    "灯",
+    "寒",
+    "月",
+    "霜",
+    "别",
+    "雪",
+    "站台",
+    "轨",
+    "钟"
+  ],
+  "user_seed_lines": [
+    {
+      "slot": 1,
+      "text": "站台风色紧",
+      "lock_mode": "exact"
+    },
+    {
+      "slot": 2,
+      "text": "挥手入车厢",
+      "lock_mode": "exact"
+    },
+    {
+      "slot": 3,
+      "text": "汽笛惊寒雾",
+      "lock_mode": "exact"
+    },
+    {
+      "slot": 4,
+      "text": "残灯照铁梁",
+      "lock_mode": "exact"
+    }
+  ],
+  "couplet_candidates": {
+    "5-6": [
+      {
+        "id": "C56-01",
+        "lines": [
+          "高棚承雪重",
+          "远轨接天长"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "空间纵深",
+        "note": ""
+      },
+      {
+        "id": "C56-02",
+        "lines": [
+          "冰阶凝夜白",
+          "轨道接天长"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "冷暖对照",
+        "note": ""
+      },
+      {
+        "id": "C56-03",
+        "lines": [
+          "隔窗人影淡",
+          "轨外雪痕长"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "送别特写",
+        "note": ""
+      },
+      {
+        "id": "C56-04",
+        "lines": [
+          "凝眸人已远",
+          "侧耳雪犹凉"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "视听对写",
+        "note": ""
+      },
+      {
+        "id": "C56-05",
+        "lines": [
+          "低眉心自远",
+          "举目夜初长"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "内外转折",
+        "note": ""
+      },
+      {
+        "id": "C56-06",
+        "lines": [
+          "钟声连雪白",
+          "轨影入云长"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "声影对写",
+        "note": ""
+      },
+      {
+        "id": "C56-07",
+        "lines": [
+          "雪明双轨白",
+          "钟动远山苍"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "色声对照",
+        "note": ""
+      },
+      {
+        "id": "C56-08",
+        "lines": [
+          "千峰藏雪白",
+          "双轨入云长"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "宏阔对照",
+        "note": ""
+      },
+      {
+        "id": "C56-09",
+        "lines": [
+          "一窗含雪白",
+          "轨道入云长"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "窗轨对写",
+        "note": ""
+      },
+      {
+        "id": "C56-10",
+        "lines": [
+          "空厅凝夜白",
+          "轨道接天长"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "空厅远景",
+        "note": ""
+      },
+      {
+        "id": "C56-11",
+        "lines": [
+          "疏钟穿雪白",
+          "孤轨入云长"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "孤峭余韵",
+        "note": ""
+      },
+      {
+        "id": "C56-12",
+        "lines": [
+          "檐垂冰柱白",
+          "轨接暮云长"
+        ],
+        "provenance": [
+          "DERIVED_ORIGINAL",
+          "DERIVED_ORIGINAL"
+        ],
+        "axis": "檐轨对写",
+        "note": ""
+      }
+    ]
+  },
+  "slot_candidates": {
+    "7": [
+      {
+        "text": "回身归路黑",
+        "provenance": "USER_SEED",
+        "axis": "用户原句",
+        "source_ref": "user_draft",
+        "note": "用户初稿第7句原句（平仄待验）"
+      },
+      {
+        "text": "回望归途黑",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "微调",
+        "source_ref": "user_draft",
+        "note": "保留回望归途黑的原意，仅调平仄"
+      },
+      {
+        "text": "回首归途黑",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "微调",
+        "source_ref": "user_draft",
+        "note": "回身→回首，归路→归途"
+      },
+      {
+        "text": "回望归程黑",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "微调",
+        "source_ref": "user_draft",
+        "note": "归路→归程"
+      },
+      {
+        "text": "回望长街黑",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "微调",
+        "source_ref": "user_draft",
+        "note": "归路→长街"
+      },
+      {
+        "text": "回望家山黑",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "微调",
+        "source_ref": "user_draft",
+        "note": "归路→家山"
+      }
+    ],
+    "8": [
+      {
+        "text": "独看月如霜",
+        "provenance": "USER_SEED",
+        "axis": "用户原句",
+        "source_ref": "user_draft",
+        "note": "用户初稿第8句原句（平仄待验）"
+      },
+      {
+        "text": "凝眸月似霜",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "微调",
+        "source_ref": "user_draft",
+        "note": "独看→凝眸，如→似"
+      },
+      {
+        "text": "抬头月似霜",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "微调",
+        "source_ref": "user_draft",
+        "note": "独看→抬头"
+      },
+      {
+        "text": "空阶月似霜",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "微调",
+        "source_ref": "user_draft",
+        "note": "独看→空阶"
+      },
+      {
+        "text": "中宵独看霜",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "微调",
+        "source_ref": "user_draft",
+        "note": "月如霜→霜，增中宵"
+      },
+      {
+        "text": "长更独看霜",
+        "provenance": "ADAPTED_SYNTAX",
+        "axis": "微调",
+        "source_ref": "user_draft",
+        "note": "增长更"
+      }
+    ]
+  }
+}

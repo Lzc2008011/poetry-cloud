@@ -1,0 +1,440 @@
+{
+  "benchmark_id": "wenxin-holdout8-r5-v1",
+  "condition": "A_frozen_r3",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+  "passed": 8,
+  "total": 8,
+  "pass_rate": 1.0,
+  "tasks": [
+    {
+      "task_id": "HO01",
+      "category": "五绝 · 微物动势与视线转折",
+      "form": "五绝",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "推户云犹压",
+          "栏边滴沥声",
+          "竿头悬欲落",
+          "积水一灯明"
+        ],
+        "prosody": {
+          "status": "待人工辨读",
+          "book": "平水韵",
+          "top_variant": "仄起首句不入韵",
+          "top_errors": [],
+          "review_count": 1
+        },
+        "char_count": 20,
+        "line_count": 4
+      }
+    },
+    {
+      "task_id": "HO02",
+      "category": "七绝 · 玻璃倒影与实景交叠",
+      "form": "七绝",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "春分前夜渡江行",
+          "窗镜同人梦未成",
+          "窗外江深渔火小",
+          "微光斜掠睡颜明"
+        ],
+        "prosody": {
+          "status": "待人工辨读",
+          "book": "平水韵",
+          "top_variant": "平起首句不入韵",
+          "top_errors": [],
+          "review_count": 4
+        },
+        "char_count": 28,
+        "line_count": 4
+      }
+    },
+    {
+      "task_id": "HO03",
+      "category": "五律 · 市井烟火与归途动静推进",
+      "form": "五律",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "冬晨来早市",
+          "人语沸难听",
+          "老叟呵云白",
+          "铁盘称笋青",
+          "霜桥篮影重",
+          "石径履声停",
+          "叩户闻羹熟",
+          "厨烟一缕馨"
+        ],
+        "prosody": {
+          "status": "待人工辨读",
+          "book": "平水韵",
+          "top_variant": "平起首句不入韵",
+          "top_errors": [],
+          "review_count": 6
+        },
+        "char_count": 40,
+        "line_count": 8
+      }
+    },
+    {
+      "task_id": "HO04",
+      "category": "七律 · 旧校重访与旧物相认",
+      "form": "七律",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "深秋重到旧黉舍",
+          "空室推门起暗声",
+          "槽底粉灰犹有味",
+          "台边板擦缺犹横",
+          "手栽银杏过楼顶",
+          "叶落仍铺一院明",
+          "指腹扪来凹处合",
+          "摩挲一晌旧时轻"
+        ],
+        "prosody": {
+          "status": "待人工辨读",
+          "book": "平水韵",
+          "top_variant": "平起首句不入韵",
+          "top_errors": [],
+          "review_count": 10
+        },
+        "char_count": 56,
+        "line_count": 8
+      }
+    },
+    {
+      "task_id": "HO05",
+      "category": "中调 · 临江仙守夜与破晓转机",
+      "form": "临江仙/贺铸体",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "病房深夜灯如豆",
+          "听残滴沥无眠",
+          "一瓶悬处夜如年",
+          "眼酸数点落",
+          "滴尽五更天",
+          "帘缝忽浮青白色",
+          "微光斜到床边",
+          "药瓶见底剩空悬",
+          "回看眉渐展",
+          "一枕晓窗前"
+        ],
+        "char_count": 60,
+        "prosody": {
+          "status": "待人工辨读",
+          "book": "词林正韵",
+          "top_variant": "临江仙/贺铸体",
+          "top_errors": [],
+          "review_count": 5
+        },
+        "line_count": 10
+      }
+    },
+    {
+      "task_id": "HO06",
+      "category": "长调 · 水调歌头乡土与高铁交错",
+      "form": "水调歌头/苏轼体",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "独上后山脊",
+          "春色满晴天",
+          "今朝恰是清明",
+          "远望一川烟",
+          "高架横穿绿野",
+          "铁轨长连云际",
+          "一线入青田",
+          "忽见白车过",
+          "驶向远城边",
+          "记儿时",
+          "田埂上",
+          "线牵鸢",
+          "祖孙前后",
+          "长丝高放忆当年",
+          "旧垄新铺铁轨",
+          "白影才辞山畔",
+          "一去向平川",
+          "山送飞车远",
+          "天地共澄鲜"
+        ],
+        "char_count": 95,
+        "prosody": {
+          "status": "待人工辨读",
+          "book": "词林正韵",
+          "top_variant": "水调歌头/苏轼体",
+          "top_errors": [],
+          "review_count": 10
+        },
+        "rhyme_chars": [
+          {
+            "line": 2,
+            "char": "天"
+          },
+          {
+            "line": 4,
+            "char": "烟"
+          },
+          {
+            "line": 7,
+            "char": "田"
+          },
+          {
+            "line": 9,
+            "char": "边"
+          },
+          {
+            "line": 12,
+            "char": "鸢"
+          },
+          {
+            "line": 14,
+            "char": "年"
+          },
+          {
+            "line": 17,
+            "char": "川"
+          },
+          {
+            "line": 19,
+            "char": "鲜"
+          }
+        ],
+        "repeated_rhyme_chars": [],
+        "line_count": 19
+      }
+    },
+    {
+      "task_id": "HO07",
+      "category": "五绝严格集句 · 零重字与秋山独行",
+      "form": "五绝",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "明月松間照",
+          "疏鐘隔水鳴",
+          "泉聲咽危石",
+          "獨向野橋行"
+        ],
+        "cento_report": [
+          {
+            "slot": 1,
+            "line": "明月松間照",
+            "exact_corpus_hits": 1,
+            "non_excluded_hits": 0,
+            "sample_sources": [
+              {
+                "line_id": 1879083,
+                "text": "明月松間照",
+                "work_id": 208659,
+                "dynasty": "唐",
+                "genre": "诗",
+                "author": "王維",
+                "title": "山居秋暝"
+              }
+            ],
+            "is_locked_slot": true
+          },
+          {
+            "slot": 2,
+            "line": "疏鐘隔水鳴",
+            "exact_corpus_hits": 1,
+            "non_excluded_hits": 1,
+            "sample_sources": [
+              {
+                "line_id": 158253,
+                "text": "疏鐘隔水鳴",
+                "work_id": 17528,
+                "dynasty": "宋",
+                "genre": "诗",
+                "author": "馮去非",
+                "title": "懷頤山老"
+              }
+            ],
+            "is_locked_slot": false
+          },
+          {
+            "slot": 3,
+            "line": "泉聲咽危石",
+            "exact_corpus_hits": 1,
+            "non_excluded_hits": 1,
+            "sample_sources": [
+              {
+                "line_id": 1568751,
+                "text": "泉聲咽危石",
+                "work_id": 174223,
+                "dynasty": "唐",
+                "genre": "诗",
+                "author": "王維",
+                "title": "過香積寺"
+              }
+            ],
+            "is_locked_slot": false
+          },
+          {
+            "slot": 4,
+            "line": "獨向野橋行",
+            "exact_corpus_hits": 1,
+            "non_excluded_hits": 1,
+            "sample_sources": [
+              {
+                "line_id": 1946609,
+                "text": "獨向野橋行",
+                "work_id": 216199,
+                "dynasty": "宋",
+                "genre": "诗",
+                "author": "王石室",
+                "title": "梅"
+              }
+            ],
+            "is_locked_slot": false
+          }
+        ],
+        "cross_line_repeats": 0,
+        "repeated_chars": {},
+        "distinct_repeated_chars": 0,
+        "prosody": {
+          "status": "待人工辨读",
+          "book": "平水韵",
+          "top_variant": "仄起首句不入韵",
+          "top_errors": [],
+          "review_count": 5
+        },
+        "char_count": 20,
+        "line_count": 4
+      }
+    },
+    {
+      "task_id": "HO08",
+      "category": "古风歌行 · 期待落空与意外得景",
+      "form": "七言或杂言歌行（12至18句，至少换韵一次）",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "残夏骑车向海头",
+          "满耳风涛逐夜流",
+          "云低压野星垂地",
+          "海气吹衣疑有鸥",
+          "残夜未明天似暮",
+          "厚云叠叠封来路",
+          "一线微芒何处寻",
+          "空听潮声撼古渡",
+          "久立沙头潮渐落",
+          "东方渐白泛微寒",
+          "推车欲返频回望",
+          "几点残灯没远滩",
+          "将行忽见云开裂",
+          "一道金痕透海空",
+          "数点渔舟顶浪出",
+          "樯灯明灭剪长风"
+        ],
+        "line_count": 16,
+        "line_lengths": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "bad_line_lengths": [],
+        "per_line_groups": [
+          [
+            "平水韵:十一尤"
+          ],
+          [
+            "平水韵:十一尤"
+          ],
+          [
+            "平水韵:四寘"
+          ],
+          [
+            "平水韵:十一尤"
+          ],
+          [
+            "平水韵:七遇"
+          ],
+          [
+            "平水韵:七遇"
+          ],
+          [
+            "平水韵:十二侵"
+          ],
+          [
+            "平水韵:七遇"
+          ],
+          [
+            "平水韵:十药"
+          ],
+          [
+            "平水韵:十四寒"
+          ],
+          [
+            "平水韵:七阳",
+            "平水韵:二十三漾"
+          ],
+          [
+            "平水韵:十五翰",
+            "平水韵:十四寒"
+          ],
+          [
+            "平水韵:九屑"
+          ],
+          [
+            "平水韵:一东",
+            "平水韵:一董",
+            "平水韵:一送"
+          ],
+          [
+            "平水韵:四寘",
+            "平水韵:四质"
+          ],
+          [
+            "平水韵:一东"
+          ]
+        ],
+        "distinct_groups": [
+          "平水韵:一东",
+          "平水韵:一董",
+          "平水韵:一送",
+          "平水韵:七遇",
+          "平水韵:七阳",
+          "平水韵:九屑",
+          "平水韵:二十三漾",
+          "平水韵:十一尤",
+          "平水韵:十二侵",
+          "平水韵:十五翰",
+          "平水韵:十四寒",
+          "平水韵:十药",
+          "平水韵:四寘",
+          "平水韵:四质"
+        ],
+        "distinct_group_count": 14,
+        "rhyme_changes": 13,
+        "char_count": 112
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "reviewer": "deepseek-v4.1-flash-internal-judge",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "winner": "Alpha",
+      "reason": "Alpha 起结完整，'推车归去带潮香'以实景收束；Beta '天将暮'与后文晨光时序相牾，且未收归途。"
+    },
+    {
+      "matchup_id": "M002",
+      "winner": "Beta",
+      "reason": "Beta 合七言杂言之体、叙事饱满且有余香；Alpha 通篇五言，与'七言或杂言歌行'之体不合。"
+    },
+    {
+      "matchup_id": "M003",
+      "winner": "Beta",
+      "reason": "两本仅'天光/金光'一字之较，'漏金光'以灰蓝对金色更醒，亦避'天'字三见。"
+    },
+    {
+      "matchup_id": "M004",
+      "winner": "Beta",
+      "reason": "Beta 有'大海乎'之奇气与问船家之活笔，杂言节奏跌宕；Alpha 五言平顺而体式不合题面。"
+    },
+    {
+      "matchup_id": "M005",
+      "winner": "Alpha",
+      "reason": "Alpha 分寸最稳，只写裂处漏光不写日出，首尾气脉贯通；Beta 暮、晨时序失据。"
+    },
+    {
+      "matchup_id": "M006",
+      "winner": "Alpha",
+      "reason": "Alpha 体式合题、两度换韵而气脉不断，结句'带潮香'落到实处；Beta 五言平顺却不合'七言或杂言'之体。"
+    }
+  ]
+}

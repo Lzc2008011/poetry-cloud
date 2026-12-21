@@ -1,0 +1,117 @@
+{
+  "schema": "wenxin-tournament-key/v1",
+  "task_id": "HO06",
+  "form": "水调歌头/苏轼体",
+  "rhyme_book": "词林正韵",
+  "seed": "894a9bb3cebc84dcc8ea638474ba74d1b832ef57b4c3c45150890d9875642471",
+  "seed_source": "sha256(task_id)",
+  "forbidden_chars": [],
+  "forbidden_terms": [],
+  "candidates": [
+    {
+      "id": "D1_clean",
+      "role": "D1_clean",
+      "text": "又上故山去\n风细近清明\n旧塍高铁凌空\n犹有稻苗青\n素练遥穿山去\n犹记风筝时节\n祖父唤儿名\n陌上草深处\n笑语落风轻\n山依旧\n人何往\n问云程\n铁桥横处\n长车呼啸向山城\n旧事都随烟雨\n独剩山青如故\n无语立风清\n目送白龙远\n铁笛一声声",
+      "parent_id": null,
+      "note": "零卡直写。上片由登山所见的高铁、旧塍、稻苗进入风筝旧事；过片“山依旧，人何往”切回当下，以白龙远去、铁笛收束。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 19,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    },
+    {
+      "id": "D2_gated",
+      "role": "D2_gated",
+      "text": "谁架半天路\n直入远山青\n旧塍翻作飞虹\n不复见牛耕\n银练横穿云去\n遥指长车云外\n一瞬过前城\n旧径草深处\n风景似曾经\n忆年少\n随祖父\n立风清\n田塍放线\n风筝高入碧云层\n祖父牵衣犹记\n陌上风高放鹞\n线尽入云冥\n目送纸鸢远\n一笛远山鸣",
+      "parent_id": null,
+      "note": "route_gate 判 NO_CARD_NEEDED，按无卡规则改换起笔结构：以“谁架半天路”的问句起笔，上片纯写眼前高架与列车；过片“忆年少”整体切入旧事。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 19,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 5
+      }
+    },
+    {
+      "id": "D3_alt",
+      "role": "D3_alt",
+      "text": "尚记少年日\n随祖立春风\n手提纸鹞穿径\n笑指远山空\n线趁春风直上\n望断青天无影\n犹有鸟啼中\n日暮忘归路\n犹恋旧时踪\n忽今日\n立山脊\n见飞龙\n铁桥横野\n长车飞影过村东\n旧陌春风过遍\n犹见桃花开处\n归路麦苗浓\n莫问旧游地\n一笛过前峰",
+      "parent_id": null,
+      "note": "换时间路径：上片先写少年随祖放鹞的旧事，过片“忽今日，立山脊，见飞龙”切回眼前高铁；另押词林第一部。",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 19,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 7
+      }
+    },
+    {
+      "id": "R1_surgical",
+      "role": "R1_surgical",
+      "text": "又上故山去\n风细近清明\n旧塍高铁凌空\n犹有稻苗青\n素练遥穿山去\n犹记风筝时节\n祖父唤儿名\n陌上草深处\n笑语落风轻\n山依旧\n人何往\n问云程\n铁桥横处\n长车呼啸向山城\n旧事都随烟雨\n独剩炊烟如故\n无语立风清\n目送白龙远\n铁笛一声声",
+      "parent_id": "D1_clean",
+      "note": "单点外科：仅将“独剩山青如故”改为“独剩炊烟如故”，以村烟这一旧乡土细节替换与前文“山青”重复的泛写，其余逐字保留。",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 19,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    }
+  ],
+  "rejected": [],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "D2_gated",
+      "beta_id": "D1_clean"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "D1_clean",
+      "beta_id": "D3_alt"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "D1_clean",
+      "beta_id": "R1_surgical"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "D3_alt",
+      "beta_id": "D2_gated"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "R1_surgical",
+      "beta_id": "D2_gated"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "R1_surgical",
+      "beta_id": "D3_alt"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema": "wenxin-tournament-key/v1",
+  "task_id": "HO01",
+  "form": "五绝",
+  "rhyme_book": "平水韵",
+  "seed": "be1f5b691c554fbccab57e2d0da33fa0ecc99c74b7b4bf810a2f378a4aa5e4c0",
+  "seed_source": "sha256(task_id)",
+  "forbidden_chars": [
+    "孤",
+    "湿",
+    "雨",
+    "静"
+  ],
+  "forbidden_terms": [],
+  "candidates": [
+    {
+      "id": "HO01-D1",
+      "role": "D1_clean",
+      "text": "推门夜气凉，残溜恋衣梁。欲坠犹悬影，遥灯乱水光。",
+      "parent_id": null,
+      "note": "",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    },
+    {
+      "id": "HO01-D2",
+      "role": "D2_gated",
+      "text": "启户夜初霁，衣竿坠露明。遥灯浮水白，不及一珠清。",
+      "parent_id": null,
+      "note": "",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    },
+    {
+      "id": "HO01-D3",
+      "role": "D3_alt",
+      "text": "夜霁一灯黄，操场镜面凉。衣竿悬未滴，欲坠碎灯光。",
+      "parent_id": null,
+      "note": "",
+      "is_initial": true,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    },
+    {
+      "id": "HO01-R1",
+      "role": "R1_surgical",
+      "text": "推门夜气凉，残溜系衣梁。欲坠犹悬影，遥灯乱水光。",
+      "parent_id": "HO01-D1",
+      "note": "单点手术：D1 第二句“恋”字拟人过软，改为“系”，保留水滴黏附晾衣杆的物理张力与将坠之势；其余一字未动。",
+      "is_initial": false,
+      "hard_check": {
+        "passed": true,
+        "reasons": [],
+        "prosody_status": "待人工辨读",
+        "line_count": 4,
+        "forbidden_chars": [],
+        "forbidden_terms": [],
+        "prosody_error_count": 0,
+        "prosody_review_count": 1
+      }
+    }
+  ],
+  "rejected": [],
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha_id": "HO01-D2",
+      "beta_id": "HO01-D1"
+    },
+    {
+      "matchup_id": "M002",
+      "alpha_id": "HO01-D1",
+      "beta_id": "HO01-D3"
+    },
+    {
+      "matchup_id": "M003",
+      "alpha_id": "HO01-D1",
+      "beta_id": "HO01-R1"
+    },
+    {
+      "matchup_id": "M004",
+      "alpha_id": "HO01-D3",
+      "beta_id": "HO01-D2"
+    },
+    {
+      "matchup_id": "M005",
+      "alpha_id": "HO01-D2",
+      "beta_id": "HO01-R1"
+    },
+    {
+      "matchup_id": "M006",
+      "alpha_id": "HO01-R1",
+      "beta_id": "HO01-D3"
+    }
+  ]
+}

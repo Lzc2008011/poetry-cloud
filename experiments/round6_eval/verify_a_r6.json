@@ -1,0 +1,211 @@
+{
+  "benchmark_id": "wenxin-holdout6b-r6-v1",
+  "condition": "A_frozen_r3",
+  "executor": "claude-cli / workbuddy/deepseek-v4.1-flash (effort=max)",
+  "passed": 6,
+  "total": 6,
+  "pass_rate": 1.0,
+  "tasks": [
+    {
+      "task_id": "H6B01",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "巷口风初峭",
+          "推扉见剃师",
+          "巾温蒸白雾",
+          "剪响落青丝",
+          "对镜修双鬓",
+          "开门纳晚飔",
+          "街寒灯渐上",
+          "暮合步归迟"
+        ],
+        "char_count": 40,
+        "prosody": {
+          "status": "待人工辨读",
+          "matched_variant": null,
+          "book": "平水韵"
+        }
+      }
+    },
+    {
+      "task_id": "H6B02",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "清明雨歇回空院",
+          "独步荒苔认夕阳",
+          "败壁榴枝初绽绿",
+          "门框铅笔犹留行",
+          "最高一道齐眉刻",
+          "尚记当时立此堂",
+          "欲出还停三四顾",
+          "阶前疏影日初长"
+        ],
+        "char_count": 56,
+        "prosody": {
+          "status": "待人工辨读",
+          "matched_variant": null,
+          "book": "平水韵"
+        }
+      }
+    },
+    {
+      "task_id": "H6B03",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "梅子黄时云酿雨",
+          "避入书坊",
+          "窗外行人去",
+          "伞影匆匆争远路",
+          "微潮木气翻书处",
+          "启户临衢天向暮",
+          "雨脚初收",
+          "积水涵灯树",
+          "饼肆香浮腾暖雾",
+          "一街橘影摇归步"
+        ],
+        "char_count": 60,
+        "prosody": {
+          "status": "待人工辨读",
+          "matched_variant": null,
+          "book": "词林正韵"
+        }
+      }
+    },
+    {
+      "task_id": "H6B04",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "木落江湾",
+          "寒江拍岸桩如铁",
+          "波蚀锈骨寒潮咽",
+          "远船笛绝",
+          "货舶低鸣天际没",
+          "新桥横跨江空阔",
+          "汽笛长鸣断续秋空",
+          "霜风切",
+          "记年少",
+          "同渡月",
+          "舟缓去",
+          "星明灭",
+          "父凭舷立久",
+          "夜风吹发",
+          "两岸无桥唯古渡",
+          "慢轮摇过芦花雪",
+          "叹而今回首处烟波",
+          "涛声歇"
+        ],
+        "char_count": 93,
+        "prosody": {
+          "status": "待人工辨读",
+          "matched_variant": null,
+          "book": "词林正韵"
+        },
+        "repeated_rhyme_chars": []
+      }
+    },
+    {
+      "task_id": "H6B05",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "野曠天低樹",
+          "潮回水逆流",
+          "江心秋月白",
+          "寒客泊孤舟"
+        ],
+        "char_count": 20,
+        "prosody": {
+          "status": "待人工辨读",
+          "matched_variant": null,
+          "book": "平水韵"
+        },
+        "cento": {
+          "slots": [
+            {
+              "slot": 1,
+              "text": "野曠天低樹",
+              "valid_count": 1,
+              "sample": {
+                "id": 2871738,
+                "author": "孟浩然",
+                "title": "宿建德江"
+              }
+            },
+            {
+              "slot": 2,
+              "text": "潮回水逆流",
+              "valid_count": 1,
+              "sample": {
+                "id": 1916840,
+                "author": "陳允平",
+                "title": "江館野望"
+              }
+            },
+            {
+              "slot": 3,
+              "text": "江心秋月白",
+              "valid_count": 1,
+              "sample": {
+                "id": 515719,
+                "author": "崔道融",
+                "title": "江夕"
+              }
+            },
+            {
+              "slot": 4,
+              "text": "寒客泊孤舟",
+              "valid_count": 1,
+              "sample": {
+                "id": 412845,
+                "author": "黎廷瑞",
+                "title": "夜泊城下大風雨友人約明日遊芝山"
+              }
+            }
+          ],
+          "cross_line_repeats": 0
+        },
+        "cross_line_repeats": 0
+      }
+    },
+    {
+      "task_id": "H6B06",
+      "hard_pass": true,
+      "issues": [],
+      "details": {
+        "lines": [
+          "城郊冬夜风飕飕",
+          "站牌铁皮声不休",
+          "十一点",
+          "二十分钟望尽头",
+          "缩颈灯昏人迹绝",
+          "寒意直透旧棉裘",
+          "举步欲行还又止",
+          "归程尚远怯宵长",
+          "风钻衣领催人走",
+          "且裹衣襟踏夜霜",
+          "远街拐角双灯起",
+          "两束昏黄照路明",
+          "车停门滑启",
+          "微温挟尘扑面迎",
+          "投币铿然响",
+          "末班摇梦入重城"
+        ],
+        "char_count": 104,
+        "gexing": {
+          "line_count": 16,
+          "common_even_rhyme": [],
+          "rhyme_change_detected": true
+        }
+      }
+    }
+  ]
+}

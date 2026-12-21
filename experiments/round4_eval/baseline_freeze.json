@@ -1,0 +1,26 @@
+{
+  "baseline_commit": "4f6fc40",
+  "frozen_at": "2026-11-30",
+  "files": {
+    ".agents/skills/compose-wenxin/SKILL.md": {
+      "bytes": 8173,
+      "sha256": "b1bb89a8cad0e5520927d46998409550dc06c4608512d92921d06ad417b0e8f4"
+    },
+    "poetics/route-index.jsonl": {
+      "bytes": 20909,
+      "sha256": "7c40ca8aaea9bb4a85ad2030d95ea1b0e0154bb3c136adfbf820a60823ffab86"
+    },
+    "poetics/close-pairs.jsonl": {
+      "bytes": 38185,
+      "sha256": "add56e3d1665531cbb10574d9c6e31244a4557cab2c45d464b462a8dc7ae074c"
+    },
+    "poetics/technique-cards.jsonl": {
+      "bytes": 18287,
+      "sha256": "0c969230c4d90fc5a6c5f4377ffc98feabfcc5449843493ffbb391ddf69fca9c"
+    },
+    "form/check.py": {
+      "bytes": 13576,
+      "sha256": "6be171c405544a498939b6532a7913fe3babf5f0a99390e919586a3dd17acdae"
+    }
+  }
+}

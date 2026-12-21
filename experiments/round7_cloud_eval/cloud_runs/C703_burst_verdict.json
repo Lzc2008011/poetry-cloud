@@ -1,0 +1,185 @@
+{
+  "reviewer": "deepseek-v4.1-flash-burst-judge",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "winner": "Alpha",
+      "reason": "纸香带湿写气味准，篷开开启合掌"
+    },
+    {
+      "matchup_id": "M002",
+      "winner": "Alpha",
+      "reason": "掀披对更工，散湿生春气脉畅"
+    },
+    {
+      "matchup_id": "M003",
+      "winner": "Beta",
+      "reason": "纸香写旧纸微潮最切，胜收湿违理"
+    },
+    {
+      "matchup_id": "M004",
+      "winner": "Beta",
+      "reason": "纸香带湿最准，函封缃帙合掌"
+    },
+    {
+      "matchup_id": "M005",
+      "winner": "Alpha",
+      "reason": "纸香切题，开帘与书摊不谐"
+    },
+    {
+      "matchup_id": "M006",
+      "winner": "Beta",
+      "reason": "纸香得气味之要，纸光稍隔"
+    },
+    {
+      "matchup_id": "M007",
+      "winner": "Alpha",
+      "reason": "纸香带湿准，开启合掌兼违理"
+    },
+    {
+      "matchup_id": "M008",
+      "winner": "Beta",
+      "reason": "纸香写气味最切，笺封未谐"
+    },
+    {
+      "matchup_id": "M009",
+      "winner": "Alpha",
+      "reason": "掀披工稳，篷开帙启犯合掌"
+    },
+    {
+      "matchup_id": "M010",
+      "winner": "Beta",
+      "reason": "掀披对工，篷开开启合掌"
+    },
+    {
+      "matchup_id": "M011",
+      "winner": "Alpha",
+      "reason": "揭篷散湿真切，函封缃帙合掌"
+    },
+    {
+      "matchup_id": "M012",
+      "winner": "Alpha",
+      "reason": "篷开初散湿切景，开帘与摊不谐"
+    },
+    {
+      "matchup_id": "M013",
+      "winner": "Alpha",
+      "reason": "纸光对清整，篷开开启合掌"
+    },
+    {
+      "matchup_id": "M014",
+      "winner": "Beta",
+      "reason": "初散湿合理，彼开启合掌且收湿违理"
+    },
+    {
+      "matchup_id": "M015",
+      "winner": "Alpha",
+      "reason": "初散湿切景，笺封于诗集不谐"
+    },
+    {
+      "matchup_id": "M016",
+      "winner": "Alpha",
+      "reason": "初散湿较收湿气顺，对皆工"
+    },
+    {
+      "matchup_id": "M017",
+      "winner": "Alpha",
+      "reason": "掀披工，散湿生春畅，胜缃帙合掌"
+    },
+    {
+      "matchup_id": "M018",
+      "winner": "Beta",
+      "reason": "掀披散湿气脉畅，开帘不谐"
+    },
+    {
+      "matchup_id": "M019",
+      "winner": "Beta",
+      "reason": "掀披工而气畅，纸光稍隔气味"
+    },
+    {
+      "matchup_id": "M020",
+      "winner": "Alpha",
+      "reason": "掀披对工，开启合掌兼收湿违理"
+    },
+    {
+      "matchup_id": "M021",
+      "winner": "Beta",
+      "reason": "掀披工畅，笺封未谐且已字平"
+    },
+    {
+      "matchup_id": "M022",
+      "winner": "Beta",
+      "reason": "掀披工稳，函封缃帙合掌"
+    },
+    {
+      "matchup_id": "M023",
+      "winner": "Alpha",
+      "reason": "掀披工，收湿虽弱犹胜开帘不谐"
+    },
+    {
+      "matchup_id": "M024",
+      "winner": "Beta",
+      "reason": "掀篷披帙工丽，纸光稍隔"
+    },
+    {
+      "matchup_id": "M025",
+      "winner": "Beta",
+      "reason": "掀披工，彼开启合掌收湿违理"
+    },
+    {
+      "matchup_id": "M026",
+      "winner": "Beta",
+      "reason": "掀披工丽，笺封未谐已字平"
+    },
+    {
+      "matchup_id": "M027",
+      "winner": "Beta",
+      "reason": "缃帙典雅，开帘掩帙不谐摊景"
+    },
+    {
+      "matchup_id": "M028",
+      "winner": "Beta",
+      "reason": "纸光对清整，函封缃帙合掌"
+    },
+    {
+      "matchup_id": "M029",
+      "winner": "Beta",
+      "reason": "缃帙尚雅，彼开启合掌收湿违理"
+    },
+    {
+      "matchup_id": "M030",
+      "winner": "Alpha",
+      "reason": "暗生春胜已生春，函封虽合掌"
+    },
+    {
+      "matchup_id": "M031",
+      "winner": "Alpha",
+      "reason": "纸光对清，开帘与书摊不谐"
+    },
+    {
+      "matchup_id": "M032",
+      "winner": "Beta",
+      "reason": "开掩反义有致，开启合掌且违理"
+    },
+    {
+      "matchup_id": "M033",
+      "winner": "Beta",
+      "reason": "笺封尚可，开帘掩帙失书摊实景"
+    },
+    {
+      "matchup_id": "M034",
+      "winner": "Beta",
+      "reason": "纸光对清整，彼开启合掌违理"
+    },
+    {
+      "matchup_id": "M035",
+      "winner": "Beta",
+      "reason": "纸光联清整，笺封未谐已字平"
+    },
+    {
+      "matchup_id": "M036",
+      "winner": "Beta",
+      "reason": "笺封尚通，彼开启合掌收湿违理"
+    }
+  ]
+}

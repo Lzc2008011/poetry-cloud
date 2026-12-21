@@ -1,0 +1,34 @@
+{
+  "seed": 20261130,
+  "note": "本文件为真人盲选包解密表，请勿与 human_blind_pack.md 一并交给盲评者。",
+  "items": [
+    {
+      "index": 1,
+      "match_id": "M11",
+      "task_id": "HO03",
+      "甲": "C3",
+      "乙": "A"
+    },
+    {
+      "index": 2,
+      "match_id": "M13",
+      "task_id": "HO05",
+      "甲": "C3",
+      "乙": "A"
+    },
+    {
+      "index": 3,
+      "match_id": "M14",
+      "task_id": "HO06",
+      "甲": "A",
+      "乙": "C3"
+    },
+    {
+      "index": 4,
+      "match_id": "M24",
+      "task_id": "HO08",
+      "甲": "C3",
+      "乙": "B-Gated"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "wenxin-tournament-blind/v1",
+  "task_id": "HO07",
+  "form": "五绝",
+  "rhyme_book": "平水韵",
+  "judging_note": "匿名两两比较。请只依据诗作文本与题面要求判断；Alpha/Beta 的角色、作者身份与修改关系已剥离。每场可选 Alpha、Beta 或 Tie；无法判断时请明确Tie。",
+  "pool_policy": "elite_preservation_all_hard_passed_candidates",
+  "matchups": [
+    {
+      "matchup_id": "M001",
+      "alpha": {
+        "text": "明月松間照\n心清白露秋\n引泉移岸石\n霧下失滄洲"
+      },
+      "beta": {
+        "text": "明月松間照\n秋山起暮鐘\n寒泉初夜後\n晚水獨芙蓉"
+      }
+    },
+    {
+      "matchup_id": "M002",
+      "alpha": {
+        "text": "明月松間照\n秋風白鳥飛\n泉鳴堂下石\n雲海獨言歸"
+      },
+      "beta": {
+        "text": "明月松間照\n秋山起暮鐘\n寒泉初夜後\n晚水獨芙蓉"
+      }
+    },
+    {
+      "matchup_id": "M003",
+      "alpha": {
+        "text": "明月松間照\n秋山起暮鐘\n寒泉初夜後\n晚水獨芙蓉"
+      },
+      "beta": {
+        "text": "明月松間照\n山清即是秋\n玉泉生白石\n行旅本同愁"
+      }
+    },
+    {
+      "matchup_id": "M004",
+      "alpha": {
+        "text": "明月松間照\n心清白露秋\n引泉移岸石\n霧下失滄洲"
+      },
+      "beta": {
+        "text": "明月松間照\n秋風白鳥飛\n泉鳴堂下石\n雲海獨言歸"
+      }
+    },
+    {
+      "matchup_id": "M005",
+      "alpha": {
+        "text": "明月松間照\n心清白露秋\n引泉移岸石\n霧下失滄洲"
+      },
+      "beta": {
+        "text": "明月松間照\n山清即是秋\n玉泉生白石\n行旅本同愁"
+      }
+    },
+    {
+      "matchup_id": "M006",
+      "alpha": {
+        "text": "明月松間照\n秋風白鳥飛\n泉鳴堂下石\n雲海獨言歸"
+      },
+      "beta": {
+        "text": "明月松間照\n山清即是秋\n玉泉生白石\n行旅本同愁"
+      }
+    }
+  ]
+}

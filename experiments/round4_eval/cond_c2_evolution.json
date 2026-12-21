@@ -1,0 +1,426 @@
+{
+  "condition": "C2_multi_turn_evolution",
+  "model": "gpt-6.1-sol",
+  "lineage_file": "experiments/round4_eval/r4_part2_lineage.jsonl",
+  "submissions": [
+    {
+      "task_id": "OE04",
+      "poem": "书翁独坐对斜阳，\n街半新围板色苍。\n旧凳曾容双脚晃，\n残编犹带一签黄。\n我循折角翻前页，\n叟指蝇头说旧章。\n几架旧书留客坐，\n翁仍推凳到身旁。",
+      "author_notes": "前置老人独守，以“街半”明确围挡范围；保住旧凳与书签，撤去小章和第二轮今昔铺排，颈联改写翻页、说书的当下互动。炼字返回均未修复原句，弃用；末句明写翁仍推凳。",
+      "readings": {
+        "1:4": {
+          "tone": "上声",
+          "group": "二十哿",
+          "evidence": "坐着、坐下的动词古上声。"
+        },
+        "2:7": {
+          "tone": "下平声",
+          "group": "七阳",
+          "evidence": "cāng，板色苍青。"
+        },
+        "4:3": {
+          "tone": "下平声",
+          "group": "十一尤",
+          "evidence": "yóu，仍然。"
+        },
+        "5:3": {
+          "tone": "入声",
+          "group": "九屑",
+          "evidence": "zhé，书页折角。"
+        },
+        "6:1": {
+          "tone": "上声",
+          "group": "二十五有",
+          "evidence": "sǒu，老人。"
+        },
+        "6:5": {
+          "tone": "入声",
+          "group": "九屑",
+          "evidence": "shuō，讲说，不作游说shuì。"
+        },
+        "7:1": {
+          "tone": "上声",
+          "group": "五尾",
+          "evidence": "jǐ，几架之几。"
+        },
+        "7:5": {
+          "tone": "下平声",
+          "group": "十一尤",
+          "evidence": "liú，留住。"
+        },
+        "7:7": {
+          "tone": "上声",
+          "group": "二十哿",
+          "evidence": "坐着、坐下的动词古上声。"
+        },
+        "8:3": {
+          "tone": "上平声",
+          "group": "十灰",
+          "evidence": "tuī，推移凳子，通回切灰韵。"
+        }
+      },
+      "budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    },
+    {
+      "task_id": "OE05",
+      "poem": "夜放外婆遗语，\n犹唤小名如故。\n天冷要添衣，\n悬指迟迟生惧。\n且住，且住，\n按罢还留末句。",
+      "author_notes": "明写外婆遗语与悬指，把按停延至叠句之后；“且住”是尚未下手时反复自劝，末句落实按停且留末句未听。撤去夜半与分付。炼字退避建议均破坏语法，改写整句。",
+      "readings": {
+        "1:3": {
+          "tone": "仄声",
+          "group": "第五部",
+          "evidence": "wài，外婆、窗外、外衣；泰韵归第五部。"
+        },
+        "1:5": {
+          "tone": "平声",
+          "group": "第三部",
+          "evidence": "yí，留下的遗语，不作赠予wèi。"
+        },
+        "3:3": {
+          "tone": "仄声",
+          "group": "第八部",
+          "evidence": "yào，须添衣。"
+        },
+        "3:5": {
+          "tone": "平声",
+          "group": "第三部",
+          "evidence": "yī，衣服名词，不读动词yì。"
+        }
+      },
+      "budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    },
+    {
+      "task_id": "OE06",
+      "poem": "水调歌头（苏轼“明月几时有”体，双调九十五字，前片四十八字、后片四十七字，平韵）\n\n初度异乡夜，秋雨到窗前。新生灯下翻卷，坐久觉衣单。忽忆临行叮嘱，试把寒衣披上，才解旧时言。窗外雨声密，点滴到更阑。\n\n临行夜，灯未灭，饭初残。只言天冷，夜里添件外衣穿。想我将来回首，还向今宵灯下，认取此身安。谁道家声远，原在一衣间。",
+      "author_notes": "删未三月、报平安及第二个单韵，保住饭桌过片。采纳严格档“安”，让将来的自己认出此夜已有亲情托住。七字句改“夜里添件外衣穿”，不用名词“衣”的仄读迁就谱；上下48/47字。",
+      "readings": {
+        "1:2": {
+          "tone": "仄声",
+          "group": "第四部",
+          "evidence": "dù，度过，不读测度duó。"
+        },
+        "3:6": {
+          "tone": "仄声",
+          "group": "第七部",
+          "evidence": "juàn，书卷名词；翻卷为翻阅书册。"
+        },
+        "4:3": {
+          "tone": "入声",
+          "group": "第十六部",
+          "evidence": "jué，感觉，不读睡觉jiào。"
+        },
+        "4:4": {
+          "tone": "平声",
+          "group": "第三部",
+          "evidence": "yī，衣服名词，不读动词yì。"
+        },
+        "4:5": {
+          "tone": "平声",
+          "group": "第七部",
+          "evidence": "dān，衣单。"
+        },
+        "5:4": {
+          "tone": "平声",
+          "group": "第十一部",
+          "evidence": "xíng，临行，不读行列háng或德行xìng。"
+        },
+        "6:4": {
+          "tone": "平声",
+          "group": "第三部",
+          "evidence": "yī，衣服名词，不读动词yì。"
+        },
+        "8:2": {
+          "tone": "仄声",
+          "group": "第五部",
+          "evidence": "wài，外婆、窗外、外衣；泰韵归第五部。"
+        },
+        "9:4": {
+          "tone": "平声",
+          "group": "第十一部",
+          "evidence": "gēng，夜更。"
+        },
+        "10:2": {
+          "tone": "平声",
+          "group": "第十一部",
+          "evidence": "xíng，临行，不读行列háng或德行xìng。"
+        },
+        "13:1": {
+          "tone": "仄声",
+          "group": "第三部",
+          "evidence": "zhǐ，仅仅，不读量词zhī。"
+        },
+        "14:5": {
+          "tone": "仄声",
+          "group": "第五部",
+          "evidence": "wài，外婆、窗外、外衣；泰韵归第五部。"
+        },
+        "14:6": {
+          "tone": "平声",
+          "group": "第三部",
+          "evidence": "yī，衣服名词，不读动词yì。"
+        },
+        "15:3": {
+          "tone": "平声",
+          "group": "第二部",
+          "evidence": "jiāng，将来，不读将领jiàng。"
+        },
+        "17:2": {
+          "tone": "仄声",
+          "group": "第四部",
+          "evidence": "qǔ，认取，麌韵上声归第四部。"
+        },
+        "19:4": {
+          "tone": "平声",
+          "group": "第三部",
+          "evidence": "yī，衣服名词，不读动词yì。"
+        },
+        "19:5": {
+          "tone": "平声",
+          "group": "第七部",
+          "evidence": "jiān，衣间之空间。"
+        }
+      },
+      "budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    },
+    {
+      "task_id": "OE07",
+      "poem": "台风秋夜来如虎，\n百年梧桐声似鼓。\n裂响忽从树腹来，\n主干摧折横泥土。\n天明。\n护林老工提锯行，\n学生扶枝待锯声。\n锯到深时扶得稳，\n锯断同将粗枝擎。\n扶稳枝梢缓缓放，\n断木移开路渐平。\n锯声止处脚声轻。\n一叶尚青犹带雨，\n俯身拾起，\n夹入书页，\n指上水痕生。",
+      "author_notes": "删海上、教师、互唤与集体心理判断，补明护林身份；夜幕麌韵转晨幕庚韵。保住裂响、锯扶和湿叶夹书，放枝动作落实，声响渐低后落在指上湿痕。炼字的人生、平生等皆不合人物，弃用。",
+      "readings": {
+        "6:7": {
+          "tone": "下平声",
+          "group": "八庚",
+          "evidence": "xíng，提锯前行，不作行列háng。"
+        },
+        "10:7": {
+          "tone": "去声",
+          "group": "二十三漾",
+          "evidence": "fàng，放下枝梢。"
+        }
+      },
+      "budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    },
+    {
+      "task_id": "OE11",
+      "poem": "【诊断】\n原稿“边、天”属平水韵下平一先，“亲”属上平十一真，末句出韵。按平起首句入韵式，首句第五字“操”为平声，“操场边”成三平尾；末句第二字“子”仄声不合，“刻、最”等也使该句不成所需句式。第二、三句的基本平仄可用。\n“汗透单衣”值得保留，但跑步刚结束尚未交代；望天、见霞、见雁只是顺次列景。末句直说“最思亲”，既没有“最”的比较依据，也没有使余汗和所见参与情绪生成。\n\n【方案甲：最小局改】\n迎风跑罢立场边，\n汗透单衣仰暮天。\n落日红霞飞一雁，\n家人何日聚灯前。\n\n【方案乙：重构】\n绕场初歇汗沾裳，\n仰见红霞雁独翔。\n风过汗衣寒渐透，\n家人应念此衣凉。\n\n【得失对照】\n甲保住“汗透单衣”、原第三句全句与由身体向天空抬望的顺序，第一句把场边和跑罢写实；结句问何日与家人聚在灯前，不替孤雁指定归乡方向。代价是原首句的寒意被迎风动作替代，第二句由“望远天”改成“仰暮天”，仍以顺叙为主，景与情转接较直。押一先韵。\n乙沿用“绕场初歇”“仰见红霞”两句，从霞中孤雁收回风透汗衣的触觉，再以“应念”悬想家人会牵挂这件衣服的凉意。家人关心属于此刻想象，没有写成实际问候，也未添回头或呼唤。所得是余汗参与转折，所失是“汗透单衣”原句和甲的团聚之问；衣物复现连起触觉与牵念。押七阳韵。",
+      "author_notes": "甲保汗透单衣与原第三句，先补跑罢、抬头，再以家人灯前之问收束。乙保前两句，改用风透汗衣触发对家人牵念的悬想，删唤人与回头。炼字单字替换无法恢复操场，整句修复。",
+      "readings": {
+        "方案甲": {
+          "1:1": {
+            "tone": "下平声",
+            "group": "八庚",
+            "evidence": "yíng，迎着风。"
+          },
+          "1:4": {
+            "tone": "上声",
+            "group": "九蟹",
+            "evidence": "bà，停止，不作疲乏pí。"
+          },
+          "2:1": {
+            "tone": "去声",
+            "group": "十五翰",
+            "evidence": "hàn，汗水，不读可汗hán。"
+          },
+          "2:3": {
+            "tone": "上平声",
+            "group": "十四寒",
+            "evidence": "dān，单衣，不作姓氏或单于。"
+          },
+          "2:4": {
+            "tone": "上平声",
+            "group": "五微",
+            "evidence": "yī，衣服名词，不作穿衣yì。"
+          },
+          "2:5": {
+            "tone": "上声",
+            "group": "二十二养",
+            "evidence": "yǎng，抬头。"
+          },
+          "4:5": {
+            "tone": "上声",
+            "group": "七麌",
+            "evidence": "聚集，取古上声麌韵。"
+          }
+        },
+        "方案乙": {
+          "1:1": {
+            "tone": "上声",
+            "group": "十七筱",
+            "evidence": "绕行，古上声筱韵；此字亦位于中位。"
+          },
+          "1:5": {
+            "tone": "去声",
+            "group": "十五翰",
+            "evidence": "hàn，汗水，不读可汗hán。"
+          },
+          "1:6": {
+            "tone": "下平声",
+            "group": "十四盐",
+            "evidence": "zhān，汗水沾湿衣裳。"
+          },
+          "2:1": {
+            "tone": "上声",
+            "group": "二十二养",
+            "evidence": "yǎng，抬头。"
+          },
+          "3:2": {
+            "tone": "去声",
+            "group": "二十一个",
+            "evidence": "guò，风经过。"
+          },
+          "3:3": {
+            "tone": "去声",
+            "group": "十五翰",
+            "evidence": "hàn，汗水，不读可汗hán。"
+          },
+          "3:4": {
+            "tone": "上平声",
+            "group": "五微",
+            "evidence": "yī，衣服名词，不作穿衣yì。"
+          },
+          "3:6": {
+            "tone": "去声",
+            "group": "二十九艳",
+            "evidence": "jiàn，逐渐。"
+          },
+          "4:3": {
+            "tone": "下平声",
+            "group": "十蒸",
+            "evidence": "yīng，想来；不是应答yìng。"
+          },
+          "4:4": {
+            "tone": "去声",
+            "group": "二十九艳",
+            "evidence": "niàn，惦念。"
+          },
+          "4:6": {
+            "tone": "上平声",
+            "group": "五微",
+            "evidence": "yī，衣服名词，不作穿衣yì。"
+          }
+        }
+      },
+      "budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    },
+    {
+      "task_id": "OE12",
+      "poem": "【路向一】\n秋灯照雨夜车旁，\n门合灯移向远方。\n检票口前惟我在，\n归来衣袖带微凉。\n\n【路向二】\n检票口前人独返，\n夜车门闭雨纷纷。\n多年知己秋宵去，\n多少心声未告君。\n\n【差异说明】\n路向一从站台灯雨推进到门合、灯移，第三句才露出“惟我”，终点明确是检票口；“归来”承接返程，以衣袖凉意收束，不再转身或补说交情。押七阳韵。\n路向二先把独返者放到检票口，再追回雨夜车门关闭的瞬间，继而明说多年知己于秋宵远去，结句转成对不在场的“君”的告语。它先交代返程结果，再揭示关系与尚未说完的话；痛感止在今夜未尽心声，不宣称此后无人可诉。仄起首句不入韵，押十二文韵。",
+      "author_notes": "留白稿删短墙与第二次回身，以归来承接衣袖凉。直情稿从独返检票口倒叙门闭，明言多年知己，末向缺席者诉未尽心声；不再推成平生无知己。炼字聊虽有严格证据，仍弃驻足整句。",
+      "readings": {
+        "路向一": {
+          "1:4": {
+            "tone": "上声",
+            "group": "七麌",
+            "evidence": "yǔ，雨水名词。"
+          },
+          "1:6": {
+            "tone": "下平声",
+            "group": "六麻",
+            "evidence": "chē，列车；不用jū。"
+          },
+          "2:5": {
+            "tone": "去声",
+            "group": "二十三漾",
+            "evidence": "xiàng，向远方。"
+          },
+          "2:6": {
+            "tone": "上声",
+            "group": "十三阮",
+            "evidence": "yuǎn，遥远。"
+          },
+          "3:7": {
+            "tone": "上声",
+            "group": "十贿",
+            "evidence": "所在之在，取古上声。"
+          },
+          "4:3": {
+            "tone": "上平声",
+            "group": "五微",
+            "evidence": "yī，衣服名词，不作穿衣yì。"
+          }
+        },
+        "路向二": {
+          "2:2": {
+            "tone": "下平声",
+            "group": "六麻",
+            "evidence": "chē，列车；不用jū。"
+          },
+          "2:4": {
+            "tone": "去声",
+            "group": "八霁",
+            "evidence": "bì，关闭，常用去声霁韵。"
+          },
+          "2:5": {
+            "tone": "上声",
+            "group": "七麌",
+            "evidence": "yǔ，雨水名词。"
+          },
+          "3:7": {
+            "tone": "去声",
+            "group": "六御",
+            "evidence": "qù，离开。"
+          },
+          "4:2": {
+            "tone": "上声",
+            "group": "十七筱",
+            "evidence": "shǎo，多少，不读少年shào。"
+          },
+          "4:6": {
+            "tone": "去声",
+            "group": "二十号",
+            "evidence": "gào，告诉友人，不取告朔异读。"
+          }
+        }
+      },
+      "budget": {
+        "model_calls": 3,
+        "turns": [
+          "Turn1_conception_draft",
+          "Turn2_independent_critic",
+          "Turn3_targeted_evolution"
+        ],
+        "method": "poetry_cloud_multi_turn_evolution"
+      }
+    }
+  ]
+}
