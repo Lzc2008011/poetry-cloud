@@ -14,7 +14,7 @@
     {
       "source": "form/check.py",
       "file": "form/check.py",
-      "sha256": "5ffd42ccdad288b2e107db9cbdb17179ff508159e2f10b77d8f8d833b005ea96"
+      "sha256": "4f4e021a24bb9ac768caa01d6ba685c0b1d474d4c95f3c7060d36c7bf13c05a6"
     },
     {
       "source": "form/lint.py",
@@ -24,12 +24,12 @@
     {
       "source": "form/patterns.json",
       "file": "form/patterns.json",
-      "sha256": "c83ff5ce058240d8e9740638bb7040658f93ead4d82ab14b11dec6cf051008a5"
+      "sha256": "a6e1bb153a3c3d2ad1bffc8e9bf43659abd7839dcda7241fdec8fb78f8e47676"
     },
     {
       "source": "form/rhyme.tsv",
       "file": "form/rhyme.tsv",
-      "sha256": "cce0e174f455b27241eb03b5fdb8f2d25157dc544323118e684da019c2ab33fa"
+      "sha256": "5aa90ea3122a45d727d9628845f8b40074bce9f752be6a39aeabd5d530f37ae1"
     },
     {
       "source": "poetics/classics.jsonl",
@@ -39,12 +39,12 @@
     {
       "source": "poetics/close-pairs.jsonl",
       "file": "close-pairs.jsonl",
-      "sha256": "7ea0f5e85c25137a059ed29f2a4a0f5c325a3ecaa7caf00c4b68ad8a87360d22"
+      "sha256": "f0bb2e63fee009777d569a05ef3e28f93bb9ef7d22816975796190f9bad8b420"
     },
     {
       "source": "poetics/comparative.jsonl",
       "file": "comparative.jsonl",
-      "sha256": "28f39d8cf5070276e4aa6b28b3f3d53ed1c8daa89dd1821f7bf6b27394d04109"
+      "sha256": "e574e68d9f2576ad348396b093200fa33f916c38e0d3ec259bd5a02d95231d8a"
     },
     {
       "source": "poetics/comparative.md",
@@ -54,12 +54,12 @@
     {
       "source": "poetics/pair-originals.jsonl",
       "file": "pair-originals.jsonl",
-      "sha256": "da4a69b3b53079fed582fec7b37e896288b4c0bbedcc9591885bbda5c179bc41"
+      "sha256": "7793f8acd2a3bd5808d22b0eedb7ce7711d2a4eb89044767ff03e5433a472533"
     },
     {
       "source": "poetics/route-index.jsonl",
       "file": "route-index.jsonl",
-      "sha256": "7c40ca8aaea9bb4a85ad2030d95ea1b0e0154bb3c136adfbf820a60823ffab86"
+      "sha256": "c6a853cc757050412e81ace0c110f5cad8a8364f55781d7e7a51b578a19b9130"
     },
     {
       "source": "poetics/route_gate.py",
@@ -99,37 +99,37 @@
     {
       "source": "research/results/characters.tsv",
       "file": "characters.tsv",
-      "sha256": "363d5c43ab72669af5e09a65f79639677d160d18940c382e569184b05585adc6"
+      "sha256": "f1c8e341fbe8a1e0ef3d547d6c237dacef4473c65ab07a62142f24a59555d18a"
     },
     {
       "source": "research/results/cooccurrence.tsv",
       "file": "cooccurrence.tsv",
-      "sha256": "6caaacdea00e61bd4ceb161260f540f46a8a399f0f595ff50dde61f4a7f7d632"
+      "sha256": "d4a72e1ddd30571b49227044f7f99ba68b96b71a56f2046ea6f5ad876d9eedbe"
     },
     {
       "source": "research/results/denominators.tsv",
       "file": "denominators.tsv",
-      "sha256": "20be087a247abd707ea0be8204e5b7c1096ecedc1a20ce49800b361dafb83bdd"
+      "sha256": "59a3d2a51fe3e30d91d1127898e73e76b7c51bd51e7ee07be39d09379929d059"
     },
     {
       "source": "research/results/dictionary_frequency.tsv",
       "file": "dictionary-frequency.tsv",
-      "sha256": "5749c87871f0d491bc86d8322c678582f069f73200991876f6957ff2268d55f3"
+      "sha256": "98c5441b8d4cf845fbee41ffc500dc3dbd959221ed34caa0f695e6e26d35ddd9"
     },
     {
       "source": "research/results/manifest.json",
       "file": "research-manifest.json",
-      "sha256": "46c627bbb94bbbd2c9da56b077fa56e6c551f25db8cba19315030fd98f72bc55"
+      "sha256": "a2e0225450b6a4943b54619a66a03c0645ed5fcafa689ae4bd6ae744c22c1ffc"
     },
     {
       "source": "research/results/positions.tsv",
       "file": "positions.tsv",
-      "sha256": "729f9f629e9ee3f54e31d565404836d89d8bf6b01bf688f8d342bf2f08036d42"
+      "sha256": "498b79ff3f16d89e39478d5490741828aed9825e95967b3ad558ea83a6ec3093"
     },
     {
       "source": "research/results/query_comparison.json",
       "file": "questions.json",
-      "sha256": "46e1e418d73943782fdb3aae78e3c70f3cb70abdbc34c3a7cf616a420242edc5"
+      "sha256": "ab261729688538397c54064ba49e64c89758a4e2655dcdcc01a5d2076c570d13"
     },
     {
       "source": "round4/studies/close-pairs-r4.jsonl",
