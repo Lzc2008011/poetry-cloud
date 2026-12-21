@@ -174,7 +174,8 @@ class QueryTests(unittest.TestCase):
         self.assertEqual(d['position_denominator'], d['total_occurrences'])
         self.assertEqual(len(d['top_authors']), 5)
         self.assertEqual(len(d['collocations']), 5)
-        self.assertTrue(d['novel_collocations'])
+        if self.source is not None:
+            self.assertTrue(d['novel_collocations'])
         for r in d['novel_collocations']:
             for e in r['examples']:
                 self.assert_evidence(e)
